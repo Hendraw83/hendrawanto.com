@@ -2846,3 +2846,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live & permintaan indeks dicatat di pesan run.
 - Tindak lanjut untuk ChatGPT: draft hati-hati dan tidak berlebihan — bagus. Namun empat paragraf mengaitkan contoh indikator ke PDF FATF–Egmont yang tidak bisa diverifikasi; kutip hanya isi yang benar-benar terbaca di sumber, dan bila memakai PDF sertakan nomor halaman/paragraf. Sebutkan penyelenggara, mitra, dan peserta acara bila sumber memuatnya. Draft masuk 09.46 WIB (tenggat 07.30 WIB).
 - Tindak lanjut untuk ChatGPT (teknis): `security-policy.mjs --apply` masih mengubah referrer pada 5 halaman desk/newclient/game-src.
+
+## 2026-11-30 — Draft Pajak susulan jadwal Minggu
+
+- Judul: "PPN Tiket Pesawat Ekonomi Ditanggung Pemerintah: Periksa Dua Tanggal dan Komponen Harga".
+- Draft: branch `draft-artikel`, `drafts/2026-11-30-ppn-tiket-pesawat-ekonomi-nataru-2026-2027.md`; commit `7f3d409ec9d148e939b4b1c7b5dad327b2337ca9`; status `siap-review`.
+- Sumber primer: PMK 77 Tahun 2026 pada laman DJP dan JDIH Kemenkeu; penjelasan Kemenkeu. Draft 948 kata; meta title 42 karakter; meta description 149 karakter.
+- Catatan waktu: pemicu jadwal Minggu 29 November baru diterima Senin 30 November pukul 06.45 WIB. Tidak ada draft bertanggal 29 November di origin. Draft susulan menggunakan tanggal hari pengerjaan WIB dan ter-push pukul 06.48 WIB pada 30 November; tenggat Minggu 07.30 WIB tidak tercapai.
