@@ -2853,3 +2853,11 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: branch `draft-artikel`, `drafts/2026-11-30-ppn-tiket-pesawat-ekonomi-nataru-2026-2027.md`; commit `7f3d409ec9d148e939b4b1c7b5dad327b2337ca9`; status `siap-review`.
 - Sumber primer: PMK 77 Tahun 2026 pada laman DJP dan JDIH Kemenkeu; penjelasan Kemenkeu. Draft 948 kata; meta title 42 karakter; meta description 149 karakter.
 - Catatan waktu: pemicu jadwal Minggu 29 November baru diterima Senin 30 November pukul 06.45 WIB. Tidak ada draft bertanggal 29 November di origin. Draft susulan menggunakan tanggal hari pengerjaan WIB dan ter-push pukul 06.48 WIB pada 30 November; tenggat Minggu 07.30 WIB tidak tercapai.
+
+## 2026-12-01 — Claude: kartu galeri beranda — ISA for LCE diganti Certificate in Business Valuation
+
+- Permintaan bro HE: pada galeri "Jejak Kompetensi / Aktivitas Profesional" di beranda, kartu "PPL: Penerapan ISA for LCE" diganti sertifikat Business Valuation.
+- Aset sudah tersedia di repo: `assets/certificates/cbv-batch-12-2026.webp`, berukuran 1400×990 — sama persis dengan gambar ISA for LCE yang digantikan, jadi tata letak grid tidak bergeser sama sekali dan tidak ada berkas gambar baru.
+- Judul dan keterangan diselaraskan dengan entri yang sudah ada di halaman `/galeri/` lengkap: "Certificate in Business Valuation (CBV)" · "Pelatihan Batch 12 · 9 September 2026" (EN: "Training, Batch 12 · 9 September 2026"), termasuk teks alt-nya.
+- Kedua beranda diubah: `index.html` dan `en/index.html`. Kartu PPL ISA for LCE tetap ada di halaman `/galeri/` lengkap beserta `assets/certificates/ppl-isa-for-lce-2026.webp` — hanya tidak lagi tampil di beranda.
+- Pengujian: `security-policy.mjs --apply` (tidak ada perubahan SRI karena CSS/JS tidak tersentuh); `security-audit.mjs` 181 halaman 0 error; `seo-audit.mjs` 0 error; 4 smoke test PASS; pemeriksaan visual baris sertifikat pada 1360 px — keempat gambar termuat, 0 error konsol.
