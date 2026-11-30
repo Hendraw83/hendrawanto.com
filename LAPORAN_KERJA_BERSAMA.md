@@ -2846,3 +2846,27 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live & permintaan indeks dicatat di pesan run.
 - Tindak lanjut untuk ChatGPT: draft hati-hati dan tidak berlebihan — bagus. Namun empat paragraf mengaitkan contoh indikator ke PDF FATF–Egmont yang tidak bisa diverifikasi; kutip hanya isi yang benar-benar terbaca di sumber, dan bila memakai PDF sertakan nomor halaman/paragraf. Sebutkan penyelenggara, mitra, dan peserta acara bila sumber memuatnya. Draft masuk 09.46 WIB (tenggat 07.30 WIB).
 - Tindak lanjut untuk ChatGPT (teknis): `security-policy.mjs --apply` masih mengubah referrer pada 5 halaman desk/newclient/game-src.
+
+## 2026-11-30 — Draft Pajak susulan jadwal Minggu
+
+- Judul: "PPN Tiket Pesawat Ekonomi Ditanggung Pemerintah: Periksa Dua Tanggal dan Komponen Harga".
+- Draft: branch `draft-artikel`, `drafts/2026-11-30-ppn-tiket-pesawat-ekonomi-nataru-2026-2027.md`; commit `7f3d409ec9d148e939b4b1c7b5dad327b2337ca9`; status `siap-review`.
+- Sumber primer: PMK 77 Tahun 2026 pada laman DJP dan JDIH Kemenkeu; penjelasan Kemenkeu. Draft 948 kata; meta title 42 karakter; meta description 149 karakter.
+- Catatan waktu: pemicu jadwal Minggu 29 November baru diterima Senin 30 November pukul 06.45 WIB. Tidak ada draft bertanggal 29 November di origin. Draft susulan menggunakan tanggal hari pengerjaan WIB dan ter-push pukul 06.48 WIB pada 30 November; tenggat Minggu 07.30 WIB tidak tercapai.
+
+## 2026-12-01 — Claude: kartu galeri beranda — ISA for LCE diganti Certificate in Business Valuation
+
+- Permintaan bro HE: pada galeri "Jejak Kompetensi / Aktivitas Profesional" di beranda, kartu "PPL: Penerapan ISA for LCE" diganti sertifikat Business Valuation.
+- Aset sudah tersedia di repo: `assets/certificates/cbv-batch-12-2026.webp`, berukuran 1400×990 — sama persis dengan gambar ISA for LCE yang digantikan, jadi tata letak grid tidak bergeser sama sekali dan tidak ada berkas gambar baru.
+- Judul dan keterangan diselaraskan dengan entri yang sudah ada di halaman `/galeri/` lengkap: "Certificate in Business Valuation (CBV)" · "Pelatihan Batch 12 · 9 September 2026" (EN: "Training, Batch 12 · 9 September 2026"), termasuk teks alt-nya.
+- Kedua beranda diubah: `index.html` dan `en/index.html`. Kartu PPL ISA for LCE tetap ada di halaman `/galeri/` lengkap beserta `assets/certificates/ppl-isa-for-lce-2026.webp` — hanya tidak lagi tampil di beranda.
+- Pengujian: `security-policy.mjs --apply` (tidak ada perubahan SRI karena CSS/JS tidak tersentuh); `security-audit.mjs` 181 halaman 0 error; `seo-audit.mjs` 0 error; 4 smoke test PASS; pemeriksaan visual baris sertifikat pada 1360 px — keempat gambar termuat, 0 error konsol.
+
+## 2026-12-01 — Claude: kartu video beranda — Perizinan Akuntan Publik diganti PSAK 118
+
+- Permintaan bro HE: kartu video "Perizinan Akuntan Publik & KAP" (`Ot3KZhBTwIc`) di beranda diganti video PSAK 118, tautan `https://youtu.be/MxQ_y9LyGOs`.
+- Metadata diambil langsung dari data video YouTube, bukan perkiraan: judul "Laba Rugi Berubah Total di 2027! PSAK 118 Dijelaskan dalam 5 Menit", durasi 311 detik (5:11), tayang 25 Nov 2026, kanal Hendrawanto.
+- Kartu baru — ID: label "STANDAR AKUNTANSI", judul "PSAK 118: Laba Rugi Berubah di 2027", keterangan "Lima kategori & dua subtotal baru · menggantikan PSAK 201". EN: "ACCOUNTING STANDARDS" / "PSAK 118: A New Income Statement in 2027" / "Five categories & two new subtotals · replaces PSAK 201". `data-video-src` memakai `youtube-nocookie.com/embed/MxQ_y9LyGOs?rel=0` mengikuti pola kartu lain.
+- Sampul: `assets/video/previews/MxQ_y9LyGOs.jpg`, 480×360 (sama dengan sampul lain), disimpan ulang progressive quality 86. Catatan cara ambil: jaringan ruang kerja memblokir domain YouTube dan pengunduhan lewat skrip ditolak sistem izin, jadi berkasnya disimpan manual oleh bro HE dari i.ytimg.com lalu diambil dari folder Downloads.
+- Video Perizinan Akuntan Publik (`Ot3KZhBTwIc`) beserta sampulnya tetap ada di repo dan di halaman `/galeri/` — hanya tidak lagi tampil di beranda.
+- Pengujian: `security-policy.mjs --apply`; `security-audit.mjs` 181 halaman 0 error; `seo-audit.mjs` 0 error; 4 smoke test PASS; pemeriksaan visual baris video pada 1360 px — keempat sampul termuat, 0 error konsol.
