@@ -2877,3 +2877,20 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: branch `draft-artikel`, `drafts/2026-12-01-amendemen-iaasb-pakar-eksternal-audit.md`; commit `476879826ddf39404eca6333a5432385ae59e001`; status `siap-review`.
 - Sumber primer: halaman dan naskah final amendemen IAASB, dasar kesimpulan IAASB, serta halaman SA 620 IAPI. Draft 1.019 kata; meta title 45 karakter; meta description 153 karakter.
 - Catatan waktu: draft ter-push ke origin pukul 06.30 WIB, sebelum tenggat 07.30 WIB.
+
+## 2026-12-01 06.38 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `0ece901875cad78e3d85eed32621173cc1bf2bfe` (diperiksa ulang tepat sebelum unggah).
+- Catatan jadwal: tidak ada run Berita Media pada 28 Nov 2026 di riwayat laporan; jendela riset 25 Nov–1 Des 2026.
+- Berita ditambah (ID+EN, 56 → 61 kartu, urut tanggal terbaru di atas):
+  - detikNews, 30 Nov 2026, Perkara Korupsi / Corruption Cases — KPK tahan 3 tersangka pengadaan fiktif BUMN, kerugian ≥Rp333,6 M per perhitungan BPKP: https://news.detik.com/berita/d-8777319/kpk-tahan-3-tersangka-kasus-proyek-fiktif-bumn-rugikan-negara-rp-333-6-m
+  - Republika, 30 Nov 2026, Kerugian Negara / State Loss — tuntutan perkara kuota haji: kerugian Rp622,09 M (audit BPK) dengan tiga komponen: https://news.republika.co.id/berita/tpbffp393/jaksa-kerugian-negara-di-perkara-kuota-haji-sentuh-rp622-miliar
+  - DDTCNews, 29 Nov 2026, Perpajakan / Taxation — Komisi XI DPR: restitusi hak WP; restitusi cair s.d. 31 Okt 2026 Rp208,68 T: https://news.ddtc.co.id/berita/nasional/1824506/dpr-tegaskan-restitusi-itu-hak-wajib-pajak-bukan-kebaikan-djp
+  - ANTARA, 29 Nov 2026, BPK & BPKP / BPK & BPKP — BPK serahkan LHP LK Konsolidasian BPI Danantara 2025, opini WTP; BPK auditor grup, KAP auditor komponen: https://www.antaranews.com/berita/5885747/bpk-serahkan-lhp-lk-konsolidasian-bpi-danantara-tahun-2025
+  - DDTCNews, 28 Nov 2026, Perpajakan / Taxation — uji materiil Pasal 25 ayat (4) UU KUP ("jebakan legal formal" keberatan) di MK: https://news.ddtc.co.id/berita/nasional/1824489/soroti-jebakan-legal-formal-dalam-keberatan-pajak-wp-gugat-uu-kup
+- Ditolak: Kompas.com WTP Danantara 25 Nov (peristiwa sama, robots menolak fetch; dipilih ANTARA); DDTC "Restitusi Jadi Sorotan DPR…" 30 Nov (rekap berita harian) dan "DPR Ingatkan Kebijakan Pajak…" 30 Nov serta emedia DPR 29 Nov (isi tumpang tindih dengan kartu restitusi); Media Indonesia IAPI Certified Sharia Auditor dan Kompas.id "DPR Siapkan Revisi Terbatas UU Tipikor" (gagal di-fetch, tanggal tak terverifikasi); Hukumonline RUU Keuangan Negara (15 Sep) & klarifikasi DEN/Luhut (22 Okt), Liputan6 putusan MK Tipikor (18 Des 2025), pengumuman OJK sanksi AP (Feb 2026) — di luar jendela. Tidak ditemukan berita IAI/DSAK/KSAP baru yang terverifikasi dalam jendela.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-01), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 181 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 61 kartu, filter "Kerugian Negara"/"State Loss" 7 dari 61.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: putusan PN Tipikor perkara kuota haji, terbitnya Perpres pengalihan Pengadilan Pajak ke MA (target akhir Nov 2026), perkembangan revisi terbatas UU Tipikor, putusan MK atas uji Pasal 25 ayat (4) UU KUP, dan PP PPh final royalti penulis.
