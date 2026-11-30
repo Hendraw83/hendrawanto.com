@@ -2870,3 +2870,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Sampul: `assets/video/previews/MxQ_y9LyGOs.jpg`, 480×360 (sama dengan sampul lain), disimpan ulang progressive quality 86. Catatan cara ambil: jaringan ruang kerja memblokir domain YouTube dan pengunduhan lewat skrip ditolak sistem izin, jadi berkasnya disimpan manual oleh bro HE dari i.ytimg.com lalu diambil dari folder Downloads.
 - Video Perizinan Akuntan Publik (`Ot3KZhBTwIc`) beserta sampulnya tetap ada di repo dan di halaman `/galeri/` — hanya tidak lagi tampil di beranda.
 - Pengujian: `security-policy.mjs --apply`; `security-audit.mjs` 181 halaman 0 error; `seo-audit.mjs` 0 error; 4 smoke test PASS; pemeriksaan visual baris video pada 1360 px — keempat sampul termuat, 0 error konsol.
+
+## 2026-12-01 — Draft Audit
+
+- Judul: "Amendemen IAASB tentang Pakar Eksternal: Apa yang Perlu Diperiksa Auditor?".
+- Draft: branch `draft-artikel`, `drafts/2026-12-01-amendemen-iaasb-pakar-eksternal-audit.md`; commit `476879826ddf39404eca6333a5432385ae59e001`; status `siap-review`.
+- Sumber primer: halaman dan naskah final amendemen IAASB, dasar kesimpulan IAASB, serta halaman SA 620 IAPI. Draft 1.019 kata; meta title 45 karakter; meta description 153 karakter.
+- Catatan waktu: draft ter-push ke origin pukul 06.30 WIB, sebelum tenggat 07.30 WIB.
