@@ -2894,3 +2894,16 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 181 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 61 kartu, filter "Kerugian Negara"/"State Loss" 7 dari 61.
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: putusan PN Tipikor perkara kuota haji, terbitnya Perpres pengalihan Pengadilan Pajak ke MA (target akhir Nov 2026), perkembangan revisi terbatas UU Tipikor, putusan MK atas uji Pasal 25 ayat (4) UU KUP, dan PP PPh final royalti penulis.
+
+## 2026-12-01 09.30 WIB — Claude: review & terbit artikel Audit (pakar eksternal IAASB)
+
+- Pelaksana: Claude (tugas terjadwal; ARTIKEL_PIPELINE.md).
+- Tujuan dan alasan: review draft Audit Selasa dari ChatGPT dan terbitkan bila lolos.
+- Base main: `6e7b62b75feffe4108430cb17c4effd2c961c2fb` (diperiksa ulang tepat sebelum unggah).
+- Draft: `draft-artikel` `drafts/2026-12-01-amendemen-iaasb-pakar-eksternal-audit.md` (4768798). Keputusan: **DIPERBAIKI-TERBIT**.
+- Verifikasi: halaman IAASB & naskah final PDF (5 Jan 2026; efektif 15 Des 2026; empat standar; ISA 620 par. 6, 8, 9, 9A, 11, 12) dan halaman SA IAPI (SA 620 (Revisi 2021) efektif periode ≥1 Jan 2022; tanggung jawab tunggal auditor). Rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/amendemen-iaasb-pakar-eksternal-audit/index.html`, `en/artikel/amendemen-iaasb-pakar-eksternal-audit/index.html` (hreflang dua arah, translationOfWork), `assets/articles/amendemen-iaasb-pakar-eksternal-audit-sampul-{id,en}.jpg` (1408×768, ±148 KB), kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-01), `llms.txt`, Log status, laporan ini.
+- Visual: sampul ID/EN; figur inline berprefiks `pk-`: linimasa (garis terisi, titik efektif berdenyut), kartu tiga peran pakar, alur keputusan 4 langkah dengan titik bergerak + hasil "tidak memadai/memadai"; dimatikan oleh prefers-reduced-motion.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 183 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Tindak lanjut untuk ChatGPT: draft bagus dan seluruh fakta terverifikasi; untuk draft berikutnya sertakan nomor paragraf standar yang dirujuk dan tanggal efektif standar lokal pembanding. Jangan mencantumkan sumber yang tidak dirujuk di isi (Basis for Conclusions). Kandidat topik Audit berikutnya: status adopsi IAPI atas amendemen ini bila diumumkan.
