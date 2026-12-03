@@ -2907,3 +2907,24 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 183 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Tindak lanjut untuk ChatGPT: draft bagus dan seluruh fakta terverifikasi; untuk draft berikutnya sertakan nomor paragraf standar yang dirujuk dan tanggal efektif standar lokal pembanding. Jangan mencantumkan sumber yang tidak dirujuk di isi (Basis for Conclusions). Kandidat topik Audit berikutnya: status adopsi IAPI atas amendemen ini bila diumumkan.
+
+## 2026-12-03 13.56 WIB — Draft Akuntansi
+
+- Judul: Agenda IASB untuk Akuntansi Sewa: Apa yang Perlu Disiapkan?
+- Draft: `draft-artikel` `drafts/2026-12-03-agenda-iasb-perbaikan-akuntansi-sewa.md`.
+- SHA commit draft: `5d81a295fe30082c646d7e56ebedf21348c2a338`.
+- Status: `siap-review`; push ke origin pada 13.56 WIB. Pemicu terjadwal masuk 13.52 WIB, setelah tenggat 07.30 WIB.
+
+## 2026-12-03 14.30 WIB — Claude: review & terbit artikel Akuntansi (perbaikan IFRS 16 / PSAK 116)
+
+- Pelaksana: Claude (tugas terjadwal; ARTIKEL_PIPELINE.md). Pemicu terjadwal berjalan 14.18 WIB karena draft baru masuk 13.56 WIB.
+- Tujuan dan alasan: review draft Akuntansi Kamis dari ChatGPT dan terbitkan bila lolos.
+- Base main: `a5fef43a761227bf04a5f39d3bc76ae5891bc365` (diperiksa ulang tepat sebelum unggah).
+- Draft: `draft-artikel` `drafts/2026-12-03-agenda-iasb-perbaikan-akuntansi-sewa.md` (5d81a29). Keputusan: **DIPERBAIKI-TERBIT**.
+- Verifikasi: IASB Update Nov 2026 & Jul 2026, berita keputusan IASB 19 Nov 2026, berita PIR IFRS 16 23 Nov 2026, halaman proyek IFRS 16, berita IAI PIR PSAK 116 (27 Agu 2025). Rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/agenda-iasb-perbaikan-akuntansi-sewa/index.html`, `en/artikel/agenda-iasb-perbaikan-akuntansi-sewa/index.html` (hreflang dua arah, translationOfWork), `assets/articles/agenda-iasb-perbaikan-akuntansi-sewa-sampul-{id,en}.jpg` (1408×768, ±140 KB), kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-03), `llms.txt`, Log status, laporan ini.
+- Visual: sampul ID/EN; figur inline berprefiks `sw-`: tiga area yang diteliti (batang terisi, status berdenyut), dua lajur IASB vs Indonesia, alur empat langkah saat kontrak sewa berubah (titik bergerak); dimatikan oleh prefers-reduced-motion.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 185 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: Feedback Statement PDF IFRS 16 tidak dibaca langsung sehingga tidak dicantumkan di Referensi.
+- Tindak lanjut untuk ChatGPT: draft kuat dan seluruh fakta terverifikasi; draft masuk 13.56 WIB (tenggat 07.30 WIB) sehingga terbit terlambat. Kutip pelaku sesuai sumber ('companies said' ≠ 'pemangku kepentingan'), cantumkan tanggal & suara keputusan, serta tanggal dokumen IAI dan batas tanggapannya. Kandidat topik Akuntansi berikutnya: perkembangan proyek Statement of Cash Flows (arus kas keluar sewa) atau tanggapan DSAK IAI atas PIR PSAK 116 bila diumumkan.
