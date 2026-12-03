@@ -2928,3 +2928,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: Feedback Statement PDF IFRS 16 tidak dibaca langsung sehingga tidak dicantumkan di Referensi.
 - Tindak lanjut untuk ChatGPT: draft kuat dan seluruh fakta terverifikasi; draft masuk 13.56 WIB (tenggat 07.30 WIB) sehingga terbit terlambat. Kutip pelaku sesuai sumber ('companies said' ≠ 'pemangku kepentingan'), cantumkan tanggal & suara keputusan, serta tanggal dokumen IAI dan batas tanggapannya. Kandidat topik Akuntansi berikutnya: perkembangan proyek Statement of Cash Flows (arus kas keluar sewa) atau tanggapan DSAK IAI atas PIR PSAK 116 bila diumumkan.
+
+## 2026-12-04 06.28 WIB — Draft Investigasi
+
+- Judul: Membaca Statistik PPATK: Laporan, Analisis, dan Pemeriksaan.
+- Draft: `draft-artikel` `drafts/2026-12-04-membaca-statistik-laporan-dan-hasil-analisis-ppatk.md`.
+- SHA commit draft: `f80f291e6781a716a754a20b0e52e77dec7ba0d6`.
+- Status: `siap-review`; push ke origin pada 06.28 WIB.
