@@ -2935,3 +2935,20 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: `draft-artikel` `drafts/2026-12-04-membaca-statistik-laporan-dan-hasil-analisis-ppatk.md`.
 - SHA commit draft: `f80f291e6781a716a754a20b0e52e77dec7ba0d6`.
 - Status: `siap-review`; push ke origin pada 06.28 WIB.
+
+## 2026-12-04 06.37 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `75b6ca5e8948d525a5ee13bfbab2db6a2cf893b9` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 1–4 Des 2026 (setelah run 1 Des 2026).
+- Berita ditambah (ID+EN, 61 → 66 kartu, urut tanggal terbaru di atas):
+  - Jawa Pos, 3 Des 2026, Regulasi & Profesi / Regulation & Profession — Kongres XV IAI memilih Prof. Akhsanul Khaq sebagai Ketua DPN IAI 2026–2030: https://www.jawapos.com/finance/2612030400/prof-akhsanul-khaq-pimpin-iai-2026-2030-kongres-xv-perkuat-arah-profesi-berkelanjutan
+  - ANTARA, 3 Des 2026, BPK & BPKP — Kementrans tuntaskan 26 rekomendasi BPK atas LK 2025 (WTP): https://www.antaranews.com/berita/5896343/kementrans-tuntaskan-26-rekomendasi-bpk-atas-laporan-keuangan-2025
+  - DDTCNews, 2 Des 2026, Perpajakan / Taxation — kajian kenaikan PTKP dan opsi itemized deduction (belum ada keputusan): https://news.ddtc.co.id/berita/nasional/1824585/kaji-kenaikan-ptkp-pemerintah-pertimbangkan-itemized-deduction
+  - ANTARA (Kalbar), 2 Des 2026, Perkara Korupsi / Corruption Cases — berkas 3 tersangka digitalisasi SPBU lengkap (tahap II 1 Des), kerugian Rp322,18 M per perhitungan auditor BPK: https://kalbar.antaranews.com/berita/725795/kpk-umumkan-berkas-tiga-tersangka-kasus-digitalisasi-spbu-lengkap
+  - DDTCNews, 1 Des 2026, Perpajakan / Taxation — KMK 57/MK/EF.2/2026 tarif bunga sanksi & imbalan bunga Desember 2026: https://news.ddtc.co.id/data-alat/tarif-bunga/1824546/tarif-bunga-sanksi-pajak-desember-2026-naik-ini-rinciannya
+- Ditolak: DDTC "Pemindahbukuan Deposit Non-FIFO di Coretax" 2 Des (bersumber kanal FAQ penyuluh, tanpa dasar regulasi; sudah ada dua kartu pajak); Bloomberg Technoz temuan BPK atas investasi Telkomsel (terbit 13 Mei 2026, di luar jendela); berita BPKP/kerugian negara dari media lokal kecil (Megapolis, TOP Indonesia, Monitor Indonesia — kredibilitas belum memadai); wartaekonomi/infobanknews IAI (peristiwa sama, dipilih Jawa Pos yang tanggalnya terverifikasi). Tidak ditemukan putusan MK/MA baru, terbitnya Perpres pengalihan Pengadilan Pajak, atau berita DSAK/KSAP baru yang terverifikasi dalam jendela.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-04), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 185 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 66 kartu, filter "Perpajakan"/"Taxation" 18 dari 66.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbitnya Perpres pengalihan Pengadilan Pajak ke MA, putusan PN Tipikor perkara kuota haji, perkembangan revisi terbatas UU Tipikor, hasil kajian kenaikan PTKP, dan program kerja DPN IAI 2026–2030.
