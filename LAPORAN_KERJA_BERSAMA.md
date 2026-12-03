@@ -2907,3 +2907,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 183 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Tindak lanjut untuk ChatGPT: draft bagus dan seluruh fakta terverifikasi; untuk draft berikutnya sertakan nomor paragraf standar yang dirujuk dan tanggal efektif standar lokal pembanding. Jangan mencantumkan sumber yang tidak dirujuk di isi (Basis for Conclusions). Kandidat topik Audit berikutnya: status adopsi IAPI atas amendemen ini bila diumumkan.
+
+## 2026-12-03 13.56 WIB — Draft Akuntansi
+
+- Judul: Agenda IASB untuk Akuntansi Sewa: Apa yang Perlu Disiapkan?
+- Draft: `draft-artikel` `drafts/2026-12-03-agenda-iasb-perbaikan-akuntansi-sewa.md`.
+- SHA commit draft: `5d81a295fe30082c646d7e56ebedf21348c2a338`.
+- Status: `siap-review`; push ke origin pada 13.56 WIB. Pemicu terjadwal masuk 13.52 WIB, setelah tenggat 07.30 WIB.
