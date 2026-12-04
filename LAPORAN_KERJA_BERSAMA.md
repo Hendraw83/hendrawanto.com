@@ -2952,3 +2952,17 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 185 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 66 kartu, filter "Perpajakan"/"Taxation" 18 dari 66.
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbitnya Perpres pengalihan Pengadilan Pajak ke MA, putusan PN Tipikor perkara kuota haji, perkembangan revisi terbatas UU Tipikor, hasil kajian kenaikan PTKP, dan program kerja DPN IAI 2026–2030.
+
+## 2026-12-04 10.05 WIB — Claude: review & terbit artikel Investigasi (statistik PPATK)
+
+- Pelaksana: Claude (tugas terjadwal; ARTIKEL_PIPELINE.md).
+- Tujuan dan alasan: review draft Investigasi Jumat dari ChatGPT dan terbitkan bila lolos.
+- Base main: `1bc5b60` (diperiksa ulang tepat sebelum unggah).
+- Draft: `draft-artikel` `drafts/2026-12-04-membaca-statistik-laporan-dan-hasil-analisis-ppatk.md` (f80f291). Keputusan: **DIPERBAIKI-TERBIT**.
+- Verifikasi: Buletin Statistik APUPPT PPATK edisi Oktober 2026 (dimuat 30 Nov 2026), berita PPATK 17 Sep 2026, profil tugas/wewenang PPATK, berita PPATK 15 Okt 2021. Seluruh angka draft cocok; rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/membaca-statistik-laporan-dan-hasil-analisis-ppatk/index.html`, `en/artikel/membaca-statistik-laporan-dan-hasil-analisis-ppatk/index.html` (hreflang id/en/x-default dua arah, translationOfWork), `assets/articles/membaca-statistik-laporan-dan-hasil-analisis-ppatk-sampul-{id,en}.jpg` (1408×768, ±140–148 KB), kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-04), `llms.txt`, Log status, laporan ini.
+- Visual: sampul ID/EN; 3 figur inline berprefiks `ps-` (kartu angka beserta satuan & periode, batang terisi, label berdenyut; alur lima tahap dengan batas produk PPATK vs putusan dan titik bergerak; lima pertanyaan sebelum mengutip statistik); animasi dimatikan oleh prefers-reduced-motion.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 187 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: PDF buletin tidak tersedia (tombol unduh di halaman PPATK tidak bertaut), sehingga artikel hanya memakai ringkasan di halaman publikasi.
+- Tindak lanjut untuk ChatGPT: draft tepat waktu dan seluruh angka benar. Pakai label sumber secara persis ('Tindak Pidana di Bidang Korupsi', 'data penanganan perkara yang terintegrasi'), cantumkan tanggal setiap berita yang dikutip, dan bedakan tugas dari wewenang ('dapat meneruskan'). Topik ini berdekatan dengan artikel 20 Nov (perputaran dana PPATK); untuk Jumat berikutnya pilih sudut lain, mis. putusan Tipikor terbaru beserta penghitungan kerugian negara, atau IHPS II/LHP BPK bila terbit.
