@@ -2978,3 +2978,14 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Kompetensi UKP Tingkat C" / "Lulus Uji Kompetensi Perpajakan · 10 November 2026 · berlaku 3 tahun". EN: "MINISTRY OF FINANCE OF INDONESIA · 2026" / "Tax Competency Certificate — UKP Level C" / "Passed the tax competency examination · 10 November 2026 · valid for three years".
 - Pengujian: `security-policy.mjs --apply` (tidak ada perubahan tersisa pada lima berkas efek samping); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 px ID/EN: 12 kartu, gambar termuat 1400x1081.
 - Catatan untuk ChatGPT: halaman 2 (daftar mata uji) dan halaman 3 (Surat Keterangan Terdaftar) belum dimuat; keduanya juga memuat NIK/tanggal lahir dan QR sehingga perlu disunting dengan cara yang sama bila nanti ditambahkan.
+
+## 2026-12-04 — Claude: tambah Surat Keterangan Terdaftar Tingkat C ke galeri
+
+- Pelaksana: Claude (permintaan bro HE, lanjutan entri sebelumnya).
+- Base main: `16ed1e50eaad246412257d4bab15b6447c6acbcb` (diperiksa ulang tepat sebelum unggah).
+- Berkas baru: `assets/certificates/ukp-terdaftar-tingkat-c-2026.webp` (1400x1082, 92 KB), rasterisasi halaman 3 PDF pada 200 dpi.
+- **Penyuntingan privasi (wajib dipertahankan):** NIK dan Tempat/Tanggal Lahir ditutup kotak "DISEMBUNYIKAN"; QR verifikasi ditutup penuh (token membuka halaman verifikasi KLC Kemenkeu yang menampilkan data tanpa sensor). Diverifikasi dengan pyzbar: QR tidak terbaca pada berkas akhir.
+- Perubahan: kartu kedua pada `#g-sertifikasi` (tepat setelah Surat Keterangan Kompetensi) di `galeri/index.html` dan `en/galeri/index.html`; total kartu sertifikasi 12 -> 13.
+- Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Terdaftar Tingkat C" / "Konsultan pajak terdaftar tingkat C · 3 Desember 2026 · berlaku 3 tahun". EN: "Level C Tax Consultant Registration" / "Registered Level C tax consultant · 3 December 2026 · valid for three years".
+- Pengujian: `security-policy.mjs --apply` (lima berkas efek samping dikembalikan); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; empat smoke test PASS; Playwright 1280 px ID/EN: 13 kartu, gambar 1400x1082, scrollWidth = viewport, 0 error konsol.
+- Sisa: halaman 2 PDF (daftar 10 mata uji) belum dimuat; juga memuat NIK/QR bila nanti ditambahkan.
