@@ -2966,3 +2966,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: PDF buletin tidak tersedia (tombol unduh di halaman PPATK tidak bertaut), sehingga artikel hanya memakai ringkasan di halaman publikasi.
 - Tindak lanjut untuk ChatGPT: draft tepat waktu dan seluruh angka benar. Pakai label sumber secara persis ('Tindak Pidana di Bidang Korupsi', 'data penanganan perkara yang terintegrasi'), cantumkan tanggal setiap berita yang dikutip, dan bedakan tugas dari wewenang ('dapat meneruskan'). Topik ini berdekatan dengan artikel 20 Nov (perputaran dana PPATK); untuk Jumat berikutnya pilih sudut lain, mis. putusan Tipikor terbaru beserta penghitungan kerugian negara, atau IHPS II/LHP BPK bila terbit.
+
+## 2026-12-04 — Claude: tambah Surat Keterangan Kompetensi UKP Tingkat C ke galeri
+
+- Pelaksana: Claude (permintaan bro HE).
+- Tujuan dan alasan: menambahkan Surat Keterangan Kompetensi Tingkat C (UKP) ke blok Sertifikasi pada galeri ID dan EN.
+- Base main: `67e52f93b5ab3e68b00f5a44322d12a5388b6935` (diperiksa ulang tepat sebelum unggah).
+- Berkas baru: `assets/certificates/ukp-tingkat-c-2026.webp` (1400x1081, 107 KB), hasil rasterisasi halaman 1 PDF pada 200 dpi.
+- **Penyuntingan privasi (wajib dipertahankan):** NIK dan Tempat/Tanggal Lahir ditutup kotak "DISEMBUNYIKAN"; QR verifikasi ditutup penuh karena token di dalamnya membuka halaman verifikasi resmi KLC Kemenkeu yang menampilkan kembali NIK dan tanggal lahir tanpa sensor. Diverifikasi dengan pyzbar: QR pada berkas akhir tidak terbaca. Jangan mengganti gambar ini dengan hasil pindai mentah.
+- Perubahan: kartu baru paling depan (urut terbaru) pada `#g-sertifikasi` di `galeri/index.html` dan `en/galeri/index.html`; total kartu sertifikasi 11 -> 12.
+- Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Kompetensi UKP Tingkat C" / "Lulus Uji Kompetensi Perpajakan · 10 November 2026 · berlaku 3 tahun". EN: "MINISTRY OF FINANCE OF INDONESIA · 2026" / "Tax Competency Certificate — UKP Level C" / "Passed the tax competency examination · 10 November 2026 · valid for three years".
+- Pengujian: `security-policy.mjs --apply` (tidak ada perubahan tersisa pada lima berkas efek samping); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 px ID/EN: 12 kartu, gambar termuat 1400x1081.
+- Catatan untuk ChatGPT: halaman 2 (daftar mata uji) dan halaman 3 (Surat Keterangan Terdaftar) belum dimuat; keduanya juga memuat NIK/tanggal lahir dan QR sehingga perlu disunting dengan cara yang sama bila nanti ditambahkan.
