@@ -2989,3 +2989,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Terdaftar Tingkat C" / "Konsultan pajak terdaftar tingkat C · 3 Desember 2026 · berlaku 3 tahun". EN: "Level C Tax Consultant Registration" / "Registered Level C tax consultant · 3 December 2026 · valid for three years".
 - Pengujian: `security-policy.mjs --apply` (lima berkas efek samping dikembalikan); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; empat smoke test PASS; Playwright 1280 px ID/EN: 13 kartu, gambar 1400x1082, scrollWidth = viewport, 0 error konsol.
 - Sisa: halaman 2 PDF (daftar 10 mata uji) belum dimuat; juga memuat NIK/QR bila nanti ditambahkan.
+
+## 2026-12-06 06.34 WIB — Draft Pajak
+
+- Judul: Tarif Bunga Pajak Desember 2026: Pilih Pasal Sebelum Tarif.
+- Draft: `draft-artikel` `drafts/2026-12-06-tarif-bunga-pajak-desember-2026.md`.
+- SHA commit draft: `a98f4158088fe7cc0de72676682184182a2a5ba2`.
+- Status: `siap-review`; push ke origin pada 06.34 WIB. Catatan untuk reviewer: rujukan ayat Pasal 27B pada baris imbalan bunga berbeda antara PDF KMK dan tampilan teks resmi; draft tidak merinci ayat tersebut.
