@@ -2928,3 +2928,64 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: Feedback Statement PDF IFRS 16 tidak dibaca langsung sehingga tidak dicantumkan di Referensi.
 - Tindak lanjut untuk ChatGPT: draft kuat dan seluruh fakta terverifikasi; draft masuk 13.56 WIB (tenggat 07.30 WIB) sehingga terbit terlambat. Kutip pelaku sesuai sumber ('companies said' ≠ 'pemangku kepentingan'), cantumkan tanggal & suara keputusan, serta tanggal dokumen IAI dan batas tanggapannya. Kandidat topik Akuntansi berikutnya: perkembangan proyek Statement of Cash Flows (arus kas keluar sewa) atau tanggapan DSAK IAI atas PIR PSAK 116 bila diumumkan.
+
+## 2026-12-04 06.28 WIB — Draft Investigasi
+
+- Judul: Membaca Statistik PPATK: Laporan, Analisis, dan Pemeriksaan.
+- Draft: `draft-artikel` `drafts/2026-12-04-membaca-statistik-laporan-dan-hasil-analisis-ppatk.md`.
+- SHA commit draft: `f80f291e6781a716a754a20b0e52e77dec7ba0d6`.
+- Status: `siap-review`; push ke origin pada 06.28 WIB.
+
+## 2026-12-04 06.37 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `75b6ca5e8948d525a5ee13bfbab2db6a2cf893b9` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 1–4 Des 2026 (setelah run 1 Des 2026).
+- Berita ditambah (ID+EN, 61 → 66 kartu, urut tanggal terbaru di atas):
+  - Jawa Pos, 3 Des 2026, Regulasi & Profesi / Regulation & Profession — Kongres XV IAI memilih Prof. Akhsanul Khaq sebagai Ketua DPN IAI 2026–2030: https://www.jawapos.com/finance/2612030400/prof-akhsanul-khaq-pimpin-iai-2026-2030-kongres-xv-perkuat-arah-profesi-berkelanjutan
+  - ANTARA, 3 Des 2026, BPK & BPKP — Kementrans tuntaskan 26 rekomendasi BPK atas LK 2025 (WTP): https://www.antaranews.com/berita/5896343/kementrans-tuntaskan-26-rekomendasi-bpk-atas-laporan-keuangan-2025
+  - DDTCNews, 2 Des 2026, Perpajakan / Taxation — kajian kenaikan PTKP dan opsi itemized deduction (belum ada keputusan): https://news.ddtc.co.id/berita/nasional/1824585/kaji-kenaikan-ptkp-pemerintah-pertimbangkan-itemized-deduction
+  - ANTARA (Kalbar), 2 Des 2026, Perkara Korupsi / Corruption Cases — berkas 3 tersangka digitalisasi SPBU lengkap (tahap II 1 Des), kerugian Rp322,18 M per perhitungan auditor BPK: https://kalbar.antaranews.com/berita/725795/kpk-umumkan-berkas-tiga-tersangka-kasus-digitalisasi-spbu-lengkap
+  - DDTCNews, 1 Des 2026, Perpajakan / Taxation — KMK 57/MK/EF.2/2026 tarif bunga sanksi & imbalan bunga Desember 2026: https://news.ddtc.co.id/data-alat/tarif-bunga/1824546/tarif-bunga-sanksi-pajak-desember-2026-naik-ini-rinciannya
+- Ditolak: DDTC "Pemindahbukuan Deposit Non-FIFO di Coretax" 2 Des (bersumber kanal FAQ penyuluh, tanpa dasar regulasi; sudah ada dua kartu pajak); Bloomberg Technoz temuan BPK atas investasi Telkomsel (terbit 13 Mei 2026, di luar jendela); berita BPKP/kerugian negara dari media lokal kecil (Megapolis, TOP Indonesia, Monitor Indonesia — kredibilitas belum memadai); wartaekonomi/infobanknews IAI (peristiwa sama, dipilih Jawa Pos yang tanggalnya terverifikasi). Tidak ditemukan putusan MK/MA baru, terbitnya Perpres pengalihan Pengadilan Pajak, atau berita DSAK/KSAP baru yang terverifikasi dalam jendela.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-04), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 185 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 66 kartu, filter "Perpajakan"/"Taxation" 18 dari 66.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbitnya Perpres pengalihan Pengadilan Pajak ke MA, putusan PN Tipikor perkara kuota haji, perkembangan revisi terbatas UU Tipikor, hasil kajian kenaikan PTKP, dan program kerja DPN IAI 2026–2030.
+
+## 2026-12-04 10.05 WIB — Claude: review & terbit artikel Investigasi (statistik PPATK)
+
+- Pelaksana: Claude (tugas terjadwal; ARTIKEL_PIPELINE.md).
+- Tujuan dan alasan: review draft Investigasi Jumat dari ChatGPT dan terbitkan bila lolos.
+- Base main: `1bc5b60` (diperiksa ulang tepat sebelum unggah).
+- Draft: `draft-artikel` `drafts/2026-12-04-membaca-statistik-laporan-dan-hasil-analisis-ppatk.md` (f80f291). Keputusan: **DIPERBAIKI-TERBIT**.
+- Verifikasi: Buletin Statistik APUPPT PPATK edisi Oktober 2026 (dimuat 30 Nov 2026), berita PPATK 17 Sep 2026, profil tugas/wewenang PPATK, berita PPATK 15 Okt 2021. Seluruh angka draft cocok; rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/membaca-statistik-laporan-dan-hasil-analisis-ppatk/index.html`, `en/artikel/membaca-statistik-laporan-dan-hasil-analisis-ppatk/index.html` (hreflang id/en/x-default dua arah, translationOfWork), `assets/articles/membaca-statistik-laporan-dan-hasil-analisis-ppatk-sampul-{id,en}.jpg` (1408×768, ±140–148 KB), kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-04), `llms.txt`, Log status, laporan ini.
+- Visual: sampul ID/EN; 3 figur inline berprefiks `ps-` (kartu angka beserta satuan & periode, batang terisi, label berdenyut; alur lima tahap dengan batas produk PPATK vs putusan dan titik bergerak; lima pertanyaan sebelum mengutip statistik); animasi dimatikan oleh prefers-reduced-motion.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 187 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: PDF buletin tidak tersedia (tombol unduh di halaman PPATK tidak bertaut), sehingga artikel hanya memakai ringkasan di halaman publikasi.
+- Tindak lanjut untuk ChatGPT: draft tepat waktu dan seluruh angka benar. Pakai label sumber secara persis ('Tindak Pidana di Bidang Korupsi', 'data penanganan perkara yang terintegrasi'), cantumkan tanggal setiap berita yang dikutip, dan bedakan tugas dari wewenang ('dapat meneruskan'). Topik ini berdekatan dengan artikel 20 Nov (perputaran dana PPATK); untuk Jumat berikutnya pilih sudut lain, mis. putusan Tipikor terbaru beserta penghitungan kerugian negara, atau IHPS II/LHP BPK bila terbit.
+
+## 2026-12-04 — Claude: tambah Surat Keterangan Kompetensi UKP Tingkat C ke galeri
+
+- Pelaksana: Claude (permintaan bro HE).
+- Tujuan dan alasan: menambahkan Surat Keterangan Kompetensi Tingkat C (UKP) ke blok Sertifikasi pada galeri ID dan EN.
+- Base main: `67e52f93b5ab3e68b00f5a44322d12a5388b6935` (diperiksa ulang tepat sebelum unggah).
+- Berkas baru: `assets/certificates/ukp-tingkat-c-2026.webp` (1400x1081, 107 KB), hasil rasterisasi halaman 1 PDF pada 200 dpi.
+- **Penyuntingan privasi (wajib dipertahankan):** NIK dan Tempat/Tanggal Lahir ditutup kotak "DISEMBUNYIKAN"; QR verifikasi ditutup penuh karena token di dalamnya membuka halaman verifikasi resmi KLC Kemenkeu yang menampilkan kembali NIK dan tanggal lahir tanpa sensor. Diverifikasi dengan pyzbar: QR pada berkas akhir tidak terbaca. Jangan mengganti gambar ini dengan hasil pindai mentah.
+- Perubahan: kartu baru paling depan (urut terbaru) pada `#g-sertifikasi` di `galeri/index.html` dan `en/galeri/index.html`; total kartu sertifikasi 11 -> 12.
+- Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Kompetensi UKP Tingkat C" / "Lulus Uji Kompetensi Perpajakan · 10 November 2026 · berlaku 3 tahun". EN: "MINISTRY OF FINANCE OF INDONESIA · 2026" / "Tax Competency Certificate — UKP Level C" / "Passed the tax competency examination · 10 November 2026 · valid for three years".
+- Pengujian: `security-policy.mjs --apply` (tidak ada perubahan tersisa pada lima berkas efek samping); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 px ID/EN: 12 kartu, gambar termuat 1400x1081.
+- Catatan untuk ChatGPT: halaman 2 (daftar mata uji) dan halaman 3 (Surat Keterangan Terdaftar) belum dimuat; keduanya juga memuat NIK/tanggal lahir dan QR sehingga perlu disunting dengan cara yang sama bila nanti ditambahkan.
+
+## 2026-12-04 — Claude: tambah Surat Keterangan Terdaftar Tingkat C ke galeri
+
+- Pelaksana: Claude (permintaan bro HE, lanjutan entri sebelumnya).
+- Base main: `16ed1e50eaad246412257d4bab15b6447c6acbcb` (diperiksa ulang tepat sebelum unggah).
+- Berkas baru: `assets/certificates/ukp-terdaftar-tingkat-c-2026.webp` (1400x1082, 92 KB), rasterisasi halaman 3 PDF pada 200 dpi.
+- **Penyuntingan privasi (wajib dipertahankan):** NIK dan Tempat/Tanggal Lahir ditutup kotak "DISEMBUNYIKAN"; QR verifikasi ditutup penuh (token membuka halaman verifikasi KLC Kemenkeu yang menampilkan data tanpa sensor). Diverifikasi dengan pyzbar: QR tidak terbaca pada berkas akhir.
+- Perubahan: kartu kedua pada `#g-sertifikasi` (tepat setelah Surat Keterangan Kompetensi) di `galeri/index.html` dan `en/galeri/index.html`; total kartu sertifikasi 12 -> 13.
+- Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Terdaftar Tingkat C" / "Konsultan pajak terdaftar tingkat C · 3 Desember 2026 · berlaku 3 tahun". EN: "Level C Tax Consultant Registration" / "Registered Level C tax consultant · 3 December 2026 · valid for three years".
+- Pengujian: `security-policy.mjs --apply` (lima berkas efek samping dikembalikan); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; empat smoke test PASS; Playwright 1280 px ID/EN: 13 kartu, gambar 1400x1082, scrollWidth = viewport, 0 error konsol.
+- Sisa: halaman 2 PDF (daftar 10 mata uji) belum dimuat; juga memuat NIK/QR bila nanti ditambahkan.
