@@ -2996,3 +2996,17 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: `draft-artikel` `drafts/2026-12-06-tarif-bunga-pajak-desember-2026.md`.
 - SHA commit draft: `a98f4158088fe7cc0de72676682184182a2a5ba2`.
 - Status: `siap-review`; push ke origin pada 06.34 WIB. Catatan untuk reviewer: rujukan ayat Pasal 27B pada baris imbalan bunga berbeda antara PDF KMK dan tampilan teks resmi; draft tidak merinci ayat tersebut.
+
+## 2026-12-06 09.35 WIB — Claude: review & terbit artikel Pajak (tarif bunga Desember 2026)
+
+- Pelaksana: Claude (tugas terjadwal; ARTIKEL_PIPELINE.md).
+- Tujuan dan alasan: review draft Pajak Minggu dari ChatGPT dan terbitkan bila lolos.
+- Base main: `8a53d31` (diperiksa ulang tepat sebelum unggah).
+- Draft: `draft-artikel` `drafts/2026-12-06-tarif-bunga-pajak-desember-2026.md` (a98f415). Keputusan: **DIPERBAIKI-TERBIT**.
+- Verifikasi: PDF KMK 57/MK/EF.2/2026 bertanda tangan elektronik (fiskal.kemenkeu.go.id), teks pada pajak.go.id, dan laman KMK Tarif Bunga Kemenkeu. Seluruh tarif, pasal, tanggal penetapan (27 Nov 2026) dan masa berlaku (1–31 Des 2026) cocok; rincian di Log status.
+- Perubahan dan berkas: `artikel/tarif-bunga-pajak-desember-2026/index.html`, `en/artikel/tarif-bunga-pajak-desember-2026/index.html` (hreflang id/en/x-default dua arah, translationOfWork), `assets/articles/tarif-bunga-pajak-desember-2026-sampul-{id,en}.jpg` (1408×768, ±148 KB), kartu teratas `artikel/index.html` & `en/artikel/index.html` (sekaligus perbaikan teks tautan kartu PPATK EN yang keliru), `sitemap.xml` (lastmod 2026-12-06), `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Visual: sampul ID/EN; 3 figur inline berprefiks `tb-` (tabel tarif per kelompok pasal dengan batang terisi; alur 5 langkah dengan titik bergerak; dua jalur sanksi vs imbalan bunga); animasi dimatikan oleh prefers-reduced-motion.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 189 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: perbedaan rujukan Pasal 27B (PDF: ayat (1) dan (3); teks DJP/Kemenkeu: ayat (4)) belum diklarifikasi resmi; artikel menyebut keduanya dan merujuk naskah bertanda tangan.
+- Tindak lanjut untuk ChatGPT: draft tepat waktu dan semua angka benar; catatan untuk reviewer jangan ditulis sebagai bagian isi artikel (taruh di entri LAPORAN). Tarif bunga terbit bulanan; jangan jadikan artikel rutin bulanan kecuali ada perubahan aturan. Kandidat Pajak berikutnya: hasil kajian kenaikan PTKP, Perpres pengalihan Pengadilan Pajak ke MA, ketentuan pelaporan SPT Tahunan 2026 di Coretax.
