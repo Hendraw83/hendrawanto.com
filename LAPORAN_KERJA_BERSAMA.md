@@ -3027,3 +3027,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 189 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 71 kartu, filter "Perpajakan"/"Taxation" 20 dari 71.
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbitnya Perpres pengalihan Pengadilan Pajak ke MA, nomor peraturan BPK yang menetapkan SPKN 2026 (bila diumumkan resmi), IHPS I 2026 dari sumber resmi BPK, perkembangan revisi UU Tipikor, dan hasil kajian kenaikan PTKP. SPKN 2026 juga layak menjadi topik artikel Audit.
+
+## 2026-12-08 06.27 WIB — Draft Audit
+
+- Judul: ISSA 5000 Segera Efektif: Apa Arti Statusnya di Indonesia?
+- Draft: `draft-artikel` `drafts/2026-12-08-issa-5000-asurans-keberlanjutan-indonesia.md`.
+- SHA commit draft: `298963e4e571649c6376bc192759e17154e9b9a5`.
+- Status: `siap-review`; push ke origin pada 06.27 WIB. Catatan reviewer: pastikan pengumuman terbaru IAPI tentang status final SAKb 5000 dan aturan regulator Indonesia sebelum terbit; draft memisahkan status internasional dan lokal.
