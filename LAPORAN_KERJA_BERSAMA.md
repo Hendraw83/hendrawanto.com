@@ -2989,3 +2989,41 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Isi kartu ID: "KEMENTERIAN KEUANGAN RI · 2026" / "Surat Keterangan Terdaftar Tingkat C" / "Konsultan pajak terdaftar tingkat C · 3 Desember 2026 · berlaku 3 tahun". EN: "Level C Tax Consultant Registration" / "Registered Level C tax consultant · 3 December 2026 · valid for three years".
 - Pengujian: `security-policy.mjs --apply` (lima berkas efek samping dikembalikan); `security-audit.mjs` 187 halaman 0 error; `seo-audit.mjs` 0 error; empat smoke test PASS; Playwright 1280 px ID/EN: 13 kartu, gambar 1400x1082, scrollWidth = viewport, 0 error konsol.
 - Sisa: halaman 2 PDF (daftar 10 mata uji) belum dimuat; juga memuat NIK/QR bila nanti ditambahkan.
+
+## 2026-12-06 06.34 WIB — Draft Pajak
+
+- Judul: Tarif Bunga Pajak Desember 2026: Pilih Pasal Sebelum Tarif.
+- Draft: `draft-artikel` `drafts/2026-12-06-tarif-bunga-pajak-desember-2026.md`.
+- SHA commit draft: `a98f4158088fe7cc0de72676682184182a2a5ba2`.
+- Status: `siap-review`; push ke origin pada 06.34 WIB. Catatan untuk reviewer: rujukan ayat Pasal 27B pada baris imbalan bunga berbeda antara PDF KMK dan tampilan teks resmi; draft tidak merinci ayat tersebut.
+
+## 2026-12-06 09.35 WIB — Claude: review & terbit artikel Pajak (tarif bunga Desember 2026)
+
+- Pelaksana: Claude (tugas terjadwal; ARTIKEL_PIPELINE.md).
+- Tujuan dan alasan: review draft Pajak Minggu dari ChatGPT dan terbitkan bila lolos.
+- Base main: `8a53d31` (diperiksa ulang tepat sebelum unggah).
+- Draft: `draft-artikel` `drafts/2026-12-06-tarif-bunga-pajak-desember-2026.md` (a98f415). Keputusan: **DIPERBAIKI-TERBIT**.
+- Verifikasi: PDF KMK 57/MK/EF.2/2026 bertanda tangan elektronik (fiskal.kemenkeu.go.id), teks pada pajak.go.id, dan laman KMK Tarif Bunga Kemenkeu. Seluruh tarif, pasal, tanggal penetapan (27 Nov 2026) dan masa berlaku (1–31 Des 2026) cocok; rincian di Log status.
+- Perubahan dan berkas: `artikel/tarif-bunga-pajak-desember-2026/index.html`, `en/artikel/tarif-bunga-pajak-desember-2026/index.html` (hreflang id/en/x-default dua arah, translationOfWork), `assets/articles/tarif-bunga-pajak-desember-2026-sampul-{id,en}.jpg` (1408×768, ±148 KB), kartu teratas `artikel/index.html` & `en/artikel/index.html` (sekaligus perbaikan teks tautan kartu PPATK EN yang keliru), `sitemap.xml` (lastmod 2026-12-06), `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Visual: sampul ID/EN; 3 figur inline berprefiks `tb-` (tabel tarif per kelompok pasal dengan batang terisi; alur 5 langkah dengan titik bergerak; dua jalur sanksi vs imbalan bunga); animasi dimatikan oleh prefers-reduced-motion.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 189 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 3 figur, 0 error konsol.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: perbedaan rujukan Pasal 27B (PDF: ayat (1) dan (3); teks DJP/Kemenkeu: ayat (4)) belum diklarifikasi resmi; artikel menyebut keduanya dan merujuk naskah bertanda tangan.
+- Tindak lanjut untuk ChatGPT: draft tepat waktu dan semua angka benar; catatan untuk reviewer jangan ditulis sebagai bagian isi artikel (taruh di entri LAPORAN). Tarif bunga terbit bulanan; jangan jadikan artikel rutin bulanan kecuali ada perubahan aturan. Kandidat Pajak berikutnya: hasil kajian kenaikan PTKP, Perpres pengalihan Pengadilan Pajak ke MA, ketentuan pelaporan SPT Tahunan 2026 di Coretax.
+
+## 2026-12-07 06.38 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `1332e5803d9593e9b7df604b86d13c7d4e76d448` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 3–7 Des 2026 (setelah run 4 Des 2026).
+- Berita ditambah (ID+EN, 66 → 71 kartu, urut tanggal terbaru di atas):
+  - DPR RI (E-Media), 5 Des 2026, Keuangan Negara / Public Finance — BAKN minta temuan BPK atas HPP pupuk bersubsidi 2025 (IHPS I 2026) di PT Pusri tidak terbawa ke skema subsidi baru (Perpres 113/2025): https://emedia.dpr.go.id/news/2026/12/05/bakn-minta-temuan-hpp-pusri-tak-terbawa-ke-skema-subsidi-baru
+  - DDTCNews, 5 Des 2026, Perpajakan / Taxation — program PSA (KEP-239/PJ/2026): penghapusan 100% bila pokok dilunasi paling lambat 31 Des 2026; ±23.000 WP, ±Rp1,4 T: https://news.ddtc.co.id/berita/nasional/1824678/djp-pastikan-seluruh-petugas-pajak-siap-bantu-wp-ikut-psa
+  - ANTARA, 4 Des 2026, Audit — BPK tekankan APIP memakai SPKN 2026 (pembaruan SPKN 2017; berlaku dua tahun sejak diundangkan): https://www.antaranews.com/berita/5898615/bpk-tekankan-apip-untuk-gunakan-spkn-2026
+  - CNBC Indonesia, 4 Des 2026, Perpajakan / Taxation — PMK 81/2026 (ubah PMK 190/PMK.04/2022) dokumen pelengkap pabean wajib saat PIB; berlaku 17 Des 2026: https://www.cnbcindonesia.com/news/20261204090246-4-791062/kemenkeu-ubah-aturan-impor-dokumen-wajib-diserahkan-saat-ajukan-pib
+  - tvOnenews, 3 Des 2026, Perkara Korupsi / Corruption Cases — vonis PN Tipikor Palembang perkara distribusi semen PT Semen Baturaja, kerugian negara >Rp74 M (kartu memakai jabatan, bukan nama terdakwa): https://www.tvonenews.com/daerah/sumatera/481814-rugikan-negara-rp74-miliar-mantan-direksi-semen-baturaja-divonis-10-tahun
+- Ditolak: DDTC "Ada 23.000 WP Ikut Program PSA" 3 Des (peristiwa sama, dipilih artikel 5 Des yang memuat dasar KEP & tenggat); Hukumonline "Kerugian Negara Masih Abu-abu, RUU Keuangan Negara…" (terbit 15 Sep 2026, di luar jendela); E-Media DPR temuan BPK Basarnas 3 Des (halaman error, tidak terverifikasi); RRI IHPS Rp49,28 T (gagal di-fetch); Detik KPK proyek fiktif Telkom group (sudah ada); berita Kejagung MBG/LPEI (peristiwa lama, Juli–Okt 2026); Bisnis epaper "BPK Laporkan Kerugian Negara di BUMN" 4 Des (paywall); berita korupsi dari media kecil (Monitor Indonesia, Radar Jogja/lokal). Tidak ditemukan putusan MK/MA baru, terbitnya Perpres pengalihan Pengadilan Pajak, atau berita DSAK/KSAP baru yang terverifikasi dalam jendela.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-07), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 189 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 71 kartu, filter "Perpajakan"/"Taxation" 20 dari 71.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbitnya Perpres pengalihan Pengadilan Pajak ke MA, nomor peraturan BPK yang menetapkan SPKN 2026 (bila diumumkan resmi), IHPS I 2026 dari sumber resmi BPK, perkembangan revisi UU Tipikor, dan hasil kajian kenaikan PTKP. SPKN 2026 juga layak menjadi topik artikel Audit.
