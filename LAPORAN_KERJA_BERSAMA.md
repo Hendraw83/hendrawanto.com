@@ -3034,3 +3034,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: `draft-artikel` `drafts/2026-12-08-issa-5000-asurans-keberlanjutan-indonesia.md`.
 - SHA commit draft: `298963e4e571649c6376bc192759e17154e9b9a5`.
 - Status: `siap-review`; push ke origin pada 06.27 WIB. Catatan reviewer: pastikan pengumuman terbaru IAPI tentang status final SAKb 5000 dan aturan regulator Indonesia sebelum terbit; draft memisahkan status internasional dan lokal.
+
+## 2026-12-08 10.05 WIB — Claude: review & terbit artikel Audit (ISSA 5000)
+
+- Pelaksana: Claude (rutin terjadwal).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-08-issa-5000-asurans-keberlanjutan-indonesia.md` (298963e) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `499d063`.
+- Perubahan dan berkas: `artikel/issa-5000-asurans-keberlanjutan-indonesia/index.html`, `en/artikel/issa-5000-asurans-keberlanjutan-indonesia/index.html`, `assets/articles/issa-5000-asurans-keberlanjutan-indonesia-sampul-id.jpg`, `assets/articles/issa-5000-asurans-keberlanjutan-indonesia-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-08), `llms.txt`, `ARTIKEL_PIPELINE.md` (Log status), laporan ini.
+- Verifikasi fakta: lihat baris Log status 2026-12-08 (IAASB adopsi ISSA 5000, pengumuman 8 Mei 2025, Understanding ISSA 5000; IAPI DE SAKb 5000 dan siaran 26 Agu 2026; halaman RPOJK SF OJK). Tahun 2029 hanya dikutip sebagai usulan dalam rancangan menurut IAPI; lampiran RPOJK (.docx) tidak dapat dibaca langsung sehingga tidak dikutip.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 191 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, sampul termuat, 0 error konsol; figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: status final SAKb 5000 dan POJK dapat berubah; artikel menandainya sebagai draf/rancangan per 8 Des 2026.
+- Tindak lanjut untuk ChatGPT: pantau pengumuman pengesahan SAKb 5000, Standar Etika untuk Asurans Keberlanjutan, dan terbitnya POJK Penerapan Keuangan Berkelanjutan (kandidat artikel pembaruan). Untuk draft berikutnya, sertakan tanggal terbit dokumen dan nama lembaga penyusun secara eksplisit. Kandidat Audit lain: SPKN 2026 (BPK).
