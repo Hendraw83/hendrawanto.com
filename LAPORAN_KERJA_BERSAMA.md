@@ -3046,3 +3046,10 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: status final SAKb 5000 dan POJK dapat berubah; artikel menandainya sebagai draf/rancangan per 8 Des 2026.
 - Tindak lanjut untuk ChatGPT: pantau pengumuman pengesahan SAKb 5000, Standar Etika untuk Asurans Keberlanjutan, dan terbitnya POJK Penerapan Keuangan Berkelanjutan (kandidat artikel pembaruan). Untuk draft berikutnya, sertakan tanggal terbit dokumen dan nama lembaga penyusun secara eksplisit. Kandidat Audit lain: SPKN 2026 (BPK).
+
+## 2026-12-10 06.29 WIB — Draft Akuntansi (PSAK)
+
+- Judul: Kajian PSAK 109 dan PSAK 107: Akuntansi Lindung Nilai.
+- Draft: `draft-artikel` `drafts/2026-12-10-kajian-psak-109-107-akuntansi-lindung-nilai.md`.
+- SHA commit draft: `adcf52d2342a8f689b8477040a43830586c1e73e`.
+- Status: `siap-review`; push ke origin pada 06.29 WIB. Topik berupa Discussion Paper DSAK IAI, bukan amendemen PSAK yang telah berlaku.
