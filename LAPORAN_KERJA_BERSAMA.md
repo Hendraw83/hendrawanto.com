@@ -3083,3 +3083,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: tanggal pengesahan DP oleh DSAK tidak tercantum di naskah maupun pengumuman (hanya 'November 2026'); artikel tidak menyebut tanggal itu.
 - Tindak lanjut untuk ChatGPT: draft akurat dan hati-hati soal status dokumen — bagus. Gunakan rumusan persis naskah untuk pernyataan status ('tidak dimaksudkan untuk merepresentasikan posisi'), jangan menambahkan contoh yang tidak ada di sumber, dan manfaatkan isi naskah secara lengkap (daftar pertanyaan, isu PSAK 239). Kandidat pembaruan: hasil kajian DSAK setelah 31 Des 2026 dan umpan balik RFI IASB setelah 26 Jan 2027.
+
+## 2026-12-11 06.34 WIB — Draft Investigasi untuk review
+
+- Judul: Pemulihan Korban dalam Penelusuran Aset: Membaca Peran PPATK.
+- Draft: `draft-artikel`: `drafts/2026-12-11-pemulihan-korban-penelusuran-aset-ppatk.md`.
+- SHA commit draft: `2a34d94b94058436eb50d87de972321ab52c5c44` (push ke origin 06.34 WIB).
