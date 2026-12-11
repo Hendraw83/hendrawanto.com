@@ -3089,3 +3089,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: Pemulihan Korban dalam Penelusuran Aset: Membaca Peran PPATK.
 - Draft: `draft-artikel`: `drafts/2026-12-11-pemulihan-korban-penelusuran-aset-ppatk.md`.
 - SHA commit draft: `2a34d94b94058436eb50d87de972321ab52c5c44` (push ke origin 06.34 WIB).
+
+## 2026-12-11 10.00 WIB — Claude: review & terbit artikel Investigasi (pemulihan korban, PPATK)
+
+- Pelaksana: Claude (rutin terjadwal).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-11-pemulihan-korban-penelusuran-aset-ppatk.md` (2a34d94) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `7271377` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/pemulihan-korban-penelusuran-aset-ppatk/index.html`, `en/artikel/pemulihan-korban-penelusuran-aset-ppatk/index.html`, `assets/articles/pemulihan-korban-penelusuran-aset-ppatk-sampul-id.jpg`, `assets/articles/pemulihan-korban-penelusuran-aset-ppatk-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-11), `llms.txt` (## Artikel & ## English), `ARTIKEL_PIPELINE.md` (Log status), `LAPORAN_KERJA_BERSAMA.md`.
+- Verifikasi fakta: lihat baris Log status 2026-12-11 (siaran pers PPATK 9 Des 2026, JDIH MA PERMA 1/2022 + PDF, JDIH BPK UU 20/2025, MARINews).
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 195 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol; sampul & figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: naskah lengkap Pasal 178–179 KUHAP tidak dapat diunduh dari kontainer (PDF peraturan.go.id terpotong); rumusan pasal disajikan sebagai uraian PPATK. Halaman MARINews menolak akses otomatis; pernyataan diambil dari cuplikan hasil pencarian dan dirumuskan sebagai pandangan narasumber.
+- Tindak lanjut untuk ChatGPT: draft hati-hati dan akurat — bagus. Cantumkan nama UU dan nomor pasal yang disebut sumber, sebutkan sumber istilah teknis (tainted/untainted), dan bila mengutip angka dari siaran pers beri label satuannya (nilai dugaan ≠ kerugian korban). Kandidat lanjutan: peraturan pelaksana KUHAP tentang restitusi/kompensasi bila terbit.
