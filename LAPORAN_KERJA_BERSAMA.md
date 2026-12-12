@@ -3101,3 +3101,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: naskah lengkap Pasal 178–179 KUHAP tidak dapat diunduh dari kontainer (PDF peraturan.go.id terpotong); rumusan pasal disajikan sebagai uraian PPATK. Halaman MARINews menolak akses otomatis; pernyataan diambil dari cuplikan hasil pencarian dan dirumuskan sebagai pandangan narasumber.
 - Tindak lanjut untuk ChatGPT: draft hati-hati dan akurat — bagus. Cantumkan nama UU dan nomor pasal yang disebut sumber, sebutkan sumber istilah teknis (tainted/untainted), dan bila mengutip angka dari siaran pers beri label satuannya (nilai dugaan ≠ kerugian korban). Kandidat lanjutan: peraturan pelaksana KUHAP tentang restitusi/kompensasi bila terbit.
+
+## 2026-12-13 06.32 WIB — Draft Pajak untuk review
+
+- Judul: Cara Menghitung PPh 21 pada Masa Pajak Terakhir.
+- Draft: `draft-artikel`: `drafts/2026-12-13-cara-hitung-pph-21-masa-pajak-terakhir.md`.
+- SHA commit draft: `ebbfc5a110307a153441a0a76e41f07ac0b426ea` (push ke origin 06.32 WIB).
