@@ -3140,3 +3140,7 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Login akun **Demo** / sandi **123456** (hash SHA-256 di sheet Pengguna; sesi 6 jam; kunci 10 menit setelah 8 gagal). Deteksi konflik versi antar-pengguna.
 - File statis lama (`app.css`, `data/engine/ui/trx/modul.js`) dihapus dari situs; sumber tetap di folder kerja Claude `sak-he/src` (+ `apps-script/`).
 - Kartu Tools › Sistem Akuntansi (ID/EN) menyebut akun Demo.
+
+## 2026-12-13 — Claude: SAK-HE revisi (Apps Script Versi 2)
+- Tagline jadi "Sistem Akuntansi Keuangan" (app, halaman /sak-he/, kartu Tools ID/EN, gambar OG); perusahaan demo jadi "PT Demo Indo" (data server dimigrasi otomatis); menu "Dasbor" → "Dashboard"; teks akun demo & catatan Google Sheets dihapus dari layar login.
+- Perbaikan: cetak (laporan/invoice) sebelumnya kosong karena #print bukan anak langsung body; logo splash tembus di layar login (HtmlService tanpa aturan [hidden]).
