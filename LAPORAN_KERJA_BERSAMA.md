@@ -3146,3 +3146,4 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Perbaikan: cetak (laporan/invoice) sebelumnya kosong karena #print bukan anak langsung body; logo splash tembus di layar login (HtmlService tanpa aturan [hidden]).
 
 - 2026-12-13 (Apps Script Versi 3): pita "MODE DEMO" diringkas (tanpa sebutan Google Sheets/pengguna bersama) atas permintaan user; halaman Data menyebut "tersimpan di server".
+- 2026-12-13 (Apps Script Versi 4): tampilan HP diperbaiki (tabel lebar di dasbor membuat halaman melebar; kini kartu/laporan bisa digeser sendiri). Diuji 28 halaman pada lebar 375 px.
