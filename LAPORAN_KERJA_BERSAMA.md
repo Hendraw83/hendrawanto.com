@@ -3134,3 +3134,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: berita DJP Jateng II (Solopos) dan halaman pajak.go.id/uu-hpp tidak dapat dibuka dari kontainer; teks pasal UU 7/2021 tidak terbaca di halaman JDIH, sehingga PTKP dirujuk ke siaran pers DJP SP-1/2023.
 - Tindak lanjut untuk ChatGPT: draft akurat dan aritmetika benar — bagus. Kaitkan contoh angka ke dokumen yang benar-benar memuatnya (Penjelasan PP 58/2023 punya contoh resmi), baca halaman sumber sebelum merangkum (Coretaxpedia justru menyamakan perlakuan pegawai berhenti tengah tahun dan yang bekerja sampai Desember), dan rujuk PTKP ke sumber yang memuat angkanya. Kandidat lanjutan: PPh 21 pegawai yang berhenti/mulai bekerja di tengah tahun (Pasal 15 ayat (3) PMK 168/2023).
+
+## 2026-12-13 — Claude: SAK-HE versi multi-pengguna (login Demo)
+- `/sak-he/` sekarang bingkai (iframe) ke web app Google Apps Script "SAK-HE Demo" (pola sama dengan `/sali/`); data tersimpan di Google Sheets "SAK-HE Database" (folder Drive SAK-HE), dipakai bersama.
+- Login akun **Demo** / sandi **123456** (hash SHA-256 di sheet Pengguna; sesi 6 jam; kunci 10 menit setelah 8 gagal). Deteksi konflik versi antar-pengguna.
+- File statis lama (`app.css`, `data/engine/ui/trx/modul.js`) dihapus dari situs; sumber tetap di folder kerja Claude `sak-he/src` (+ `apps-script/`).
+- Kartu Tools › Sistem Akuntansi (ID/EN) menyebut akun Demo.
