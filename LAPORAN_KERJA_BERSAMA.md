@@ -3144,3 +3144,5 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 ## 2026-12-13 — Claude: SAK-HE revisi (Apps Script Versi 2)
 - Tagline jadi "Sistem Akuntansi Keuangan" (app, halaman /sak-he/, kartu Tools ID/EN, gambar OG); perusahaan demo jadi "PT Demo Indo" (data server dimigrasi otomatis); menu "Dasbor" → "Dashboard"; teks akun demo & catatan Google Sheets dihapus dari layar login.
 - Perbaikan: cetak (laporan/invoice) sebelumnya kosong karena #print bukan anak langsung body; logo splash tembus di layar login (HtmlService tanpa aturan [hidden]).
+
+- 2026-12-13 (Apps Script Versi 3): pita "MODE DEMO" diringkas (tanpa sebutan Google Sheets/pengguna bersama) atas permintaan user; halaman Data menyebut "tersimpan di server".
