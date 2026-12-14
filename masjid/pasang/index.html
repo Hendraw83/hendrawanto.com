@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- security-baseline:start -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- security-baseline:end -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pasang SIM Masjid untuk masjid Anda — gratis untuk DKM</title>
+<meta name="description" content="Panduan memasang SIM Masjid (gratis untuk DKM) di akun Google masjid Anda sendiri: buat salinan, terapkan sebagai aplikasi web, isi nama masjid dan akun Admin.">
+<meta name="theme-color" content="#0f5c45">
+<link rel="icon" href="/masjid/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pasang SIM Masjid untuk masjid Anda — gratis untuk DKM">
+<meta property="og:description" content="Kas masjid, laporan Jumat, laporan keuangan ISAK 335, ZIS, qurban, kegiatan, inventaris dan anggaran. Data tersimpan di Google Drive pengurus sendiri.">
+<meta property="og:url" content="https://hendrawanto.com/masjid/pasang/">
+<style>
+  :root { --em:#0f5c45; --em2:#13805f; --gold:#e9c46a; --ink:#14231d; --mut:#56665f; --line:#dfe7e3; --bg:#fbfaf6; --card:#fff }
+  * { box-sizing:border-box }
+  html { -webkit-text-size-adjust:100% }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 system-ui,"Segoe UI",Roboto,sans-serif }
+  a { color:var(--em2) }
+  header { background:linear-gradient(160deg,#052219,#0f5c45 70%,#13805f); color:#fff; padding:44px 20px 40px }
+  .w { max-width:860px; margin:0 auto }
+  header .brand { display:flex; align-items:center; gap:14px; margin-bottom:18px }
+  header .brand b { font-size:22px; letter-spacing:.02em }
+  header h1 { font-size:clamp(28px,5vw,42px); line-height:1.15; margin:0 0 12px }
+  header h1 span { color:var(--gold) }
+  header p { margin:0; color:#d8ece3; max-width:640px }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:20px }
+  .chips span { background:rgb(255 255 255/.12); border:1px solid rgb(255 255 255/.25); border-radius:999px; padding:4px 14px; font-size:14px }
+  main { padding:28px 20px 40px }
+  h2 { font-size:24px; margin:40px 0 12px; color:var(--em) }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px 22px; margin:14px 0 }
+  .box.gold { border-left:6px solid var(--gold) }
+  ol.langkah { list-style:none; counter-reset:n; padding:0; margin:0 }
+  ol.langkah > li { counter-increment:n; position:relative; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px 22px 18px 76px; margin:14px 0 }
+  ol.langkah > li::before { content:counter(n); position:absolute; left:20px; top:18px; width:40px; height:40px; border-radius:50%; background:var(--em); color:#fff; font-weight:800; display:grid; place-items:center; font-size:19px }
+  ol.langkah h3 { margin:0 0 6px; font-size:19px }
+  ol.langkah ul, ol.langkah ol { margin:6px 0 0; padding-left:20px }
+  .tombol { display:inline-block; background:var(--em); color:#fff; text-decoration:none; font-weight:700; border-radius:12px; padding:12px 22px; margin:8px 8px 0 0 }
+  .tombol.alt { background:#fff; color:var(--em); border:2px solid var(--em) }
+  kbd, .ui { font:600 15px/1.2 system-ui,sans-serif; background:#eef5f1; border:1px solid #cfe1d8; border-radius:7px; padding:2px 7px; white-space:nowrap }
+  table { border-collapse:collapse; width:100%; font-size:15px; margin-top:8px }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top }
+  th { background:#eef5f1 }
+  .kecil { font-size:14px; color:var(--mut) }
+  footer { border-top:1px solid var(--line); padding:24px 20px 40px; color:var(--mut); font-size:15px }
+  @media (max-width:520px) { ol.langkah > li { padding-left:22px; padding-top:70px } ol.langkah > li::before { top:18px } }
+  @media print { header { background:#0f5c45 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact } .tombol { border:1px solid #0f5c45 } ol.langkah > li, .box { break-inside:avoid } }
+</style>
+</head>
+<body>
+<header>
+  <div class="w">
+    <div class="brand"><img src="/masjid/logo.svg" width="48" height="48" alt=""><b>SIM Masjid</b></div>
+    <h1>Pasang SIM Masjid untuk <span>masjid Anda</span></h1>
+    <p>Gratis untuk DKM dan takmir. Setiap masjid memakai salinannya sendiri, dengan nama masjid sendiri. Datanya tersimpan di Google Drive akun pengurus, bukan di server orang lain.</p>
+    <div class="chips"><span>± 10 menit</span><span>Cukup sekali</span><span>Butuh akun Google</span><span>Lebih mudah di laptop</span></div>
+  </div>
+</header>
+<main class="w">
+
+  <div class="box gold">
+    <b>Sebelum mulai</b>
+    <ul>
+      <li>Siapkan <b>akun Google khusus masjid</b>, misalnya <i>masjidnurulhuda.bekasi@gmail.com</i>. Dengan begitu data tidak ikut pindah atau hilang saat pengurus berganti.</li>
+      <li>Langkah 1 sampai 4 sebaiknya dikerjakan di laptop atau komputer. Setelah terpasang, aplikasinya nyaman dipakai di HP.</li>
+      <li>Ingin melihat-lihat dulu? Coba demonya di <a href="/masjid/">hendrawanto.com/masjid</a> dengan nama <b>Bendahara</b>, PIN <b>123456</b>.</li>
+    </ul>
+  </div>
+
+  <h2>Langkah pemasangan</h2>
+  <ol class="langkah">
+    <li>
+      <h3>Buat salinan aplikasi</h3>
+      <p>Masuk ke akun Google masjid, lalu buka link salinan berikut:</p>
+      <a class="tombol" href="https://script.google.com/d/1QGmYUn9kS1fVb6J4HX0Vqy9pPL_HX6O9saN2qD9dMsZTcZU_6aNO4iNt/edit?usp=sharing" rel="noopener">Buka proyek SIM Masjid</a>
+      <ul>
+        <li>Di menu kiri, klik <span class="ui">ⓘ Ringkasan</span>.</li>
+        <li>Di kanan atas, klik ikon <span class="ui">⧉ Buat salinan</span>.</li>
+        <li>Salinan terbuka sebagai proyek milik Anda. Boleh diganti namanya, misalnya <i>SIM Masjid Nurul Huda</i>, dengan mengklik judul di atas.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Terapkan sebagai aplikasi web</h3>
+      <ul>
+        <li>Klik tombol biru <span class="ui">Terapkan</span> → <span class="ui">Deployment baru</span>.</li>
+        <li>Klik ikon roda gigi di samping <i>Pilih jenis</i> → pilih <span class="ui">Aplikasi web</span>.</li>
+        <li>Isi: <b>Deskripsi</b> = SIM Masjid, <b>Jalankan sebagai</b> = <span class="ui">Saya</span>, <b>Yang memiliki akses</b> = <span class="ui">Siapa saja</span>.</li>
+        <li>Klik <span class="ui">Terapkan</span>.</li>
+      </ul>
+      <p class="kecil">"Siapa saja" artinya halaman aplikasinya bisa dibuka dari HP mana pun. Isinya tetap terkunci: hanya orang yang Anda beri nama pengguna dan PIN yang bisa masuk.</p>
+    </li>
+    <li>
+      <h3>Beri izin akses</h3>
+      <ul>
+        <li>Klik <span class="ui">Izinkan akses</span>, lalu pilih akun Google masjid.</li>
+        <li>Jika muncul <i>"Google belum memverifikasi aplikasi ini"</i>, klik <span class="ui">Lanjutan</span> → <span class="ui">Buka … (tidak aman)</span> → <span class="ui">Izinkan</span>.</li>
+      </ul>
+      <p class="kecil">Peringatan ini wajar untuk aplikasi pribadi yang berjalan di akun Anda sendiri. Izinnya dipakai untuk membuat Google Sheet database dan cadangan harian di Drive Anda. Tidak ada data yang dikirim ke pembuat aplikasi.</p>
+    </li>
+    <li>
+      <h3>Buka aplikasi dan isi data masjid</h3>
+      <ul>
+        <li>Salin <b>URL Aplikasi web</b> (berakhiran <code>/exec</code>), lalu buka di browser.</li>
+        <li>Layar <b>Pasang SIM Masjid</b> akan muncul. Isi nama masjid, kota, ketua DKM, alamat, bendahara, serta <b>nama pengguna dan PIN Admin</b> (6 digit, hindari 123456 atau tanggal lahir).</li>
+        <li>Klik <span class="ui">Pasang dan masuk</span>. Database "SIM Masjid – Database" otomatis dibuat di folder <i>SIM Masjid</i> di Google Drive.</li>
+      </ul>
+      <p class="kecil">Kerjakan langkah ini segera setelah langkah 2. Layar pemasangan hanya muncul sekali, yaitu sebelum ada akun Admin.</p>
+    </li>
+    <li>
+      <h3>Tambahkan pengurus lain</h3>
+      <ul>
+        <li>Saat masuk sebagai Admin, klik <span class="ui">Buka database</span> di kanan atas, lalu buka sheet <b>Pengguna</b>.</li>
+        <li>Tambahkan satu baris per orang: <b>Nama</b> | <b>Peran</b> | <b>PIN 6 digit</b> | <b>Ya</b>.</li>
+      </ul>
+      <table>
+        <tr><th>Peran</th><th>Hak akses</th></tr>
+        <tr><td>Admin</td><td>Semua menu, termasuk Pengaturan dan database</td></tr>
+        <tr><td>Bendahara</td><td>Mencatat dan mengubah transaksi, ZIS, qurban, kegiatan, inventaris, anggaran</td></tr>
+        <tr><td>Pengurus</td><td>Melihat semua data dan laporan, tidak bisa mengubah</td></tr>
+      </table>
+      <p class="kecil">Setiap orang bisa mengganti PIN-nya sendiri lewat tombol <span class="ui">Ganti PIN</span>. Untuk mematikan akun, ubah kolom Aktif menjadi "Tidak".</p>
+    </li>
+    <li>
+      <h3>Mulai pakai</h3>
+      <ul>
+        <li>Buka menu <span class="ui">Pengaturan</span>: lengkapi profil dan isi <b>saldo awal</b> kas dan bank.</li>
+        <li>Catat penerimaan dan pengeluaran di <span class="ui">Transaksi</span>. Laporan kas Jumat dan laporan keuangan ISAK 335 tersusun otomatis.</li>
+        <li>Bagikan link <code>/exec</code> ke pengurus. Di HP: Chrome <span class="ui">⋮</span> → <span class="ui">Tambahkan ke layar utama</span>.</li>
+        <li>Menu <span class="ui">Panduan</span> di dalam aplikasi menjelaskan setiap menu.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2>Pertanyaan yang sering muncul</h2>
+  <div class="box">
+    <p><b>Apakah benar gratis?</b><br>Ya. Aplikasinya berjalan di akun Google masjid sendiri (Apps Script dan Google Sheets), sehingga tidak ada biaya server.</p>
+    <p><b>Bagaimana kalau lupa PIN?</b><br>Admin bisa membuka sheet <i>Pengguna</i> dan mengisi PIN baru. Jika Admin sendiri yang lupa, buka Google Drive akun masjid, buka "SIM Masjid – Database", lalu ubah PIN di sheet <i>Pengguna</i>.</p>
+    <p><b>Apakah ada cadangan data?</b><br>Ada. Setiap malam salinan database otomatis disimpan di folder <i>SIM Masjid/Cadangan</i>, dan 14 cadangan terakhir disimpan.</p>
+    <p><b>Bolehkah mengubah isi sheet langsung?</b><br>Sebaiknya semua pencatatan dilakukan lewat aplikasi. Jangan mengubah kolom "Data (JSON)", karena kolom itu yang dibaca aplikasi.</p>
+    <p><b>Satu akun Google untuk beberapa masjid?</b><br>Bisa, tetapi buat salinan terpisah untuk setiap masjid (ulangi langkah 1–4). Lebih rapi lagi jika setiap masjid memakai akun Google sendiri.</p>
+  </div>
+
+  <div class="box gold">
+    <b>Butuh bantuan?</b> Tulis komentar <b>"MAU + nama masjid"</b> di video SIM Masjid (TikTok @hendrawant0 atau YouTube), atau hubungi lewat <a href="https://hendrawanto.com">hendrawanto.com</a>.
+    <div><a class="tombol" href="/masjid/">Coba demo</a><a class="tombol alt" href="https://hendrawanto.com">hendrawanto.com</a></div>
+  </div>
+</main>
+<footer>
+  <div class="w">SIM Masjid dibuat oleh Hendrawanto., SE., Ak., CA., CLI., ASEANCPA., CFI., CPA. · Laporan keuangan mengacu pada ISAK 335, dana ZIS pada PSAK 409 · <a href="https://hendrawanto.com">hendrawanto.com</a></div>
+</footer>
+</body>
+</html>
