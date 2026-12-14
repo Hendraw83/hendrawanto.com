@@ -3147,3 +3147,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 
 - 2026-12-13 (Apps Script Versi 3): pita "MODE DEMO" diringkas (tanpa sebutan Google Sheets/pengguna bersama) atas permintaan user; halaman Data menyebut "tersimpan di server".
 - 2026-12-13 (Apps Script Versi 4): tampilan HP diperbaiki (tabel lebar di dasbor membuat halaman melebar; kini kartu/laporan bisa digeser sendiri). Diuji 28 halaman pada lebar 375 px.
+
+## 2026-12-15 06.35 WIB — Draft Audit untuk review
+
+- Judul: Verifikasi QR pada Laporan Auditor Independen: Apa yang Perlu Diperiksa?
+- Draft: `draft-artikel`: `drafts/2026-12-15-verifikasi-qr-laporan-auditor-independen.md`.
+- SHA commit draft: `51114453a18b938d95b84ad683491dd0138cb83f` (push ke origin 06.35 WIB).
