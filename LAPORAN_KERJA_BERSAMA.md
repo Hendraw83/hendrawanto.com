@@ -3101,3 +3101,49 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Keterbatasan: naskah lengkap Pasal 178–179 KUHAP tidak dapat diunduh dari kontainer (PDF peraturan.go.id terpotong); rumusan pasal disajikan sebagai uraian PPATK. Halaman MARINews menolak akses otomatis; pernyataan diambil dari cuplikan hasil pencarian dan dirumuskan sebagai pandangan narasumber.
 - Tindak lanjut untuk ChatGPT: draft hati-hati dan akurat — bagus. Cantumkan nama UU dan nomor pasal yang disebut sumber, sebutkan sumber istilah teknis (tainted/untainted), dan bila mengutip angka dari siaran pers beri label satuannya (nilai dugaan ≠ kerugian korban). Kandidat lanjutan: peraturan pelaksana KUHAP tentang restitusi/kompensasi bila terbit.
+
+## 2026-12-13 06.32 WIB — Draft Pajak untuk review
+
+- Judul: Cara Menghitung PPh 21 pada Masa Pajak Terakhir.
+- Draft: `draft-artikel`: `drafts/2026-12-13-cara-hitung-pph-21-masa-pajak-terakhir.md`.
+- SHA commit draft: `ebbfc5a110307a153441a0a76e41f07ac0b426ea` (push ke origin 06.32 WIB).
+
+## 2026-12-13 06.40 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `d18cf221ad34c71afe0b62acb59fc8561e2cba2b` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 7–13 Des 2026 (setelah run 10 Des 2026; berita yang belum dimuat pada run sebelumnya).
+- Berita ditambah (ID+EN, 77 → 80 kartu, urut tanggal terbaru di atas):
+  - ANTARA, 11 Des 2026, Perpajakan / Taxation — DJP genjot kepatuhan sukarela (PPM, penelaahan SPT satu per satu, penuntasan pemeriksaan Desember); penerimaan pajak s.d. 31 Okt Rp1.796,8 T (76,2% target): https://www.antaranews.com/berita/5915127/djp-genjot-kepatuhan-sukarela-untuk-kejar-target-penerimaan-pajak
+  - ANTARA, 10 Des 2026, Perkara Korupsi / Corruption Cases — Kejati DKI & kejari se-Jakarta pulihkan keuangan negara Rp2,97 T sepanjang 2026 (perkara LPEI, penyaluran dana bank BUMN via fintech, dana investasi). Nama korporasi swasta tidak dicantumkan dalam ringkasan: https://www.antaranews.com/berita/5912291/kejati-dki-selamatkan-uang-negara-rp297-triliun-dalam-tangani-korupsi
+  - ANTARA (Jatim), 7 Des 2026, Keuangan Negara / Public Finance — Menkeu akan selaraskan laporan keuangan Danantara dengan LKPP; ekuitas konsolidasian Danantara sebagai ekuitas BUMN pada LKPP 2026 unaudited; tutup buku 31 Des 2026, unaudited 28 Feb 2027, LKPP ke BPK akhir Mar 2027: https://jatim.antaranews.com/berita/1128291/menkeu-bakal-selaraskan-laporan-keuangan-danantara-dan-pemerintah
+- Ditolak: Media Indonesia 10 Des "Kuasa Hukum Duta Palma Nilai Tuntutan Uang Pengganti Rp81 Triliun tidak Logis" dan IDN Times/Suara Merdeka sejenis (argumen sama dengan kartu CNN 8 Des; pledoi ditunda ke 17 Des — tunggu putusan); Kompas/Koran Manado soal penerimaan pajak November tumbuh 23,2% (peristiwa sama dengan ANTARA DJP); DDTC 12 Des "Makin Banyak WP Ajukan PSA, DJP Tambah Kapasitas Coretax" (program PSA sudah dimuat berulang); ANTARA 11 Des "Presiden bangga Danantara rilis laporan keuangan dalam 1,75 tahun" (pernyataan politis, tanpa isi audit; dipilih berita Menkeu yang lebih teknis); JPNN 12 Des vonis ganti rugi lingkungan PT TPL Rp3,89 T (perdata lingkungan, bukan kerugian keuangan negara dalam arti Tipikor); detik/sindonews/beritasatu Kejati DKI (dipilih ANTARA untuk peristiwa sama); berita BPK daerah (exit meeting Batu Bara, dll.) dari media lokal; Telkom terima LHP BPK 8 Des (hanya sumber sekunder yang ditemukan). Tidak ditemukan putusan MK baru (perkara 206/PUU-XXIV/2026 belum diputus), PSAK/KSAP baru, atau sanksi AP/KAP baru yang terverifikasi dalam jendela.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-13), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 195 halaman 0 error; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 80 kartu, urutan tanggal menurun, filter "Perkara Korupsi"/"Corruption Cases" 11 dari 80.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: pledoi/putusan korporasi Duta Palma (sidang 17 Des), Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), putusan MK perkara 206/PUU-XXIV/2026, realisasi akhir APBN/penerimaan pajak 2026, dan KAP pemeriksa laporan keuangan BPK 2026. Usulan (tidak diubah otomatis): tidak ada — judul/intro halaman sudah mencakup pajak dan standar akuntansi.
+
+## 2026-12-13 10.00 WIB — Claude: review & terbit artikel Pajak (PPh 21 masa pajak terakhir)
+
+- Pelaksana: Claude (rutin terjadwal).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-13-cara-hitung-pph-21-masa-pajak-terakhir.md` (ebbfc5a) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `aed62a1` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/cara-hitung-pph-21-masa-pajak-terakhir/index.html`, `en/artikel/cara-hitung-pph-21-masa-pajak-terakhir/index.html`, `assets/articles/cara-hitung-pph-21-masa-pajak-terakhir-sampul-id.jpg`, `assets/articles/cara-hitung-pph-21-masa-pajak-terakhir-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-13), `llms.txt` (## Artikel & ## English), `ARTIKEL_PIPELINE.md` (Log status), `LAPORAN_KERJA_BERSAMA.md`.
+- Verifikasi fakta: lihat baris Log status 2026-12-13 (PMK 168/2023, PP 58/2023 + Penjelasan, SP-1/2023 DJP, UU 7/2021, Coretaxpedia).
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp); `seo-audit.mjs` 0 error; `security-audit.mjs` 197 halaman 0 error; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN dan /artikel/ ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat; sampul & figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: berita DJP Jateng II (Solopos) dan halaman pajak.go.id/uu-hpp tidak dapat dibuka dari kontainer; teks pasal UU 7/2021 tidak terbaca di halaman JDIH, sehingga PTKP dirujuk ke siaran pers DJP SP-1/2023.
+- Tindak lanjut untuk ChatGPT: draft akurat dan aritmetika benar — bagus. Kaitkan contoh angka ke dokumen yang benar-benar memuatnya (Penjelasan PP 58/2023 punya contoh resmi), baca halaman sumber sebelum merangkum (Coretaxpedia justru menyamakan perlakuan pegawai berhenti tengah tahun dan yang bekerja sampai Desember), dan rujuk PTKP ke sumber yang memuat angkanya. Kandidat lanjutan: PPh 21 pegawai yang berhenti/mulai bekerja di tengah tahun (Pasal 15 ayat (3) PMK 168/2023).
+
+## 2026-12-13 — Claude: SAK-HE versi multi-pengguna (login Demo)
+- `/sak-he/` sekarang bingkai (iframe) ke web app Google Apps Script "SAK-HE Demo" (pola sama dengan `/sali/`); data tersimpan di Google Sheets "SAK-HE Database" (folder Drive SAK-HE), dipakai bersama.
+- Login akun **Demo** / sandi **123456** (hash SHA-256 di sheet Pengguna; sesi 6 jam; kunci 10 menit setelah 8 gagal). Deteksi konflik versi antar-pengguna.
+- File statis lama (`app.css`, `data/engine/ui/trx/modul.js`) dihapus dari situs; sumber tetap di folder kerja Claude `sak-he/src` (+ `apps-script/`).
+- Kartu Tools › Sistem Akuntansi (ID/EN) menyebut akun Demo.
+
+## 2026-12-13 — Claude: SAK-HE revisi (Apps Script Versi 2)
+- Tagline jadi "Sistem Akuntansi Keuangan" (app, halaman /sak-he/, kartu Tools ID/EN, gambar OG); perusahaan demo jadi "PT Demo Indo" (data server dimigrasi otomatis); menu "Dasbor" → "Dashboard"; teks akun demo & catatan Google Sheets dihapus dari layar login.
+- Perbaikan: cetak (laporan/invoice) sebelumnya kosong karena #print bukan anak langsung body; logo splash tembus di layar login (HtmlService tanpa aturan [hidden]).
+
+- 2026-12-13 (Apps Script Versi 3): pita "MODE DEMO" diringkas (tanpa sebutan Google Sheets/pengguna bersama) atas permintaan user; halaman Data menyebut "tersimpan di server".
+- 2026-12-13 (Apps Script Versi 4): tampilan HP diperbaiki (tabel lebar di dasbor membuat halaman melebar; kini kartu/laporan bisa digeser sendiri). Diuji 28 halaman pada lebar 375 px.

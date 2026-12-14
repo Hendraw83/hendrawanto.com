@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- security-baseline:start -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'sha256-cywUr/RDumjGEYLeNeuY0aTzfkM7IZ0hb97yx7xGnU8='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; frame-src https://script.google.com https://script.googleusercontent.com https://accounts.google.com; form-action 'self'; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- security-baseline:end -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAK-HE — Sistem Akuntansi Keuangan (Demo)</title>
+<meta name="description" content="SAK-HE: demo sistem akuntansi web untuk perusahaan dagang dan jasa — penjualan, pembelian, persediaan, piutang, utang, kas & bank, aset tetap, laporan keuangan PSAK 118, PPN dan PPh. Masuk dengan akun Demo.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f2742">
+<link rel="icon" href="/sak-he/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SAK-HE">
+<meta property="og:title" content="SAK-HE — Sistem Akuntansi Keuangan (Demo)">
+<meta property="og:description" content="Masuk dengan akun Demo: transaksi dagang & jasa, persediaan, piutang/utang, laporan keuangan PSAK 118, PPN & PPh.">
+<meta property="og:url" content="https://hendrawanto.com/sak-he/">
+<meta property="og:image" content="https://hendrawanto.com/sak-he/og-sak-he.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  html, body { margin:0; height:100%; background:#0f2742; font-family:system-ui,"Segoe UI",Roboto,sans-serif }
+  #app { position:fixed; inset:0; width:100%; height:100%; border:0; background:#fff }
+  .splash { position:fixed; inset:0; display:grid; place-content:center; justify-items:center; gap:6px; background:#fff; z-index:2; transition:opacity .3s; text-align:center; padding:16px }
+  .splash.done { opacity:0; pointer-events:none }
+  .splash b { font-size:30px; letter-spacing:.06em; color:#0f2742 }
+  .splash span { color:#66768a }
+  .splash p { color:#66768a; font-size:14px; margin:14px 0 0 }
+  .splash a { color:#2aa58a; font-size:13px }
+  @media (prefers-reduced-motion:reduce) { .splash { transition:none } }
+</style>
+</head>
+<body>
+<div class="splash" id="splash"><img src="/sak-he/logo.svg" width="72" height="72" alt=""><b>SAK-HE</b><span>Sistem Akuntansi Keuangan</span><p>Memuat…</p>
+  <noscript><p><a href="https://script.google.com/macros/s/AKfycbxW9zQPY9Dms8wo_PBD0jcBDgY2iwXc553atNls4kjB7a3oM_66FgT-onQgyiaR9E9LLg/exec">Buka SAK-HE</a></p></noscript></div>
+<iframe id="app" title="SAK-HE – Sistem Akuntansi Keuangan" src="https://script.google.com/macros/s/AKfycbxW9zQPY9Dms8wo_PBD0jcBDgY2iwXc553atNls4kjB7a3oM_66FgT-onQgyiaR9E9LLg/exec" allow="clipboard-write" referrerpolicy="no-referrer"></iframe>
+<script>
+  (function () {
+    var s = document.getElementById("splash"), done = function () { s.classList.add("done"); };
+    document.getElementById("app").addEventListener("load", done);
+    setTimeout(done, 12000);
+  })();
+</script>
+</body>
+</html>
