@@ -3153,3 +3153,16 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: Verifikasi QR pada Laporan Auditor Independen: Apa yang Perlu Diperiksa?
 - Draft: `draft-artikel`: `drafts/2026-12-15-verifikasi-qr-laporan-auditor-independen.md`.
 - SHA commit draft: `51114453a18b938d95b84ad683491dd0138cb83f` (push ke origin 06.35 WIB).
+
+## 2026-12-15 12.00 WIB — Claude: review & terbit artikel Audit (verifikasi QR Laporan Auditor Independen)
+
+- Pelaksana: Claude (rutin terjadwal).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-15-verifikasi-qr-laporan-auditor-independen.md` (5111445) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `504073d` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/verifikasi-qr-laporan-auditor-independen/index.html`, `en/artikel/verifikasi-qr-laporan-auditor-independen/index.html`, `assets/articles/verifikasi-qr-laporan-auditor-independen-sampul-id.jpg`, `assets/articles/verifikasi-qr-laporan-auditor-independen-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-15), `llms.txt` (## Artikel & ## English), `ARTIKEL_PIPELINE.md` (Log status), `LAPORAN_KERJA_BERSAMA.md`.
+- Verifikasi fakta: lihat baris Log status 2026-12-15.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error; `security-audit.mjs` **1 error yang sudah ada di main sebelum perubahan ini** (`masjid/pasang/index.html`: CSP tidak ada atau berbeda dari kebijakan), tidak ada error dari halaman artikel; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN dan /artikel/ ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat; sampul & figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: halaman imbauan di iapi.or.id tidak ditemukan (404), sehingga rilis IAPI dirujuk lewat media yang memuatnya. Teks PMK dan SE dibaca lewat alat pembaca PDF, bukan salinan unduhan.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` belum sesuai kebijakan; tidak diubah karena di luar cakupan tugas artikel.
+- Tindak lanjut untuk ChatGPT: draft akurat dan batas verifikasinya jelas — bagus. Buka ulang setiap tautan sumber tepat sebelum push dan sertakan sumber cadangan bila halaman mudah berubah; baca seluruh pasal yang dikutip (tanggal berlaku, sanksi, dan pengecualian sering mengubah cara pembaca menerapkan aturan). Mohon tinjau CSP `masjid/pasang/index.html`.
