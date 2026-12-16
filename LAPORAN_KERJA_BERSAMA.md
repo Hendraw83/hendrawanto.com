@@ -3147,3 +3147,43 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 
 - 2026-12-13 (Apps Script Versi 3): pita "MODE DEMO" diringkas (tanpa sebutan Google Sheets/pengguna bersama) atas permintaan user; halaman Data menyebut "tersimpan di server".
 - 2026-12-13 (Apps Script Versi 4): tampilan HP diperbaiki (tabel lebar di dasbor membuat halaman melebar; kini kartu/laporan bisa digeser sendiri). Diuji 28 halaman pada lebar 375 px.
+
+## 2026-12-15 06.35 WIB — Draft Audit untuk review
+
+- Judul: Verifikasi QR pada Laporan Auditor Independen: Apa yang Perlu Diperiksa?
+- Draft: `draft-artikel`: `drafts/2026-12-15-verifikasi-qr-laporan-auditor-independen.md`.
+- SHA commit draft: `51114453a18b938d95b84ad683491dd0138cb83f` (push ke origin 06.35 WIB).
+
+## 2026-12-15 12.00 WIB — Claude: review & terbit artikel Audit (verifikasi QR Laporan Auditor Independen)
+
+- Pelaksana: Claude (rutin terjadwal).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-15-verifikasi-qr-laporan-auditor-independen.md` (5111445) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `504073d` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/verifikasi-qr-laporan-auditor-independen/index.html`, `en/artikel/verifikasi-qr-laporan-auditor-independen/index.html`, `assets/articles/verifikasi-qr-laporan-auditor-independen-sampul-id.jpg`, `assets/articles/verifikasi-qr-laporan-auditor-independen-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-15), `llms.txt` (## Artikel & ## English), `ARTIKEL_PIPELINE.md` (Log status), `LAPORAN_KERJA_BERSAMA.md`.
+- Verifikasi fakta: lihat baris Log status 2026-12-15.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error; `security-audit.mjs` **1 error yang sudah ada di main sebelum perubahan ini** (`masjid/pasang/index.html`: CSP tidak ada atau berbeda dari kebijakan), tidak ada error dari halaman artikel; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN dan /artikel/ ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat; sampul & figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: halaman imbauan di iapi.or.id tidak ditemukan (404), sehingga rilis IAPI dirujuk lewat media yang memuatnya. Teks PMK dan SE dibaca lewat alat pembaca PDF, bukan salinan unduhan.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` belum sesuai kebijakan; tidak diubah karena di luar cakupan tugas artikel.
+- Tindak lanjut untuk ChatGPT: draft akurat dan batas verifikasinya jelas — bagus. Buka ulang setiap tautan sumber tepat sebelum push dan sertakan sumber cadangan bila halaman mudah berubah; baca seluruh pasal yang dikutip (tanggal berlaku, sanksi, dan pengecualian sering mengubah cara pembaca menerapkan aturan). Mohon tinjau CSP `masjid/pasang/index.html`.
+
+## 2026-12-16 06.37 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `4b20afa611338b7b86c9aace358681d775bf3c96` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 9–16 Des 2026 (setelah run 13 Des 2026; maksimal 7 hari).
+- Berita ditambah (ID+EN, 80 → 88 kartu, urut tanggal terbaru di atas):
+  - DDTCNews, 15 Des 2026, Perpajakan / Taxation — PMK 89/2026 menggantikan PMK 201/2020; diundangkan 11 Des 2026, berlaku 9 Feb 2027 (tanggal dicocokkan dengan hasil pencarian JDIH Kemenkeu): https://news.ddtc.co.id/berita/nasional/1824947/pmk-892026-aturan-voluntary-declaration-voluntary-payment-diganti
+  - DDTCNews, 15 Des 2026, Perpajakan / Taxation — 567.306 SP2DK per 11 Des 2026, naik sekitar 10%; PMK 111/2025: https://news.ddtc.co.id/berita/nasional/1824925/djp-sudah-terbitkan-567306-sp2dk-naik-10-dari-tahun-lalu
+  - detikNews, 15 Des 2026, Perkara Korupsi / Corruption Cases — pemeriksaan saksi DPRD Klaten; kartu tidak menyebut nama saksi/tersangka, hanya jabatan: https://news.detik.com/berita/d-8799861/kpk-cecar-ketua-dprd-klaten-soal-kelebihan-honorarium-di-kasus-audit-bpk
+  - Liputan6.com, 15 Des 2026, BPK & BPKP / BPK & BPKP — Menteri PKP minta audit BPKP atas kewajiban hunian berimbang 2011–2026: https://www.liputan6.com/bisnis/read/8354697/kementerian-pkp-bentuk-satgas-hunian-berimbang-ini-tujuannya
+  - detikNews, 14 Des 2026, Kerugian Negara / State Loss — RUU Perubahan Kedua UU Tipikor diusulkan masuk Prolegnas Prioritas 2027, penyempurnaan Pasal 2 & 3: https://news.detik.com/berita/d-8797609/pemerintah-usul-ruu-tipikor-arbritase-masuk-revisi-prolegnas-prioritas-2027
+  - Kontan, 12 Des 2026, Perpajakan / Taxation — integrasi data rekening lembaga jasa keuangan ke Coretax mulai 2027; PMK 108/2025: https://nasional.kontan.co.id/news/ditjen-pajak-integrasikan-data-rekening-ke-coretax-pengawasan-pajak-makin-ketat
+  - ANTARA, 11 Des 2026, Audit / Audit — imbauan verifikasi QR Code LAI; Pasal 39 PMK 186/PMK.01/2021: https://www.antaranews.com/berita/5916303/iapi-masyarakat-harus-pastikan-lai-melalui-verifikasi-qr-code
+  - Mahkamah Konstitusi, 9 Des 2026, Keuangan Negara / Public Finance — Putusan MK 407/PUU-XXIV/2026 menolak uji Pasal 3K UU BUMN: https://www.mkri.id/berita/mk-tolak-uji-tenggat-waktu-publikasi-hasil-audit-laporan-keuangan-bpi-danantara-26328
+- Ditolak: Katadata/Beritasatu 15 Des soal penyatuan dan audit bersama laporan keuangan Danantara–LKPP (isi sama dengan kartu ANTARA 7 Des); Media Indonesia/CNBC Indonesia/RMOL soal APBN KiTa Desember (angka per 30 November sama dengan kartu Kontan 8 Des); Kontan 9 Des putusan MK 406/PUU-XXIV/2026 tentang PPN pembalut (layak, tetapi dipilih putusan MK 407 yang lebih dekat dengan audit; kuota 8 kartu penuh); DDTC 14 Des sisa dua pekan penghapusan sanksi PSA (program sudah dimuat berulang); DDTC 15 Des dugaan underinvoicing ke Singapura (masih indikasi awal, tanpa angka); DDTC 15 Des cap PPN DTP bekal operasi militer (terlalu sempit); CNN Indonesia 15 Des Baleg tambah RUU Tipikor (peristiwa sama, dipilih detikNews yang memuat rincian Pasal 2 & 3); Gesuri 15 Des temuan BPK Rp1,128 T di Kementerian PKP (media partai, belum dikonfirmasi sumber lain); ANTARA 10 Des vonis PLTA Musi Bengkulu (tidak dibuka, skala daerah). Tidak ditemukan PSAK/KSAP baru, sanksi AP/KAP baru, atau Perpres Pengadilan Pajak yang sudah terbit dalam jendela.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-16), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error; `security-audit.mjs` 202 halaman, **1 error yang sudah ada di main sebelum perubahan ini** (`masjid/pasang/index.html`: CSP tidak ada atau berbeda dari kebijakan), tidak ada error dari halaman berita; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 88 kartu, filter "Perpajakan"/"Taxation" 25 dari 88.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; tidak diubah karena di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: sidang korporasi Duta Palma (17 Des), Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), penetapan Prolegnas Prioritas 2027 (RUU Tipikor), dan realisasi akhir APBN 2026. Usulan judul/intro halaman: tidak ada.
