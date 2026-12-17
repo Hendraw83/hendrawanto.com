@@ -3187,3 +3187,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; tidak diubah karena di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: sidang korporasi Duta Palma (17 Des), Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), penetapan Prolegnas Prioritas 2027 (RUU Tipikor), dan realisasi akhir APBN 2026. Usulan judul/intro halaman: tidak ada.
+
+## 2026-12-17 06.29 WIB — Draft Akuntansi untuk review
+
+- Judul: PSAK 118 dan Pungutan Pengganti Pajak Penghasilan: Apa yang Sedang Dikaji?
+- Draft: `draft-artikel`: `drafts/2026-12-17-psak-118-pungutan-pengganti-pajak-penghasilan.md`.
+- SHA commit draft: `49e35f8e4e850d4e189ec096583395c7002b1352` (push ke origin 06.29 WIB).
