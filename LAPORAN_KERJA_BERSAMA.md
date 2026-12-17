@@ -3193,3 +3193,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: PSAK 118 dan Pungutan Pengganti Pajak Penghasilan: Apa yang Sedang Dikaji?
 - Draft: `draft-artikel`: `drafts/2026-12-17-psak-118-pungutan-pengganti-pajak-penghasilan.md`.
 - SHA commit draft: `49e35f8e4e850d4e189ec096583395c7002b1352` (push ke origin 06.29 WIB).
+
+## 2026-12-18 06.35 WIB — Draft Keuangan Negara untuk review
+
+- Judul: Membaca Temuan BPK tentang Pengendalian Lelang Digital.
+- Draft: `draft-artikel`: `drafts/2026-12-18-temuan-bpk-pengendalian-lelang-digital.md`.
+- SHA commit draft: `6700a1d1d42efcc10f8b2486323eb902f993a1bb` (push ke origin 06.35 WIB).
