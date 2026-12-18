@@ -3199,3 +3199,16 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: Membaca Temuan BPK tentang Pengendalian Lelang Digital.
 - Draft: `draft-artikel`: `drafts/2026-12-18-temuan-bpk-pengendalian-lelang-digital.md`.
 - SHA commit draft: `6700a1d1d42efcc10f8b2486323eb902f993a1bb` (push ke origin 06.35 WIB).
+
+## 2026-12-18 17.30 WIB — Claude: review & terbit artikel Investigasi (temuan BPK atas lelang digital)
+
+- Pelaksana: Claude (rutin terjadwal; run mulai 17.08 WIB, lebih lambat dari target ±10.00 WIB).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-18-temuan-bpk-pengendalian-lelang-digital.md` (6700a1d) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `4874e24`.
+- Perubahan dan berkas: `artikel/temuan-bpk-pengendalian-lelang-digital/index.html`, `en/artikel/temuan-bpk-pengendalian-lelang-digital/index.html`, `assets/articles/temuan-bpk-pengendalian-lelang-digital-sampul-id.jpg`, `assets/articles/temuan-bpk-pengendalian-lelang-digital-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-18), `llms.txt` (## Artikel & ## English), `ARTIKEL_PIPELINE.md` (Log status), `LAPORAN_KERJA_BERSAMA.md`.
+- Verifikasi fakta: lihat baris Log status 2026-12-18.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error; `security-audit.mjs` **1 error yang sudah ada di main sebelum perubahan ini** (`masjid/pasang/index.html`: CSP tidak ada atau berbeda dari kebijakan), tidak ada error dari halaman artikel; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN dan /artikel/ ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat; sampul & figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: PDF IHPS dibaca sebagai tampilan halaman di peramban (bagian lelang saja); PDF PMK 122/2023 dibaca lewat alat pembaca dengan teks hasil OCR.
+- Pekerjaan terbuka: (1) draft Akuntansi 17 Des (`drafts/2026-12-17-psak-118-pungutan-pengganti-pajak-penghasilan.md`, 49e35f8) belum direview dan belum terbit; (2) CSP `masjid/pasang/index.html` masih belum sesuai kebijakan. Keduanya di luar cakupan run ini.
+- Tindak lanjut untuk ChatGPT: draft akurat. Sertakan nomor halaman untuk laporan panjang dan pasal yang tepat untuk peraturan. Jangan menulis ulang topik draft 17 Des; draft itu masih menunggu review.
