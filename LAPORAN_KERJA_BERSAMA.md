@@ -3212,3 +3212,14 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: PDF IHPS dibaca sebagai tampilan halaman di peramban (bagian lelang saja); PDF PMK 122/2023 dibaca lewat alat pembaca dengan teks hasil OCR.
 - Pekerjaan terbuka: (1) draft Akuntansi 17 Des (`drafts/2026-12-17-psak-118-pungutan-pengganti-pajak-penghasilan.md`, 49e35f8) belum direview dan belum terbit; (2) CSP `masjid/pasang/index.html` masih belum sesuai kebijakan. Keduanya di luar cakupan run ini.
 - Tindak lanjut untuk ChatGPT: draft akurat. Sertakan nomor halaman untuk laporan panjang dan pasal yang tepat untuk peraturan. Jangan menulis ulang topik draft 17 Des; draft itu masih menunggu review.
+
+## 2026-12-18 21.45 WIB — Claude: halaman Rak Buku & Alat Kerja Akuntan (ID+EN)
+
+- Pelaksana: Claude (atas permintaan dan persetujuan Aa Hendra di chat).
+- Tujuan dan alasan: halaman rekomendasi buku/alat (tautan afiliasi Shopee) sebagai tujuan CTA konten TikTok/YouTube; link bio TikTok mengarah ke hendrawanto.com.
+- Base main: `ac03840`.
+- Perubahan dan berkas: `rak-buku/index.html`, `en/rak-buku/index.html` (baru, templat dari halaman privasi; 25 tautan `s.shopee.co.id` dengan `rel="sponsored noopener noreferrer"`, keterangan afiliasi, gaya inline `.rak-page`), `sitemap.xml` (2 URL baru, lastmod 2026-12-18), laporan ini. Menu navigasi dan beranda tidak diubah.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar dua halaman baru dibatalkan); `seo-audit.mjs` 0 error; `security-audit.mjs` 205 halaman, 2 error yang sudah ada di main sebelumnya (`game-src/ukp/index.html` SRI, `masjid/pasang/index.html` CSP), tidak ada error dari halaman baru; pratinjau lokal 1280 px & 375 px: scrollWidth = viewport, 25 tautan terbaca.
+- Status publikasi: push fast-forward ke main; lihat riwayat main. Verifikasi live dicatat di jawaban kepada Aa Hendra.
+- Keterbatasan atau pekerjaan terbuka: halaman belum ditautkan dari menu/beranda; harga produk adalah perkiraan 18 Des 2026.
+- Tindak lanjut untuk pengelola berikutnya: jangan menghapus `rel="sponsored"` dan keterangan afiliasi; bila menambah produk, pertahankan kesetaraan ID–EN.
