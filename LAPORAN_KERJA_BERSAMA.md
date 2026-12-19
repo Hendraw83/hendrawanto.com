@@ -3245,3 +3245,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web, sebagian dari salinan tersimpan 16–18 Des 2026. Pada artikel Kemenhub, 1.926 sesuai + 253 dalam proses = 2.179, selisih 4 dari total 2.183 yang disebut; kartu hanya memuat 2.183 dan 1.926. Halaman ANTARA memuat larangan pengambilan konten otomatis untuk AI tanpa izin tertulis; kartu hanya berisi judul, tautan, dan ringkasan yang ditulis ulang, tetapi kebijakan pemakaian sumber ini perlu diputuskan Aa Hendra.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), putusan perkara korporasi sawit, PPh Pasal 22 komisi afiliator mulai 1 Jan 2027, dan realisasi akhir APBN 2026. Usulan judul/intro halaman: tidak ada.
+
+## Draft Pajak 20 Desember 2026
+- Judul: Biaya Suap dan Gratifikasi dalam PP 20/2026: Batas Pengurang Penghasilan.
+- Draft: `draft-artikel` / `drafts/2026-12-20-biaya-suap-gratifikasi-pp-20-2026.md`.
+- SHA commit draft: `35da3137bf9aa51412eb5188a1726ef59a8c9235`; status: `siap-review`.
+
