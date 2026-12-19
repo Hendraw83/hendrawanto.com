@@ -3193,3 +3193,55 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: PSAK 118 dan Pungutan Pengganti Pajak Penghasilan: Apa yang Sedang Dikaji?
 - Draft: `draft-artikel`: `drafts/2026-12-17-psak-118-pungutan-pengganti-pajak-penghasilan.md`.
 - SHA commit draft: `49e35f8e4e850d4e189ec096583395c7002b1352` (push ke origin 06.29 WIB).
+
+## 2026-12-18 06.35 WIB — Draft Keuangan Negara untuk review
+
+- Judul: Membaca Temuan BPK tentang Pengendalian Lelang Digital.
+- Draft: `draft-artikel`: `drafts/2026-12-18-temuan-bpk-pengendalian-lelang-digital.md`.
+- SHA commit draft: `6700a1d1d42efcc10f8b2486323eb902f993a1bb` (push ke origin 06.35 WIB).
+
+## 2026-12-18 17.30 WIB — Claude: review & terbit artikel Investigasi (temuan BPK atas lelang digital)
+
+- Pelaksana: Claude (rutin terjadwal; run mulai 17.08 WIB, lebih lambat dari target ±10.00 WIB).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-18-temuan-bpk-pengendalian-lelang-digital.md` (6700a1d) sesuai `ARTIKEL_PIPELINE.md`; keputusan **DIPERBAIKI-TERBIT**.
+- Base main: `4874e24`.
+- Perubahan dan berkas: `artikel/temuan-bpk-pengendalian-lelang-digital/index.html`, `en/artikel/temuan-bpk-pengendalian-lelang-digital/index.html`, `assets/articles/temuan-bpk-pengendalian-lelang-digital-sampul-id.jpg`, `assets/articles/temuan-bpk-pengendalian-lelang-digital-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html` (kartu teratas), `sitemap.xml` (URL baru + lastmod /artikel/ & /en/artikel/ = 2026-12-18), `llms.txt` (## Artikel & ## English), `ARTIKEL_PIPELINE.md` (Log status), `LAPORAN_KERJA_BERSAMA.md`.
+- Verifikasi fakta: lihat baris Log status 2026-12-18.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error; `security-audit.mjs` **1 error yang sudah ada di main sebelum perubahan ini** (`masjid/pasang/index.html`: CSP tidak ada atau berbeda dari kebijakan), tidak ada error dari halaman artikel; smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN dan /artikel/ ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat; sampul & figur diperiksa visual.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: PDF IHPS dibaca sebagai tampilan halaman di peramban (bagian lelang saja); PDF PMK 122/2023 dibaca lewat alat pembaca dengan teks hasil OCR.
+- Pekerjaan terbuka: (1) draft Akuntansi 17 Des (`drafts/2026-12-17-psak-118-pungutan-pengganti-pajak-penghasilan.md`, 49e35f8) belum direview dan belum terbit; (2) CSP `masjid/pasang/index.html` masih belum sesuai kebijakan. Keduanya di luar cakupan run ini.
+- Tindak lanjut untuk ChatGPT: draft akurat. Sertakan nomor halaman untuk laporan panjang dan pasal yang tepat untuk peraturan. Jangan menulis ulang topik draft 17 Des; draft itu masih menunggu review.
+
+## 2026-12-18 21.45 WIB — Claude: halaman Rak Buku & Alat Kerja Akuntan (ID+EN)
+
+- Pelaksana: Claude (atas permintaan dan persetujuan Aa Hendra di chat).
+- Tujuan dan alasan: halaman rekomendasi buku/alat (tautan afiliasi Shopee) sebagai tujuan CTA konten TikTok/YouTube; link bio TikTok mengarah ke hendrawanto.com.
+- Base main: `ac03840`.
+- Perubahan dan berkas: `rak-buku/index.html`, `en/rak-buku/index.html` (baru, templat dari halaman privasi; 25 tautan `s.shopee.co.id` dengan `rel="sponsored noopener noreferrer"`, keterangan afiliasi, gaya inline `.rak-page`), `sitemap.xml` (2 URL baru, lastmod 2026-12-18), laporan ini. Menu navigasi dan beranda tidak diubah.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar dua halaman baru dibatalkan); `seo-audit.mjs` 0 error; `security-audit.mjs` 205 halaman, 2 error yang sudah ada di main sebelumnya (`game-src/ukp/index.html` SRI, `masjid/pasang/index.html` CSP), tidak ada error dari halaman baru; pratinjau lokal 1280 px & 375 px: scrollWidth = viewport, 25 tautan terbaca.
+- Status publikasi: push fast-forward ke main; lihat riwayat main. Verifikasi live dicatat di jawaban kepada Aa Hendra.
+- Keterbatasan atau pekerjaan terbuka: halaman belum ditautkan dari menu/beranda; harga produk adalah perkiraan 18 Des 2026.
+- Tindak lanjut untuk pengelola berikutnya: jangan menghapus `rel="sponsored"` dan keterangan afiliasi; bila menambah produk, pertahankan kesetaraan ID–EN.
+
+## 2026-12-19 06.37 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `7b9a6a4a76eb6516223fa93ba7f8c11260311356` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 16–19 Des 2026 (setelah run 16 Des 2026).
+- Berita ditambah (ID+EN, 88 → 96 kartu, urut tanggal terbaru di atas):
+  - IDXChannel, 19 Des 2026, Audit / Audit — 57 emiten belum menyampaikan laporan keuangan interim per 30 September 2026: https://idxchannel.com/market-news/57-emiten-belum-sampaikan-laporan-keuangan-interim-per-30-september-2026-ini-daftarnya
+  - DDTCNews, 18 Des 2026, Perpajakan / Taxation — evaluasi PPh final jasa konstruksi, PP 9/2022 Pasal 10D: https://news.ddtc.co.id/berita/nasional/1825034/pph-jasa-konstruksi-tetap-final-atau-jadi-tarif-umum-ini-kata-djp
+  - DDTCNews, 18 Des 2026, Perpajakan / Taxation — Rp4,17 triliun dari penegakan hukum pajak: https://news.ddtc.co.id/berita/nasional/1825031/djp-himpun-rp417-t-dari-penegakan-hukum-begini-perinciannya
+  - ANTARA, 17 Des 2026, Perpajakan / Taxation — penerimaan pajak Rp2.148,48 triliun per 15 Des 2026: https://www.antaranews.com/berita/5925452/penerimaan-pajak-tembus-91-persen-djp-optimistis-capai-target
+  - Bali Post, 17 Des 2026, Akuntansi Forensik / Forensic Accounting — keterangan ahli BPK tentang penghitungan kerugian Rp2,88 miliar; ringkasan tidak menyebut nama terdakwa/saksi: https://www.balipost.com/news/2026/12/17/606068/Sidang-Korupsi-BPR-Buleleng-45,...html (titik tiga memang bagian dari URL)
+  - detikNews, 17 Des 2026, Regulasi & Profesi / Regulation & Profession — paripurna DPR menyetujui Prolegnas Prioritas 2027 (64 RUU, termasuk RUU Tipikor); kelanjutan kartu usulan 14 Des: https://news.detik.com/berita/d-8802037/dpr-setujui-ruu-md3-hingga-ruu-tipikor-masuk-prolegnas-prioritas-2027
+  - Kontan, 16 Des 2026, Standar Akuntansi / Accounting Standards — dampak PSAK 118 pada pengujian transfer pricing (pendapat praktisi pajak): https://nasional.kontan.co.id/news/psak-118-berlaku-2027-pengujian-transfer-pricing-perusahaan-bisa-berubah
+  - ANTARA, 16 Des 2026, BPK & BPKP / BPK & BPKP — tindak lanjut rekomendasi BPK di Kemenhub 88,23%: https://www.antaranews.com/berita/5923511/kemenhub-lakukan-percepatan-penyelesaian-rekomendasi-bpk
+- Ditolak: CNN Indonesia 18 Des pleidoi perkara korporasi sawit (belum putusan; tuntutannya sudah dimuat 8 Des); ANTARA 16 Des pelimpahan tersangka perkara nikel (artikel tidak menyebut siapa yang menghitung kerugian; kuota 8 kartu penuh); DDTCNews 18 Des PPh Pasal 22 0,5% komisi afiliator (layak, kuota penuh); DDTCNews 18 Des pemanfaatan PSA dan pencairan tunggakan (tema berdekatan dengan kartu yang ada); Liputan6 17 Des Prolegnas (peristiwa sama, dipilih detikNews); tvOne/Okezone 15–16 Des verifikasi QR laporan audit (sudah dimuat 11 Des); Media Indonesia 17 Des penundaan putusan sela perkara bauksit (belum ada substansi baru); estimasi Rp3–4 triliun perkara nikel Sultra (penghitungan belum selesai); Monitor Indonesia 17 Des temuan BPK di Kementerian PKP (tidak dikonfirmasi media lain).
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-19), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error; `security-audit.mjs` 206 halaman, **1 error yang sudah ada di main sebelum perubahan ini** (`masjid/pasang/index.html`: CSP), tidak ada error dari halaman berita; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 96 kartu, filter "Perpajakan"/"Taxation" 28 dari 96.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web, sebagian dari salinan tersimpan 16–18 Des 2026. Pada artikel Kemenhub, 1.926 sesuai + 253 dalam proses = 2.179, selisih 4 dari total 2.183 yang disebut; kartu hanya memuat 2.183 dan 1.926. Halaman ANTARA memuat larangan pengambilan konten otomatis untuk AI tanpa izin tertulis; kartu hanya berisi judul, tautan, dan ringkasan yang ditulis ulang, tetapi kebijakan pemakaian sumber ini perlu diputuskan Aa Hendra.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), putusan perkara korporasi sawit, PPh Pasal 22 komisi afiliator mulai 1 Jan 2027, dan realisasi akhir APBN 2026. Usulan judul/intro halaman: tidak ada.
