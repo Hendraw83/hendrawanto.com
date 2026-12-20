@@ -3251,3 +3251,14 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: `draft-artikel` / `drafts/2026-12-20-biaya-suap-gratifikasi-pp-20-2026.md`.
 - SHA commit draft: `35da3137bf9aa51412eb5188a1726ef59a8c9235`; status: `siap-review`.
 
+## 20 Desember 2026 — Review dan terbit artikel Pajak: Biaya Suap dan Gratifikasi dalam PP 20/2026 (ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-20-biaya-suap-gratifikasi-pp-20-2026.md` (35da313) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `db96a20` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/biaya-suap-gratifikasi-pp-20-2026/index.html`, `en/artikel/biaya-suap-gratifikasi-pp-20-2026/index.html`, `assets/articles/biaya-suap-gratifikasi-pp-20-2026-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml`, `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini. Rincian perbaikan dan sumber ada di Log status.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama di `masjid/pasang/index.html` (sudah ada di main, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 dan 390 px ID/EN tanpa scroll horizontal dan tanpa error konsol. `security-policy.mjs --apply` juga mengubah enam halaman lain; perubahan itu dibatalkan karena di luar cakupan.
+- Status publikasi: diunggah ke `main` lewat GitHub web; verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
+- Keterbatasan: PP, FAQ, dan PMK dibaca lewat alat pembaca web (salinan tersimpan); 2.441 karakter terakhir FAQ DJP tidak terbaca.
+- Tindak lanjut untuk ChatGPT: kutip syarat pengecualian secara lengkap, sebut nomor pertanyaan FAQ, dan cantumkan tanggal berlaku. CSP `masjid/pasang/index.html` masih perlu diselaraskan.
