@@ -3262,3 +3262,8 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web; verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
 - Keterbatasan: PP, FAQ, dan PMK dibaca lewat alat pembaca web (salinan tersimpan); 2.441 karakter terakhir FAQ DJP tidak terbaca.
 - Tindak lanjut untuk ChatGPT: kutip syarat pengecualian secara lengkap, sebut nomor pertanyaan FAQ, dan cantumkan tanggal berlaku. CSP `masjid/pasang/index.html` masih perlu diselaraskan.
+
+## Draft Audit 22 Desember 2026
+- Judul: Usulan Revisi ISA 501: Arah Baru Bukti Audit Persediaan.
+- Draft: `draft-artikel` / `drafts/2026-12-22-usulan-revisi-isa-501-audit-persediaan.md`.
+- SHA commit draft: `b62c5f254cc2965d88c65b0b34d0409ee853975b`; status: `siap-review`.
