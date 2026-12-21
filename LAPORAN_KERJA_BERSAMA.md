@@ -3267,3 +3267,21 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: Usulan Revisi ISA 501: Arah Baru Bukti Audit Persediaan.
 - Draft: `draft-artikel` / `drafts/2026-12-22-usulan-revisi-isa-501-audit-persediaan.md`.
 - SHA commit draft: `b62c5f254cc2965d88c65b0b34d0409ee853975b`; status: `siap-review`.
+
+## 2026-12-22 06.55 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `22de04f5361251c0a48e80293a64a99eddf060c7` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 17–22 Des 2026 (setelah run 19 Des 2026).
+- Berita ditambah (ID+EN, 96 → 100 kartu, urut tanggal terbaru di atas):
+  - Kontan, 21 Des 2026, Regulasi & Profesi / Regulation & Profession — POJK 24/2026 integritas pelaporan keuangan penyelenggara IAKD (laporan pengendalian intern bersama laporan keuangan yang diaudit akuntan publik; denda mulai 2 Des 2028): https://investasi.kontan.co.id/news/ojk-terbitkan-aturan-integritas-laporan-keuangan-bagi-industri-aset-kripto
+  - DDTCNews, 21 Des 2026, Perpajakan / Taxation — pajak ekonomi digital Rp15,81 triliun Jan–Nov 2026: https://news.ddtc.co.id/berita/nasional/1825094/pajak-ekonomi-digital-januari-november-2026-tembus-rp1581-triliun
+  - Koran Jakarta, 21 Des 2026, Perkara Korupsi / Corruption Cases — dakwaan perkara bibit nanas Sulsel, kerugian Rp52,4 miliar menurut audit PKKN BPKP Perwakilan Sulsel; dakwaan alternatif Pasal 603 KUHP atau Pasal 3 UU Tipikor: https://koran-jakarta.com/2026-12-21/eks-pj-gubernur-sulsel-bahtiar-baharuddin-jalani-sidang-perdana-kasus-bibit-nanas (judul asli memang diakhiri titik)
+  - IKPI, 17 Des 2026, Regulasi & Profesi / Regulation & Profession — UPKP perdana sesuai ketentuan peralihan PMK 55/2026, dipantau Direktorat PPPK Kemenkeu: https://ikpi.or.id/articles/kemenkeu-pantau-upkp-perdana-ikpi-direktorat-pppk-penyelenggaraan-berjalan-lancar
+- Ditolak: CNBC Indonesia 21 Des PSA (judul menulis Rp4,15 T, isi Rp4,51 T — tidak konsisten); Liputan6 21 Des POJK 24/2026 (peristiwa sama, dipilih Kontan); ANTARA 21 Des pajak digital (peristiwa sama, dipilih DDTCNews); DDTCNews 21 Des desakan DPR soal target pajak (pernyataan, tanpa kebijakan baru); berita jelang vonis perkara kuota haji 21 Des (putusan baru dibacakan 22 Des — kandidat run berikutnya); Pikiran Rakyat 17 Des pelimpahan perkara nikel (sudah ditolak pada run 19 Des); ANTARA Mataram 21 Des penolakan PK perkara sumur bor (perkara kecil, tanpa isu penghitungan); Monitor Indonesia 21–22 Des (tidak dikonfirmasi media lain); Satuju 21 Des (editorial/opini redaksi).
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-22), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 208 halaman, 1 error yang sudah ada di main sebelum perubahan ini (`masjid/pasang/index.html`: CSP), tidak ada error dari halaman berita; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 100 kartu, filter "Perkara Korupsi"/"Corruption Cases" 13 dari 100.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan 21 Des 2026). Artikel Koran Jakarta tidak menyebut tanggal sidang secara eksplisit (hanya "Jumat"); kartu tidak mencantumkan tanggal sidang. IKPI adalah situs asosiasi profesi (sumber primer pihak penyelenggara).
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: putusan perkara kuota haji (22 Des, terutama pertimbangan hakim atas kerugian keuangan negara), Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), PMK PPh 21 DTP 2027/PTKP, realisasi akhir APBN 2026, dan angka akhir PSA per 31 Des. Usulan judul/intro halaman: tidak ada.
