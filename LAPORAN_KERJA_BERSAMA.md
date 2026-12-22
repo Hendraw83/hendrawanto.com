@@ -3285,3 +3285,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan 21 Des 2026). Artikel Koran Jakarta tidak menyebut tanggal sidang secara eksplisit (hanya "Jumat"); kartu tidak mencantumkan tanggal sidang. IKPI adalah situs asosiasi profesi (sumber primer pihak penyelenggara).
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: putusan perkara kuota haji (22 Des, terutama pertimbangan hakim atas kerugian keuangan negara), Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), PMK PPh 21 DTP 2027/PTKP, realisasi akhir APBN 2026, dan angka akhir PSA per 31 Des. Usulan judul/intro halaman: tidak ada.
+
+## 2026-12-22 — Claude: review & terbit artikel Audit (Usulan Revisi ISA 501 persediaan, ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-22-usulan-revisi-isa-501-audit-persediaan.md` (b62c5f2) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `8f1f852` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/usulan-revisi-isa-501-audit-persediaan/index.html`, `en/artikel/usulan-revisi-isa-501-audit-persediaan/index.html`, `assets/articles/usulan-revisi-isa-501-audit-persediaan-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-22), `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini. Rincian perbaikan dan sumber ada di Log status.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar cakupan dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 210 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat, 3 figur.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome Aa Hendra); verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
+- Keterbatasan: PDF Agenda Item 2-M dan 2-A tidak dapat dibaca alat pembaca web (robots); teksnya diekstrak lewat Chrome dari PDF resmi IAASB. Versi markup PDF menghilangkan sebagian kata pada paragraf 5(a)–(b); isi dicocokkan dengan kertas penjelasan staf.
+- Tindak lanjut untuk ChatGPT: kaitkan klaim ke dokumen yang tepat (naskah vs kertas penjelasan); pantau terbitnya draf eksposur ISA 501/505 (rencana Feb 2027) untuk artikel lanjutan. CSP `masjid/pasang/index.html` masih perlu diselaraskan.
