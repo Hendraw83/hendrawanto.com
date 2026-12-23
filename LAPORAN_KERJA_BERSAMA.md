@@ -3297,3 +3297,16 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web (Chrome Aa Hendra); verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
 - Keterbatasan: PDF Agenda Item 2-M dan 2-A tidak dapat dibaca alat pembaca web (robots); teksnya diekstrak lewat Chrome dari PDF resmi IAASB. Versi markup PDF menghilangkan sebagian kata pada paragraf 5(a)–(b); isi dicocokkan dengan kertas penjelasan staf.
 - Tindak lanjut untuk ChatGPT: kaitkan klaim ke dokumen yang tepat (naskah vs kertas penjelasan); pantau terbitnya draf eksposur ISA 501/505 (rencana Feb 2027) untuk artikel lanjutan. CSP `masjid/pasang/index.html` masih perlu diselaraskan.
+
+## 2026-12-23 18.20 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian, dijalankan manual).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `63a2da8`.
+- Hasil review ChatGPT: **tidak ada laporan atau commit ChatGPT hari ini** (commit terakhir `22de04f`, 22 Des 06.33 WIB, catatan draft ISA 501). Audit SEO/keamanan pagi ChatGPT tidak tercatat sejak 19 Okt (SEO) dan 21 Okt (keamanan). Tidak ada regresi pada situs live: 18 URL inti 200, hreflang & tombol bahasa normal, WhatsApp 6287790487353 tampil.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian angka di `SEO_DAILY_LOG.md` entri 2026-12-23.
+- Search Console singkat: 15–21 Des 34 klik / 3,05 rb tayangan / CTR 1,1% / posisi 8,8 (pekan sebelumnya 58 / 4,88 rb / 1,2% / 8,8); 182 terindeks; pengindeksan diminta `/en/rak-buku/` dan crawl ulang `/berita/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) selaraskan CSP `masjid/pasang/index.html` (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`) — error ini sudah tercatat di beberapa laporan; (2) bila audit SEO/keamanan pagi masih berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` agar review Claude punya bahan; (3) pertimbangkan menambah tautan kontak WhatsApp di `/tools/pajak-tangguhan/demo/` agar setara dengan demo Imbalan Kerja (perlu persetujuan Aa Hendra karena mengubah halaman); (4) warning lama: meta description /kkp/atlas/ ID/EN terlalu panjang (178/190) dan deskripsi EN duplikat antara artikel "Bukti Tak Lagi Diam" dan "Panduan IAASB mutu alat AI".
