@@ -3262,3 +3262,51 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web; verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
 - Keterbatasan: PP, FAQ, dan PMK dibaca lewat alat pembaca web (salinan tersimpan); 2.441 karakter terakhir FAQ DJP tidak terbaca.
 - Tindak lanjut untuk ChatGPT: kutip syarat pengecualian secara lengkap, sebut nomor pertanyaan FAQ, dan cantumkan tanggal berlaku. CSP `masjid/pasang/index.html` masih perlu diselaraskan.
+
+## Draft Audit 22 Desember 2026
+- Judul: Usulan Revisi ISA 501: Arah Baru Bukti Audit Persediaan.
+- Draft: `draft-artikel` / `drafts/2026-12-22-usulan-revisi-isa-501-audit-persediaan.md`.
+- SHA commit draft: `b62c5f254cc2965d88c65b0b34d0409ee853975b`; status: `siap-review`.
+
+## 2026-12-22 06.55 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `22de04f5361251c0a48e80293a64a99eddf060c7` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 17–22 Des 2026 (setelah run 19 Des 2026).
+- Berita ditambah (ID+EN, 96 → 100 kartu, urut tanggal terbaru di atas):
+  - Kontan, 21 Des 2026, Regulasi & Profesi / Regulation & Profession — POJK 24/2026 integritas pelaporan keuangan penyelenggara IAKD (laporan pengendalian intern bersama laporan keuangan yang diaudit akuntan publik; denda mulai 2 Des 2028): https://investasi.kontan.co.id/news/ojk-terbitkan-aturan-integritas-laporan-keuangan-bagi-industri-aset-kripto
+  - DDTCNews, 21 Des 2026, Perpajakan / Taxation — pajak ekonomi digital Rp15,81 triliun Jan–Nov 2026: https://news.ddtc.co.id/berita/nasional/1825094/pajak-ekonomi-digital-januari-november-2026-tembus-rp1581-triliun
+  - Koran Jakarta, 21 Des 2026, Perkara Korupsi / Corruption Cases — dakwaan perkara bibit nanas Sulsel, kerugian Rp52,4 miliar menurut audit PKKN BPKP Perwakilan Sulsel; dakwaan alternatif Pasal 603 KUHP atau Pasal 3 UU Tipikor: https://koran-jakarta.com/2026-12-21/eks-pj-gubernur-sulsel-bahtiar-baharuddin-jalani-sidang-perdana-kasus-bibit-nanas (judul asli memang diakhiri titik)
+  - IKPI, 17 Des 2026, Regulasi & Profesi / Regulation & Profession — UPKP perdana sesuai ketentuan peralihan PMK 55/2026, dipantau Direktorat PPPK Kemenkeu: https://ikpi.or.id/articles/kemenkeu-pantau-upkp-perdana-ikpi-direktorat-pppk-penyelenggaraan-berjalan-lancar
+- Ditolak: CNBC Indonesia 21 Des PSA (judul menulis Rp4,15 T, isi Rp4,51 T — tidak konsisten); Liputan6 21 Des POJK 24/2026 (peristiwa sama, dipilih Kontan); ANTARA 21 Des pajak digital (peristiwa sama, dipilih DDTCNews); DDTCNews 21 Des desakan DPR soal target pajak (pernyataan, tanpa kebijakan baru); berita jelang vonis perkara kuota haji 21 Des (putusan baru dibacakan 22 Des — kandidat run berikutnya); Pikiran Rakyat 17 Des pelimpahan perkara nikel (sudah ditolak pada run 19 Des); ANTARA Mataram 21 Des penolakan PK perkara sumur bor (perkara kecil, tanpa isu penghitungan); Monitor Indonesia 21–22 Des (tidak dikonfirmasi media lain); Satuju 21 Des (editorial/opini redaksi).
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-22), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 208 halaman, 1 error yang sudah ada di main sebelum perubahan ini (`masjid/pasang/index.html`: CSP), tidak ada error dari halaman berita; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 100 kartu, filter "Perkara Korupsi"/"Corruption Cases" 13 dari 100.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan 21 Des 2026). Artikel Koran Jakarta tidak menyebut tanggal sidang secara eksplisit (hanya "Jumat"); kartu tidak mencantumkan tanggal sidang. IKPI adalah situs asosiasi profesi (sumber primer pihak penyelenggara).
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: putusan perkara kuota haji (22 Des, terutama pertimbangan hakim atas kerugian keuangan negara), Perpres pengalihan Pengadilan Pajak ke MA (tenggat 31 Des 2026), PMK PPh 21 DTP 2027/PTKP, realisasi akhir APBN 2026, dan angka akhir PSA per 31 Des. Usulan judul/intro halaman: tidak ada.
+
+## 2026-12-22 — Claude: review & terbit artikel Audit (Usulan Revisi ISA 501 persediaan, ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-22-usulan-revisi-isa-501-audit-persediaan.md` (b62c5f2) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `8f1f852` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/usulan-revisi-isa-501-audit-persediaan/index.html`, `en/artikel/usulan-revisi-isa-501-audit-persediaan/index.html`, `assets/articles/usulan-revisi-isa-501-audit-persediaan-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-22), `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini. Rincian perbaikan dan sumber ada di Log status.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar cakupan dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 210 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat, 3 figur.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome Aa Hendra); verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
+- Keterbatasan: PDF Agenda Item 2-M dan 2-A tidak dapat dibaca alat pembaca web (robots); teksnya diekstrak lewat Chrome dari PDF resmi IAASB. Versi markup PDF menghilangkan sebagian kata pada paragraf 5(a)–(b); isi dicocokkan dengan kertas penjelasan staf.
+- Tindak lanjut untuk ChatGPT: kaitkan klaim ke dokumen yang tepat (naskah vs kertas penjelasan); pantau terbitnya draf eksposur ISA 501/505 (rencana Feb 2027) untuk artikel lanjutan. CSP `masjid/pasang/index.html` masih perlu diselaraskan.
+
+## 2026-12-23 18.20 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian, dijalankan manual).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `63a2da8`.
+- Hasil review ChatGPT: **tidak ada laporan atau commit ChatGPT hari ini** (commit terakhir `22de04f`, 22 Des 06.33 WIB, catatan draft ISA 501). Audit SEO/keamanan pagi ChatGPT tidak tercatat sejak 19 Okt (SEO) dan 21 Okt (keamanan). Tidak ada regresi pada situs live: 18 URL inti 200, hreflang & tombol bahasa normal, WhatsApp 6287790487353 tampil.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian angka di `SEO_DAILY_LOG.md` entri 2026-12-23.
+- Search Console singkat: 15–21 Des 34 klik / 3,05 rb tayangan / CTR 1,1% / posisi 8,8 (pekan sebelumnya 58 / 4,88 rb / 1,2% / 8,8); 182 terindeks; pengindeksan diminta `/en/rak-buku/` dan crawl ulang `/berita/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) selaraskan CSP `masjid/pasang/index.html` (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`) — error ini sudah tercatat di beberapa laporan; (2) bila audit SEO/keamanan pagi masih berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` agar review Claude punya bahan; (3) pertimbangkan menambah tautan kontak WhatsApp di `/tools/pajak-tangguhan/demo/` agar setara dengan demo Imbalan Kerja (perlu persetujuan Aa Hendra karena mengubah halaman); (4) warning lama: meta description /kkp/atlas/ ID/EN terlalu panjang (178/190) dan deskripsi EN duplikat antara artikel "Bukti Tak Lagi Diam" dan "Panduan IAASB mutu alat AI".

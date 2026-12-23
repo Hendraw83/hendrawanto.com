@@ -452,3 +452,28 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 ## 2026-11-11 — Claude: title, H1 & description halaman Berita (ID+EN)
 
 - Atas permintaan Aa Hendra. Baseline: "Berita Audit, Akuntansi & Kerugian Negara" / "News on Audit, Accounting & State Loss". Kini: "Berita Audit, Pajak, Akuntansi & Keuangan Negara" / "News on Audit, Tax, Accounting & Public Finance"; H1 dan meta/og description disesuaikan dengan isi kartu (perpajakan, standar akuntansi, BPK & BPKP, keuangan/kerugian negara, perkara korupsi). Canonical, hreflang, JSON-LD tidak berubah. seo-audit 0 error. GSC/GA4 tidak diakses; dampak dipantau pada laporan SEO berikutnya.
+
+## 2026-12-23 18:20 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian, dijalankan manual sore hari). Base main `63a2da8`.
+- ChatGPT/Codex: **tidak ada laporan SEO/keamanan pagi ini** dan tidak ada commit di `main` atau branch lain sejak 22 Des 06.33 WIB (draft ISA 501). Entri audit SEO terakhir ChatGPT di berkas ini: 19 Okt 2026; di `SECURITY_DAILY_LOG.md`: 21 Okt 2026. Rabu bukan hari draft artikel.
+- Audit lokal: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html`: CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 18 URL 200 — beranda ID/EN, /artikel/ ID/EN, artikel pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan, ISA 501 ID/EN, /berita/ ID/EN, sitemap, robots. Hreflang ada di halaman ID/EN; tombol bahasa beranda `/` ↔ `/en/`; WhatsApp 6287790487353 ada di semua halaman yang dicek kecuali demo Pajak Tangguhan (kondisi sejak d067d15, 15 Nov; bukan regresi baru).
+
+### Google Search Console (properti https://hendrawanto.com/)
+
+| Metrik | 8–14 Des 2026 | 15–21 Des 2026 |
+|---|---|---|
+| Klik | 58 | **34** |
+| Tayangan | 4,88 rb | **3,05 rb** |
+| CTR | 1,2% | **1,1%** |
+| Posisi rata-rata | 8,8 | **8,8** |
+
+- Kueri teratas 15–21 Des: `hendrawanto` 2 klik/6, `pkkn adalah` 1/34, `spkn 2026 pdf` 1/4, `psak 119` 0/37, `isa 240` 0/19, `simmkap` 0/16, `indonesian accountant` 0/14, `pph 21` 0/13; 160 kueri. Penurunan sejalan dengan musim libur akhir tahun; posisi stabil — bukan bukti masalah teknis.
+- Pengindeksan (diperbarui 18 Des): **182 terindeks / 11 tidak** — 9 noindex disengaja, 2 "Di-crawl – saat ini tidak diindeks": `/rak-buku/` (per inspeksi hari ini sudah "URL ada di Google") dan `/tools/penyusutan-amortisasi/Template-Penyusutan-dan-Amortisasi.xlsx` (berkas unduhan; wajar).
+- Penyempurnaan (22 Des): Breadcrumb 98 valid / 0 tidak valid; Halaman profil 4 valid / 0 tidak valid (ada item yang "dapat ditingkatkan", non-kritis).
+- Sitemap `/sitemap.xml`: Sukses, dibaca 21 Des 2026, 185 halaman ditemukan.
+- Inspeksi 8 URL: terindeks — ISA 501 ID & EN, `/rak-buku/`, Biaya Suap PP 20/2026 ID & EN, Temuan BPK lelang digital ID & EN, `/berita/`. **Tidak terindeks: `/en/rak-buku/`** (Ditemukan – saat ini tidak diindeks) → **pengindeksan diminta**. `/berita/` diminta crawl ulang karena kartu baru 22 Des.
+- Baseline terakhir Claude di repo: 19 Nov (28 hari, s.d. 16 Nov) — rentang berbeda, tidak dibandingkan langsung.
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `Hendrawanto akuntan publik`, `akuntan forensik kerugian keuangan negara`, `KAP SHS` — hendrawanto.com tidak tampil di halaman pertama; ukuran utama tetap Search Console.
+- Kunjungan tercatat (`visit-count-data`): **825** sejak 5 Okt, cache 23 Des 15.39 WIB (bukan pengguna unik/GA4).
