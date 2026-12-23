@@ -3310,3 +3310,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) selaraskan CSP `masjid/pasang/index.html` (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`) — error ini sudah tercatat di beberapa laporan; (2) bila audit SEO/keamanan pagi masih berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` agar review Claude punya bahan; (3) pertimbangkan menambah tautan kontak WhatsApp di `/tools/pajak-tangguhan/demo/` agar setara dengan demo Imbalan Kerja (perlu persetujuan Aa Hendra karena mengubah halaman); (4) warning lama: meta description /kkp/atlas/ ID/EN terlalu panjang (178/190) dan deskripsi EN duplikat antara artikel "Bukti Tak Lagi Diam" dan "Panduan IAASB mutu alat AI".
+
+## Draft Akuntansi 24 Desember 2026
+- Judul: PSAK 219 dan UU 27/2026: Kapan Perubahan Imbalan Kerja Diakui?
+- Draft: `draft-artikel` / `drafts/2026-12-24-psak-219-uu-27-2026-imbalan-kerja.md`.
+- SHA commit draft: `1cc3a12ac62e18c046689db673914a30ef1dfff8`; status: `siap-review`.
+- Catatan review: artikel lama `artikel/psak-219-imbalan-kerja/` masih memuat contoh hak pensiun dari PP 35/2021; tinjau kembali relevansinya setelah UU 27/2026 sebelum memasang tautan dari artikel baru.
