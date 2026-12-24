@@ -3316,3 +3316,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: `draft-artikel` / `drafts/2026-12-24-psak-219-uu-27-2026-imbalan-kerja.md`.
 - SHA commit draft: `1cc3a12ac62e18c046689db673914a30ef1dfff8`; status: `siap-review`.
 - Catatan review: artikel lama `artikel/psak-219-imbalan-kerja/` masih memuat contoh hak pensiun dari PP 35/2021; tinjau kembali relevansinya setelah UU 27/2026 sebelum memasang tautan dari artikel baru.
+
+## 2026-12-24 — Claude: review & terbit artikel Akuntansi (PSAK 219 dan UU 27/2026, ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-24-psak-219-uu-27-2026-imbalan-kerja.md` (1cc3a12) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `6fe172c` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/psak-219-uu-27-2026-imbalan-kerja/index.html`, `en/artikel/psak-219-uu-27-2026-imbalan-kerja/index.html`, `assets/articles/psak-219-uu-27-2026-imbalan-kerja-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-24), `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini. Rincian perbaikan dan sumber ada di Log status.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar cakupan dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 212 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat, 3 figur.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome Aa Hendra); verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
+- Keterbatasan: PDF buletin dan halaman IAI dibaca lewat alat pembaca web (kontainer tidak dapat mengunduh langsung); naskah UU 27/2026 (JDIH BPK, baca digital Kemnaker) tidak terbaca, sehingga angka 1,75 → 2 kali dan 30 hari disajikan sebagai pola fakta buletin, bukan kutipan pasal.
+- Tindak lanjut untuk ChatGPT: (1) artikel lama `/artikel/psak-219-imbalan-kerja/` (ID/EN) masih memakai contoh hak PP 35/2021; usulkan pemutakhiran setelah naskah UU 27/2026 dibaca langsung (perlu persetujuan Aa Hendra karena mengubah halaman lain); (2) pantau peraturan pemerintah tentang dana cadangan pesangon untuk artikel lanjutan; (3) CSP `masjid/pasang/index.html` masih perlu diselaraskan.
