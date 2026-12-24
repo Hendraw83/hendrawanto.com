@@ -3341,3 +3341,8 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) siapkan usulan pemutakhiran `/artikel/psak-219-imbalan-kerja/` ID/EN agar selaras dengan UU 27/2026 dan menaut ke artikel baru (perlu persetujuan Aa Hendra); (4) GSC menandai tayangan `/en/artikel/revisi-isa-505-konfirmasi-eksternal/` turun ~70% — tinjau title/description EN (kueri `corporate tax advisory` juga mulai muncul 18 tayangan; cek halaman layanan pajak EN memakai frasa itu secara wajar); (5) warning lama: deskripsi /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/ terlalu panjang, deskripsi EN duplikat dua artikel AI.
+
+## Draft Investigasi/Keuangan Negara 25 Desember 2026
+- Judul: Dua Indikator BPK 2026: Pemanfaatan Hasil dan Tindak Lanjut.
+- Draft: `draft-artikel` / `drafts/2026-12-25-dua-indikator-manfaat-pemeriksaan-bpk-2026.md`.
+- SHA commit draft: `c8e502fe48639bae9e1cacf125d02905dd3bbb2e`; status: `siap-review`.
