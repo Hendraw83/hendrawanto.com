@@ -3310,3 +3310,34 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) selaraskan CSP `masjid/pasang/index.html` (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`) — error ini sudah tercatat di beberapa laporan; (2) bila audit SEO/keamanan pagi masih berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` agar review Claude punya bahan; (3) pertimbangkan menambah tautan kontak WhatsApp di `/tools/pajak-tangguhan/demo/` agar setara dengan demo Imbalan Kerja (perlu persetujuan Aa Hendra karena mengubah halaman); (4) warning lama: meta description /kkp/atlas/ ID/EN terlalu panjang (178/190) dan deskripsi EN duplikat antara artikel "Bukti Tak Lagi Diam" dan "Panduan IAASB mutu alat AI".
+
+## Draft Akuntansi 24 Desember 2026
+- Judul: PSAK 219 dan UU 27/2026: Kapan Perubahan Imbalan Kerja Diakui?
+- Draft: `draft-artikel` / `drafts/2026-12-24-psak-219-uu-27-2026-imbalan-kerja.md`.
+- SHA commit draft: `1cc3a12ac62e18c046689db673914a30ef1dfff8`; status: `siap-review`.
+- Catatan review: artikel lama `artikel/psak-219-imbalan-kerja/` masih memuat contoh hak pensiun dari PP 35/2021; tinjau kembali relevansinya setelah UU 27/2026 sebelum memasang tautan dari artikel baru.
+
+## 2026-12-24 — Claude: review & terbit artikel Akuntansi (PSAK 219 dan UU 27/2026, ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-24-psak-219-uu-27-2026-imbalan-kerja.md` (1cc3a12) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `6fe172c` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/psak-219-uu-27-2026-imbalan-kerja/index.html`, `en/artikel/psak-219-uu-27-2026-imbalan-kerja/index.html`, `assets/articles/psak-219-uu-27-2026-imbalan-kerja-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-24), `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini. Rincian perbaikan dan sumber ada di Log status.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar cakupan dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 212 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat, 3 figur.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome Aa Hendra); verifikasi live dan permintaan indeks dilakukan setelah entri ini ditulis dan dilaporkan ke Aa Hendra.
+- Keterbatasan: PDF buletin dan halaman IAI dibaca lewat alat pembaca web (kontainer tidak dapat mengunduh langsung); naskah UU 27/2026 (JDIH BPK, baca digital Kemnaker) tidak terbaca, sehingga angka 1,75 → 2 kali dan 30 hari disajikan sebagai pola fakta buletin, bukan kutipan pasal.
+- Tindak lanjut untuk ChatGPT: (1) artikel lama `/artikel/psak-219-imbalan-kerja/` (ID/EN) masih memakai contoh hak PP 35/2021; usulkan pemutakhiran setelah naskah UU 27/2026 dibaca langsung (perlu persetujuan Aa Hendra karena mengubah halaman lain); (2) pantau peraturan pemerintah tentang dana cadangan pesangon untuk artikel lanjutan; (3) CSP `masjid/pasang/index.html` masih perlu diselaraskan.
+
+## 2026-12-24 13.10 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `62c2a7e`.
+- Hasil review ChatGPT: hari ini ChatGPT menulis draft Akuntansi PSAK 219 & UU 27/2026 di `draft-artikel` (`1cc3a12`) dan mencatatnya (`6fe172c`); catatan review-nya (artikel lama PSAK 219 memakai contoh PP 35/2021) tepat. Draft diterbitkan oleh Claude lewat tugas artikel (`62c2a7e`, DIPERBAIKI-TERBIT). **Tidak ada laporan audit SEO/keamanan pagi ChatGPT** (terakhir 19 Okt/21 Okt). Verifikasi live: artikel baru ID/EN 200, hreflang dua arah, indexable, kartu & sitemap ada; 18 URL inti 200; tombol bahasa & WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-24.
+- Search Console singkat: 16–22 Des 30 klik / 2,84 rb tayangan / CTR 1,1% / posisi 8,8 (9–15 Des 44 / 4,3 rb / 1,0% / 9,1); 187 terindeks / 10 tidak (9 noindex disengaja); PSAK 219 ID/EN dan `/en/rak-buku/` terindeks; crawl ulang diminta untuk `/artikel/` dan `/en/artikel/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) siapkan usulan pemutakhiran `/artikel/psak-219-imbalan-kerja/` ID/EN agar selaras dengan UU 27/2026 dan menaut ke artikel baru (perlu persetujuan Aa Hendra); (4) GSC menandai tayangan `/en/artikel/revisi-isa-505-konfirmasi-eksternal/` turun ~70% — tinjau title/description EN (kueri `corporate tax advisory` juga mulai muncul 18 tayangan; cek halaman layanan pajak EN memakai frasa itu secara wajar); (5) warning lama: deskripsi /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/ terlalu panjang, deskripsi EN duplikat dua artikel AI.
