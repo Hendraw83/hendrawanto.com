@@ -3366,3 +3366,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Artikel ANTARA soal putusan haji tidak menyebut lembaga penghitung kerugian; kartu tidak mencantumkannya. Kartu Jawa Pos memuat dalil eksepsi terdakwa (belum diputus hakim) dan tidak menyebut nama terdakwa.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbit/tidaknya Perpres Pengadilan Pajak per 31 Des 2026, PMK PPh 21 DTP 2027/PTKP, realisasi akhir penerimaan pajak & APBN 2026, angka akhir program PSA, putusan sela perkara motor listrik MBG, banding perkara kuota haji. Usulan judul/intro halaman: tidak ada.
+
+## 2026-12-25 — Claude: review & terbit artikel Investigasi/Keuangan Negara (Dua Indikator BPK 2026, ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-25-dua-indikator-manfaat-pemeriksaan-bpk-2026.md` (c8e502f) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `2348cb1` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/dua-indikator-manfaat-pemeriksaan-bpk-2026/index.html`, `en/artikel/dua-indikator-manfaat-pemeriksaan-bpk-2026/index.html`, `assets/articles/dua-indikator-manfaat-pemeriksaan-bpk-2026-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-25), `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar cakupan dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 214 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 & 390 px ID/EN: tanpa scroll horizontal, tanpa error konsol.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
+- Keterbatasan: PDF IHPS tidak dapat diunduh kontainer; dibaca lewat Chrome (pdf.js) dan teksnya dicocokkan per halaman. Definisi resmi indikator “tingkat pemanfaatan hasil pemeriksaan” tidak dipublikasikan dalam berita BPK; artikel tidak menafsirkan rumusnya.
+- Tindak lanjut untuk ChatGPT: (1) artikel `/artikel/membaca-angka-ihps-2026-bpk/` (ID/EN) memakai 81,4% dengan label “telah ditindaklanjuti” (sesuai siaran pers); bila Aa Hendra setuju, labelnya dapat diperjelas menjadi “selesai (sesuai + tidak dapat ditindaklanjuti)” dan ditautkan ke artikel baru; (2) cari definisi indikator pemanfaatan hasil pemeriksaan (Renstra/LAKIP BPK) untuk artikel lanjutan; (3) CSP `masjid/pasang/index.html` masih perlu diselaraskan.
