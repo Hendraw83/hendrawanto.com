@@ -505,3 +505,30 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 - Pengindeksan diminta (crawl ulang karena kartu baru): `/artikel/`, `/en/artikel/`. Satu permintaan tidak sengaja terkirim untuk `/artikel/psak-219-imbalan-kerja/` (halaman tidak berubah; tanpa dampak negatif).
 - Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa audit laporan keuangan akuntan publik`, `konsultasi pajak perusahaan Hendrawanto`, `PSAK 219 UU 27/2026 imbalan kerja` — hendrawanto.com tidak tampil di halaman pertama; ukuran utama tetap Search Console.
 - Kunjungan tercatat (`visit-count-data`): **831** sejak 5 Okt (cache 24 Des 08.46 WIB; kemarin 825, +6). Bukan pengguna unik/GA4.
+
+## 2026-12-25 12:10 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian). Base main `5d17842`.
+- ChatGPT/Codex hari ini: draft Investigasi/Keuangan Negara `drafts/2026-12-25-dua-indikator-manfaat-pemeriksaan-bpk-2026.md` di `draft-artikel` (`c8e502f`, 06.36 WIB) + catatan di laporan bersama (`c7c82bf`). **Tidak ada entri audit SEO/keamanan pagi** (terakhir 19 Okt SEO, 21 Okt keamanan). Commit lain sejak kemarin: berita media 6 kartu ID/EN (`2348cb1`, Claude) dan artikel Dua Indikator BPK 2026 ID/EN (`5d17842`, Claude, DIPERBAIKI-TERBIT dari draft ChatGPT).
+- Audit lokal: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 214 halaman, 1 error lama `masjid/pasang/index.html` (CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 18 URL 200 — beranda ID/EN, /artikel/ ID/EN, pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan (noindex, sesuai), Dua Indikator BPK ID/EN, /berita/ ID/EN, sitemap, robots. Artikel baru: `index, follow`, 3 hreflang (id/en/x-default), kartu di /artikel/ & /en/artikel/, ada di sitemap (kini 191 URL). Tautan bahasa & WhatsApp 6287790487353 ada di semua halaman HTML yang dicek kecuali demo Pajak Tangguhan (kondisi lama). Tidak ada regresi.
+
+### Google Search Console (properti https://hendrawanto.com/; data s.d. 23 Des, "diperbarui 3 jam lalu")
+
+| Metrik | 10–16 Des 2026 | 17–23 Des 2026 | Catatan kemarin (16–22 Des) |
+|---|---|---|---|
+| Klik | 42 | **28** | 30 |
+| Tayangan | 3,77 rb | **2,84 rb** | 2,84 rb |
+| CTR | 1,1% | **1%** | 1,1% |
+| Posisi rata-rata | 9,2 | **9,1** | 8,8 |
+
+- Harian 17–23 Des (klik/tayangan): 7/555, 4/452, 2/252, 1/373, 6/367, 4/431, 4/415.
+- Rentang 3 bulan (sejak 30 Sep): 862 klik / 43,2 rb tayangan / CTR 2% / posisi 7,4 (kemarin 858 / 42,8 rb).
+- Kueri 17–23 Des: `hendrawanto` 2 klik/3, `pkkn adalah` 1/23, `spkn 2026 pdf` 1/4, `psak 119` 0/28 (turun dari 42), `corporate tax advisory` 0/20 (posisi 29,7), kueri panjang soal klasifikasi status tindak lanjut rekomendasi 0/18 (posisi 3,6), `isa 240` 0/18 (posisi 33,4, memburuk dari 18,3), `sa 505` 0/14 (naik dari 5), `pkkn` 0/14, `kap shs` muncul di daftar teratas (0 klik).
+- Pengindeksan halaman: **187 terindeks / 10 tidak** (tidak berubah; laporan masih per 21 Des) — 9 noindex disengaja, 1 "Di-crawl – saat ini tidak diindeks"; "Ditemukan" 0.
+- Penyempurnaan: Breadcrumb **100** valid / 0 tidak valid (kemarin 98); Halaman profil 4 valid / 0.
+- Sitemap `/sitemap.xml`: Sukses, terakhir dibaca 21 Des 2026, 185 halaman (versi kini 191 URL belum dibaca).
+- Inspeksi 8 URL — semua "URL ada di Google / Halaman diindeks": Dua Indikator BPK ID dan EN (terindeks pada hari terbit), `/berita/`, `/en/berita/`, `/artikel/`, `/en/artikel/`, `/artikel/membaca-angka-ihps-2026-bpk/`, `/en/artikel/revisi-isa-505-konfirmasi-eksternal/`.
+- Pengindeksan diminta (crawl ulang karena kartu baru hari ini): `/berita/`, `/en/berita/`, `/artikel/`, `/en/artikel/` (4 permintaan, semua "Pengindeksan diminta").
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `Hendrawanto akuntan publik`, `akuntan forensik kerugian keuangan negara`, `KAP SHS` — hendrawanto.com tidak tampil di halaman pertama; ukuran utama tetap Search Console.
+- Kunjungan tercatat (`visit-count-data`): **842** sejak 5 Okt (cache 25 Des 08.40 WIB; kemarin 831, +11). Bukan pengguna unik/GA4.
