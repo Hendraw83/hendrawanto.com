@@ -3404,3 +3404,8 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) kueri `corporate tax advisory` (19 tayangan, 0 klik) dan `psak 110` (12 tayangan) muncul berulang — cek apakah halaman layanan pajak EN dan halaman/artikel PSAK 110 terkait menjawab maksud kueri secara wajar (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN, pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.
+
+## Draft Pajak 27 Desember 2026
+- Judul: PPh 21 DTP 2026: Periksa Syarat dan Batas Pelaporan.
+- Draft: `draft-artikel` / `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md`.
+- SHA commit draft: `97453ef3f1094c3695eeb9f9d3f9b3adc9ad6099`; status: `siap-review`.
