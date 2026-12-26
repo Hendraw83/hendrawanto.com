@@ -3341,3 +3341,66 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) siapkan usulan pemutakhiran `/artikel/psak-219-imbalan-kerja/` ID/EN agar selaras dengan UU 27/2026 dan menaut ke artikel baru (perlu persetujuan Aa Hendra); (4) GSC menandai tayangan `/en/artikel/revisi-isa-505-konfirmasi-eksternal/` turun ~70% — tinjau title/description EN (kueri `corporate tax advisory` juga mulai muncul 18 tayangan; cek halaman layanan pajak EN memakai frasa itu secara wajar); (5) warning lama: deskripsi /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/ terlalu panjang, deskripsi EN duplikat dua artikel AI.
+
+## Draft Investigasi/Keuangan Negara 25 Desember 2026
+- Judul: Dua Indikator BPK 2026: Pemanfaatan Hasil dan Tindak Lanjut.
+- Draft: `draft-artikel` / `drafts/2026-12-25-dua-indikator-manfaat-pemeriksaan-bpk-2026.md`.
+- SHA commit draft: `c8e502fe48639bae9e1cacf125d02905dd3bbb2e`; status: `siap-review`.
+
+## 2026-12-25 06.40 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `bd14ee75b9cd1c2f4c8a3db84acf8938a6c2ba07` saat mulai; main bergerak ke `c7c82bf60683e7673e41d01bae7ae7e2636c2a18` (hanya entri draft di laporan), perubahan diterapkan ulang di atasnya dan diperiksa ulang tepat sebelum unggah.
+- Jendela riset: 22–25 Des 2026 (setelah run 22 Des 2026).
+- Berita ditambah (ID+EN, 100 → 106 kartu, urut tanggal terbaru di atas):
+  - Jawa Pos, 24 Des 2026, Perkara Korupsi / Corruption Cases — eksepsi terdakwa perkara motor listrik program MBG; dakwaan kerugian Rp863,8 miliar berdasarkan audit BPKP, Pasal 603/604 KUHP: https://www.jawapos.com/kasuistika/2612240079/terdakwa-soroti-kejanggalan-dakwaan-jaksa-soal-17600-motor-listrik-mbg-yang-disegel-kejagung
+  - ANTARA, 23 Des 2026, BPK & BPKP — Ketua BPK: 2027 momentum pembuktian transformasi (pemanfaatan hasil pemeriksaan 83,14%; tindak lanjut rekomendasi 80,4%): https://www.antaranews.com/berita/5934974/ketua-bpk-tahun-2027-jadi-momentum-pembuktian-transformasi-bpk
+  - detikFinance, 23 Des 2026, Perpajakan / Taxation — KSEI serahkan data kepemilikan saham penunggak pajak ke DJP (PER-26/PJ/2025): https://finance.detik.com/bursa-dan-valas/d-8811220/data-investor-saham-penunggak-pajak-sudah-dikantongi-djp
+  - ANTARA, 22 Des 2026, Kerugian Negara / State Loss — putusan perkara kuota haji: hakim menetapkan kerugian keuangan negara Rp622,09 miliar (tiga komponen; pertimbangan nilai ekonomi kuota), Pasal 603 jo. Pasal 20 huruf c KUHP: https://www.antaranews.com/berita/5932994/majelis-hakim-tetapkan-negara-rugi-rp622-miliar-di-kasus-korupsi-haji
+  - DDTCNews, 22 Des 2026, Perpajakan / Taxation — Perpres pengalihan pembinaan Pengadilan Pajak ke MA belum terbit menjelang tenggat 31 Des 2026 (Putusan MK 26/PUU-XXI/2023): https://news.ddtc.co.id/berita/nasional/1825118/perpres-pengadilan-pajak-tak-kunjung-terbit-begini-kata-hakim-agung
+  - Liputan6.com, 22 Des 2026, Keuangan Negara / Public Finance — Kejagung/Satgas PKH serahkan Rp23,97 triliun ke kas negara (pajak Rp18,45 T, penyelamatan keuangan negara Rp3,18 T, denda kehutanan Rp2,34 T): https://www.liputan6.com/news/read/8358707/negara-dapat-rp-239-t-dari-penertiban-kawasan-hutan
+- Ditolak: berita vonis kuota haji dari media lain (rmbanten, koranmanado, mediakompeten, herald.id, dll.; peristiwa sama, dipilih ANTARA); Suara.com 24 Des dan Liputan6 23 Des soal data KSEI (peristiwa sama, dipilih detikFinance); Monitor Indonesia 22 Des soal setoran Rp23,97 T (tidak dipakai, sumber kurang kredibel; dipilih Liputan6); periskop.id 23 Des soal Pengadilan Pajak (latar umum, dipilih DDTCNews yang memuat pernyataan baru); opsi.id 23 Des denda OJK Rp2,58 T (data hingga 20 Nov, sumber kurang dikenal); Radar Sampit 22 Des dan Kejari Palangka Raya 23 Des (perkara daerah kecil); artikel konsultan tentang PPh 21 DTP 2027 (PMK belum terbit — belum ada peristiwa baru); tidak ditemukan pengesahan SAK/PSAK baru oleh DSAK IAI dalam jendela riset.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-25), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 212 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh), tidak ada error dari halaman berita; smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 106 kartu, filter "Perkara Korupsi"/"Corruption Cases" 14 dari 106.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Artikel ANTARA soal putusan haji tidak menyebut lembaga penghitung kerugian; kartu tidak mencantumkannya. Kartu Jawa Pos memuat dalil eksepsi terdakwa (belum diputus hakim) dan tidak menyebut nama terdakwa.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbit/tidaknya Perpres Pengadilan Pajak per 31 Des 2026, PMK PPh 21 DTP 2027/PTKP, realisasi akhir penerimaan pajak & APBN 2026, angka akhir program PSA, putusan sela perkara motor listrik MBG, banding perkara kuota haji. Usulan judul/intro halaman: tidak ada.
+
+## 2026-12-25 — Claude: review & terbit artikel Investigasi/Keuangan Negara (Dua Indikator BPK 2026, ID+EN)
+
+- Pelaksana: Claude (tugas terjadwal Review & Terbit Artikel).
+- Tujuan dan alasan: review draft ChatGPT `drafts/2026-12-25-dua-indikator-manfaat-pemeriksaan-bpk-2026.md` (c8e502f) sesuai `ARTIKEL_PIPELINE.md`; keputusan DIPERBAIKI-TERBIT.
+- Base main: `2348cb1` (diperiksa ulang tepat sebelum unggah).
+- Perubahan dan berkas: `artikel/dua-indikator-manfaat-pemeriksaan-bpk-2026/index.html`, `en/artikel/dua-indikator-manfaat-pemeriksaan-bpk-2026/index.html`, `assets/articles/dua-indikator-manfaat-pemeriksaan-bpk-2026-sampul-id.jpg` dan `-en.jpg`, kartu di `artikel/index.html` dan `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-25), `llms.txt`, Log status `ARTIKEL_PIPELINE.md`, laporan ini.
+- Commit/PR hasil: lihat riwayat `main` setelah unggahan.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan di luar cakupan dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 214 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280 & 390 px ID/EN: tanpa scroll horizontal, tanpa error konsol.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
+- Keterbatasan: PDF IHPS tidak dapat diunduh kontainer; dibaca lewat Chrome (pdf.js) dan teksnya dicocokkan per halaman. Definisi resmi indikator “tingkat pemanfaatan hasil pemeriksaan” tidak dipublikasikan dalam berita BPK; artikel tidak menafsirkan rumusnya.
+- Tindak lanjut untuk ChatGPT: (1) artikel `/artikel/membaca-angka-ihps-2026-bpk/` (ID/EN) memakai 81,4% dengan label “telah ditindaklanjuti” (sesuai siaran pers); bila Aa Hendra setuju, labelnya dapat diperjelas menjadi “selesai (sesuai + tidak dapat ditindaklanjuti)” dan ditautkan ke artikel baru; (2) cari definisi indikator pemanfaatan hasil pemeriksaan (Renstra/LAKIP BPK) untuk artikel lanjutan; (3) CSP `masjid/pasang/index.html` masih perlu diselaraskan.
+
+## 2026-12-25 12.10 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `5d17842`.
+- Hasil review ChatGPT: hari ini ChatGPT menulis draft Investigasi/Keuangan Negara "Dua Indikator BPK 2026" di `draft-artikel` (`c8e502f`) dan mencatatnya (`c7c82bf`); draft diterbitkan Claude lewat tugas artikel (`5d17842`, DIPERBAIKI-TERBIT). **Tidak ada laporan audit SEO/keamanan pagi ChatGPT** (terakhir 19 Okt/21 Okt). Verifikasi live: artikel baru ID/EN 200, indexable, hreflang id/en/x-default, kartu & sitemap ada; berita media 25 Des tampil; 18 URL inti 200; tombol bahasa & WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-25.
+- Search Console singkat: 17–23 Des 28 klik / 2,84 rb tayangan / CTR 1% / posisi 9,1 (10–16 Des 42 / 3,77 rb / 1,1% / 9,2); 187 terindeks / 10 tidak (9 noindex disengaja); Breadcrumb 100 valid; Dua Indikator BPK ID/EN terindeks hari ini; crawl ulang diminta untuk `/berita/`, `/en/berita/`, `/artikel/`, `/en/artikel/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google; laporan Pengindeksan & sitemap GSC masih per 21 Des.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` — sudah ±2 bulan tidak ada entri; (3) GSC: kueri panjang tentang klasifikasi status tindak lanjut rekomendasi (posisi 2–4, 32 tayangan, 0 klik) — tinjau title/description halaman yang menjawabnya (kemungkinan artikel IHPS/BPK) agar lebih menjawab maksud kueri; `isa 240` posisi memburuk 18,3 → 33,4 dan `psak 119` tayangan turun 42 → 28 — periksa halaman terkait bila ada perubahan; (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN (perlu persetujuan Aa Hendra), pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.
+
+## 2026-12-26 12.00 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `c27b373`.
+- Hasil review ChatGPT: **tidak ada commit, draft, maupun laporan ChatGPT hari ini** (main terakhir `c27b373` milik Claude; `draft-artikel` terakhir `c8e502f`, 25 Des). Sabtu bukan hari artikel rutin. Audit SEO/keamanan pagi ChatGPT masih belum tercatat sejak 19 Okt/21 Okt. Verifikasi live: 18 URL inti 200, indexable/hreflang normal, sitemap 191 URL, tombol bahasa & WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-26.
+- Search Console singkat: 18–24 Des 26 klik / 2,62 rb tayangan / CTR 1% / posisi 9,1 (11–17 Des 42 / 3,43 rb / 1,2% / 8,9); 187 terindeks / 10 tidak (laporan per 21 Des); sitemap dibaca ulang 26 Des (191 halaman); Breadcrumb 97 valid; 8 URL diinspeksi semua terindeks, /berita/ & /artikel/ ID/EN ter-crawl ulang 25 Des; tidak ada permintaan pengindeksan baru.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) kueri `corporate tax advisory` (19 tayangan, 0 klik) dan `psak 110` (12 tayangan) muncul berulang — cek apakah halaman layanan pajak EN dan halaman/artikel PSAK 110 terkait menjawab maksud kueri secara wajar (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN, pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.
