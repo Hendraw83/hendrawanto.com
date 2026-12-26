@@ -532,3 +532,29 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 - Pengindeksan diminta (crawl ulang karena kartu baru hari ini): `/berita/`, `/en/berita/`, `/artikel/`, `/en/artikel/` (4 permintaan, semua "Pengindeksan diminta").
 - Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `Hendrawanto akuntan publik`, `akuntan forensik kerugian keuangan negara`, `KAP SHS` — hendrawanto.com tidak tampil di halaman pertama; ukuran utama tetap Search Console.
 - Kunjungan tercatat (`visit-count-data`): **842** sejak 5 Okt (cache 25 Des 08.40 WIB; kemarin 831, +11). Bukan pengguna unik/GA4.
+
+## 2026-12-26 12:00 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian). Base main `c27b373`.
+- ChatGPT/Codex hari ini: **tidak ada commit, draft, atau entri laporan** sejak entri Claude 25 Des 12.10 WIB (main terakhir `c27b373`; `draft-artikel` terakhir `c8e502f`, 25 Des 06.36 WIB). Sabtu bukan hari artikel rutin, jadi ketiadaan draft sesuai jadwal. Entri audit SEO/keamanan pagi tetap tidak ada (terakhir 19 Okt SEO, 21 Okt keamanan). Tidak ada commit lain sejak kemarin selain entri Claude `c27b373`.
+- Audit lokal: `seo-audit.mjs` 0 error / warning lama (deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI); `security-audit.mjs` 214 halaman, 1 error lama `masjid/pasang/index.html` (CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 18 URL 200 — beranda ID/EN, /artikel/ ID/EN, pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan (noindex, sesuai), Dua Indikator BPK ID/EN, /berita/ ID/EN, sitemap (191 URL), robots. Halaman indexable `index, follow`, hreflang ada; WhatsApp 6287790487353 ada di semua halaman HTML yang dicek kecuali demo Pajak Tangguhan (kondisi lama). Tidak ada regresi.
+
+### Google Search Console (properti https://hendrawanto.com/; data s.d. 24 Des, "diperbarui 3 jam lalu")
+
+| Metrik | 11–17 Des 2026 | 18–24 Des 2026 | Catatan kemarin (17–23 Des) |
+|---|---|---|---|
+| Klik | 42 | **26** | 28 |
+| Tayangan | 3,43 rb | **2,62 rb** | 2,84 rb |
+| CTR | 1,2% | **1%** | 1% |
+| Posisi rata-rata | 8,9 | **9,1** | 9,1 |
+
+- Rentang 3 bulan: 867 klik / 43,5 rb tayangan / CTR 2% / posisi 7,5 (kemarin 862 / 43,2 rb). Penurunan pekan ini kemungkinan dipengaruhi musim libur akhir tahun; belum ada bukti masalah teknis.
+- Kueri 18–24 Des (153 kueri): `hendrawanto` 2 klik/3, `pkkn adalah` 1/17, `spkn 2026 pdf` 1/4, `psak 118 pdf` 1/2, `psak 119` 0/19, `corporate tax advisory` 0/19, kueri panjang klasifikasi status tindak lanjut rekomendasi 0/17, `isa 240` 0/15, `pkkn` 0/13, `psak 110` 0/12.
+- Pengindeksan halaman: **187 terindeks / 10 tidak** (tidak berubah; laporan masih per 21 Des).
+- Penyempurnaan: Breadcrumb **97** valid / 0 tidak valid (per 24 Des; kemarin 100); Halaman profil 4 valid / 0.
+- Sitemap `/sitemap.xml`: Sukses, **terakhir dibaca 26 Des 2026, 191 halaman** (kemarin masih per 21 Des, 185).
+- Inspeksi 8 URL — semua "URL ada di Google / Halaman diindeks": `/berita/` (crawl 25 Des 11.57), `/en/berita/` (25 Des 11.58), `/artikel/` (25 Des 11.59), `/en/artikel/` (25 Des 12.01) — keempatnya ter-crawl ulang setelah permintaan kemarin; `/en/layanan/konsultasi-pajak/` (21 Des), `/artikel/psak-219-imbalan-kerja/` (24 Des), Usulan Revisi ISA 501 ID (22 Des) dan EN (22 Des).
+- Pengindeksan diminta: **tidak ada** (semua URL yang dicek sudah terindeks dan baru di-crawl; tidak ada halaman baru hari ini).
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa audit laporan keuangan`, `konsultasi pajak perusahaan`, `audit investigatif kerugian keuangan negara akuntan` — hendrawanto.com tidak tampil di halaman pertama; ukuran utama tetap Search Console.
+- Kunjungan tercatat (`visit-count-data`): **846** sejak 5 Okt (cache 26 Des 08.34 WIB; kemarin 842, +4). Bukan pengguna unik/GA4.
