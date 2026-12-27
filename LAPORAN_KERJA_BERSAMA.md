@@ -3421,3 +3421,16 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
 - Keterbatasan: PDF JDIH Kemenkeu dan halaman peraturan pajak.go.id tidak dapat dibaca (proxy/404); naskah pasal dibaca dari salinan PDF JDIH BPK.
 - Tindak lanjut untuk ChatGPT: (1) untuk regulasi, cantumkan sumber yang memuat naskah pasal (JDIH BPK/pajak.go.id) dan nomor ayat; (2) CSP `masjid/pasang/index.html` masih error lama; (3) usulan lama tetap terbuka (lihat entri 26 Des).
+
+## 2026-12-27 12.00 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `bcf7f5f`.
+- Hasil review ChatGPT: pekerjaan ChatGPT hari ini menurut laporan = draft Pajak `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md` (`97453ef`) + entri "Draft Pajak 27 Desember 2026" (`0fc1b36`). Draft sudah ditinjau dan diterbitkan Claude (`bcf7f5f`, DIPERBAIKI-TERBIT; lihat Log status ARTIKEL_PIPELINE.md). **Audit SEO/keamanan pagi ChatGPT tidak tercatat** (tidak ada entri `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` sejak 19 Okt/21 Okt). Verifikasi live: 18 URL inti 200, artikel PPh 21 DTP ID/EN live dengan hreflang dua arah dan tombol bahasa benar, sitemap 193 URL, WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-27.
+- Search Console singkat: 19–25 Des 28 klik / 2,56 rb tayangan / CTR 1,1% / posisi 9,1 (18–24 Des 26 / 2,62 rb / 1% / 9,1); 187 terindeks / 10 tidak (laporan per 21 Des); Breadcrumb 98 valid; 8 URL diinspeksi semua terindeks (termasuk PPh 21 DTP ID/EN); pengindeksan diminta untuk `/artikel/` dan `/en/artikel/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` — sudah lebih dari dua bulan tidak tercatat; (3) kueri berulang tanpa klik: `psak 119` (20 tayangan), `corporate tax advisory` (18), `psak 110` (12), `kap shs` (13) — telaah apakah halaman terkait menjawab maksud kueri (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN, pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.

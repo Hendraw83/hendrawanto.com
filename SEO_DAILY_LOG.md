@@ -558,3 +558,29 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 - Pengindeksan diminta: **tidak ada** (semua URL yang dicek sudah terindeks dan baru di-crawl; tidak ada halaman baru hari ini).
 - Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa audit laporan keuangan`, `konsultasi pajak perusahaan`, `audit investigatif kerugian keuangan negara akuntan` — hendrawanto.com tidak tampil di halaman pertama; ukuran utama tetap Search Console.
 - Kunjungan tercatat (`visit-count-data`): **846** sejak 5 Okt (cache 26 Des 08.34 WIB; kemarin 842, +4). Bukan pengguna unik/GA4.
+
+## 2026-12-27 12:00 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian). Base main `bcf7f5f`.
+- ChatGPT/Codex hari ini: menurut laporan, draft artikel Pajak `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md` di `draft-artikel` (`97453ef`, 06.31 WIB) beserta entri "Draft Pajak 27 Desember 2026" di main (`0fc1b36`, 06.32 WIB; pelaksana tidak dinyatakan dalam entri, sesuai pola draft ChatGPT). Draft itu ditinjau dan diterbitkan Claude (`bcf7f5f`, 09.28 WIB, DIPERBAIKI-TERBIT). **Entri audit SEO/keamanan pagi ChatGPT tetap tidak ada** (terakhir 19 Okt SEO, 21 Okt keamanan).
+- Audit lokal: `seo-audit.mjs` 193 URL sitemap / 216 halaman, 0 error, 48 warning lama (tidak ada warning untuk artikel PPh 21 DTP); `security-audit.mjs` 216 halaman, 1 error lama `masjid/pasang/index.html` (CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 18 URL 200 — beranda ID/EN, /artikel/ ID/EN, pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan (noindex, sesuai), PPh 21 DTP 2026 ID/EN, /berita/ ID/EN, sitemap (193 URL, memuat artikel baru), robots. Halaman indexable `index, follow`; artikel baru punya hreflang id/en/x-default dua arah dan tombol bahasa ke pasangan yang benar. WhatsApp 6287790487353 ada di semua HTML yang dicek kecuali demo Pajak Tangguhan (kondisi lama). Tidak ada regresi.
+
+### Google Search Console (properti https://hendrawanto.com/; data s.d. 25 Des, "diperbarui 2,5 jam lalu")
+
+| Metrik | 18–24 Des 2026 (catatan kemarin) | 19–25 Des 2026 |
+|---|---|---|
+| Klik | 26 | **28** |
+| Tayangan | 2,62 rb | **2,56 rb** |
+| CTR | 1% | **1,1%** |
+| Posisi rata-rata | 9,1 | **9,1** |
+
+- Rentang 3 bulan: 873 klik / 43,9 rb tayangan / CTR 2% / posisi 7,5 (kemarin 867 / 43,5 rb).
+- Kueri 19–25 Des (168 kueri): `hendrawanto` 3 klik/4, `pkkn adalah` 1/16, `psak 118 pdf` 1/3, `psak 119` 0/20, `corporate tax advisory` 0/18, kueri panjang klasifikasi status tindak lanjut rekomendasi 0/14, `kap shs` 0/13, `isa 240` 0/13, `psak 110` 0/12.
+- Pengindeksan halaman: **187 terindeks / 10 tidak** (9 noindex disengaja, 1 "Di-crawl – saat ini tidak diindeks"; laporan masih per 21 Des, tidak berubah).
+- Penyempurnaan: Breadcrumb **98** valid / 0 tidak valid (per 25 Des; kemarin 97); Halaman profil 4 valid / 0.
+- Sitemap `/sitemap.xml`: Sukses, terakhir dibaca 26 Des 2026, 191 halaman (sitemap live kini 193 URL; akan terbaca pada crawl berikutnya).
+- Inspeksi 8 URL — semua "URL ada di Google / Halaman diindeks": PPh 21 DTP 2026 ID & EN (terbit pagi ini, sudah terindeks), `/artikel/` (crawl 25 Des 11.59), `/en/artikel/` (25 Des 12.01), Dua Indikator BPK ID (25 Des 09.32) & EN (25 Des 10.19), `/layanan/konsultasi-pajak/` (10 Des), beranda `/` (22 Des).
+- Pengindeksan diminta: **`/artikel/` dan `/en/artikel/`** (kartu teratas berubah pagi ini, crawl terakhir sebelum perubahan) — keduanya "Pengindeksan diminta".
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `kantor akuntan publik jasa audit`, `jasa perpajakan konsultasi pajak perusahaan`, `KAP SHS Hendrawanto akuntan publik` — hendrawanto.com tidak tampil di halaman pertama (hasil didominasi regulasi dan repositori kampus). Ukuran utama tetap Search Console, di mana `kap shs` mendapat 13 tayangan.
+- Kunjungan tercatat (`visit-count-data`): **853** sejak 5 Okt (cache 27 Des 09.24 WIB; kemarin 846, +7). Bukan pengguna unik/GA4.
