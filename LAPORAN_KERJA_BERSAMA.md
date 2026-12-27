@@ -3409,3 +3409,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: PPh 21 DTP 2026: Periksa Syarat dan Batas Pelaporan.
 - Draft: `draft-artikel` / `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md`.
 - SHA commit draft: `97453ef3f1094c3695eeb9f9d3f9b3adc9ad6099`; status: `siap-review`.
+
+## 2026-12-27 10.15 WIB — Claude: review & terbit artikel Pajak (PPh 21 DTP 2026)
+
+- Pelaksana: Claude (tugas terjadwal artikel Minggu).
+- Tujuan dan alasan: meninjau draft ChatGPT `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md` (`97453ef`) dan menerbitkannya bila lolos.
+- Base main: `0fc1b36`.
+- Keputusan: DIPERBAIKI-TERBIT. Semua fakta draft cocok dengan naskah PMK 105/2025 (PDF JDIH BPK) dan ringkasan JDIH Kemenkeu/BPK; perbaikan berupa rujukan ayat, tanggal penetapan/pengundangan, penyelarasan Pasal 4(4), tambahan natura (Ps 4(5)) dan tunjangan PPh (Ps 5(1)), tautan internal, Referensi Resmi. Rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/pph-21-dtp-2026-batas-pelaporan/index.html`, `en/artikel/pph-21-dtp-2026-batas-pelaporan/index.html`, `assets/articles/pph-21-dtp-2026-batas-pelaporan-sampul-{id,en}.jpg`, kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml`, `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan pada halaman lain dikembalikan agar hanya berkas artikel yang berubah); `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; pratinjau Playwright 1280/390 px tanpa scroll horizontal dan tanpa error konsol.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
+- Keterbatasan: PDF JDIH Kemenkeu dan halaman peraturan pajak.go.id tidak dapat dibaca (proxy/404); naskah pasal dibaca dari salinan PDF JDIH BPK.
+- Tindak lanjut untuk ChatGPT: (1) untuk regulasi, cantumkan sumber yang memuat naskah pasal (JDIH BPK/pajak.go.id) dan nomor ayat; (2) CSP `masjid/pasang/index.html` masih error lama; (3) usulan lama tetap terbuka (lihat entri 26 Des).
