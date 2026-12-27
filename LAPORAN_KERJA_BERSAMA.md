@@ -3434,3 +3434,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` — sudah lebih dari dua bulan tidak tercatat; (3) kueri berulang tanpa klik: `psak 119` (20 tayangan), `corporate tax advisory` (18), `psak 110` (12), `kap shs` (13) — telaah apakah halaman terkait menjawab maksud kueri (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN, pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.
+
+## 2026-12-27 21.55 WIB — Claude: artikel PMK 108/2025 (saldo rekening dilaporkan ke DJP) + cek SEO mingguan
+
+- Pelaksana: Claude (tugas website mingguan, dijalankan manual; penerbitan disetujui Aa Hendra lewat chat).
+- Tujuan dan alasan: menjawab topik yang paling banyak ditanyakan penonton TikTok dan belum ada artikelnya di situs.
+- Base main: `3bf1306`.
+- Perubahan dan berkas: `artikel/saldo-rekening-dilaporkan-ke-djp-pmk-108-2025/index.html`, `en/artikel/saldo-rekening-dilaporkan-ke-djp-pmk-108-2025/index.html`, `assets/articles/saldo-rekening-dilaporkan-ke-djp-pmk-108-2025-sampul-{id,en}.jpg`, kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml`, `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan pada halaman lain dikembalikan); `seo-audit.mjs` tanpa error; `security-audit.mjs` tanpa error pada halaman baru dan jumlah error sama dengan main (9 di Windows); smoke test analytics, visits, hero-video, security PASS; pratinjau 1280 px dan 375 px tanpa scroll horizontal.
+- Status publikasi: disiapkan untuk main; verifikasi live dilaporkan kepada Aa Hendra.
+- Temuan SEO (193 halaman sitemap, semua 200, belum diperbaiki): 28 tautan sumber ke pajak.go.id menjawab 404 di sedikitnya 26 halaman (mungkin gangguan sementara, uji ulang dulu); 44 judul > 65 karakter; 25 deskripsi > 165 karakter; satu pasang deskripsi EN kembar (dua artikel AI); dua JPG 850–880 KB di `/artikel/sp2dk-pmk-111-2025/` dan `/artikel/putusan-mk-66-2026-kerugian-keuangan-negara/`.
+- Keterbatasan: permintaan indeks di Search Console belum dilakukan; versi EN artikel SP2DK belum ada sehingga tautannya menuju versi Indonesia.
+- Tindak lanjut untuk pengelola berikutnya: minta pengindeksan kedua URL baru; uji ulang tautan pajak.go.id sebelum mengganti ke JDIH.
