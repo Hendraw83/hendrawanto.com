@@ -3404,3 +3404,66 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: tidak ada deployment (dokumen saja).
 - Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
 - Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) kueri `corporate tax advisory` (19 tayangan, 0 klik) dan `psak 110` (12 tayangan) muncul berulang — cek apakah halaman layanan pajak EN dan halaman/artikel PSAK 110 terkait menjawab maksud kueri secara wajar (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN, pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.
+
+## Draft Pajak 27 Desember 2026
+- Judul: PPh 21 DTP 2026: Periksa Syarat dan Batas Pelaporan.
+- Draft: `draft-artikel` / `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md`.
+- SHA commit draft: `97453ef3f1094c3695eeb9f9d3f9b3adc9ad6099`; status: `siap-review`.
+
+## 2026-12-27 10.15 WIB — Claude: review & terbit artikel Pajak (PPh 21 DTP 2026)
+
+- Pelaksana: Claude (tugas terjadwal artikel Minggu).
+- Tujuan dan alasan: meninjau draft ChatGPT `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md` (`97453ef`) dan menerbitkannya bila lolos.
+- Base main: `0fc1b36`.
+- Keputusan: DIPERBAIKI-TERBIT. Semua fakta draft cocok dengan naskah PMK 105/2025 (PDF JDIH BPK) dan ringkasan JDIH Kemenkeu/BPK; perbaikan berupa rujukan ayat, tanggal penetapan/pengundangan, penyelarasan Pasal 4(4), tambahan natura (Ps 4(5)) dan tunjangan PPh (Ps 5(1)), tautan internal, Referensi Resmi. Rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/pph-21-dtp-2026-batas-pelaporan/index.html`, `en/artikel/pph-21-dtp-2026-batas-pelaporan/index.html`, `assets/articles/pph-21-dtp-2026-batas-pelaporan-sampul-{id,en}.jpg`, kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml`, `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan pada halaman lain dikembalikan agar hanya berkas artikel yang berubah); `seo-audit.mjs` 0 error; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; pratinjau Playwright 1280/390 px tanpa scroll horizontal dan tanpa error konsol.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
+- Keterbatasan: PDF JDIH Kemenkeu dan halaman peraturan pajak.go.id tidak dapat dibaca (proxy/404); naskah pasal dibaca dari salinan PDF JDIH BPK.
+- Tindak lanjut untuk ChatGPT: (1) untuk regulasi, cantumkan sumber yang memuat naskah pasal (JDIH BPK/pajak.go.id) dan nomor ayat; (2) CSP `masjid/pasang/index.html` masih error lama; (3) usulan lama tetap terbuka (lihat entri 26 Des).
+
+## 2026-12-27 12.00 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `bcf7f5f`.
+- Hasil review ChatGPT: pekerjaan ChatGPT hari ini menurut laporan = draft Pajak `drafts/2026-12-27-pph-21-dtp-2026-batas-pelaporan.md` (`97453ef`) + entri "Draft Pajak 27 Desember 2026" (`0fc1b36`). Draft sudah ditinjau dan diterbitkan Claude (`bcf7f5f`, DIPERBAIKI-TERBIT; lihat Log status ARTIKEL_PIPELINE.md). **Audit SEO/keamanan pagi ChatGPT tidak tercatat** (tidak ada entri `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` sejak 19 Okt/21 Okt). Verifikasi live: 18 URL inti 200, artikel PPh 21 DTP ID/EN live dengan hreflang dua arah dan tombol bahasa benar, sitemap 193 URL, WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-27.
+- Search Console singkat: 19–25 Des 28 klik / 2,56 rb tayangan / CTR 1,1% / posisi 9,1 (18–24 Des 26 / 2,62 rb / 1% / 9,1); 187 terindeks / 10 tidak (laporan per 21 Des); Breadcrumb 98 valid; 8 URL diinspeksi semua terindeks (termasuk PPh 21 DTP ID/EN); pengindeksan diminta untuk `/artikel/` dan `/en/artikel/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` — sudah lebih dari dua bulan tidak tercatat; (3) kueri berulang tanpa klik: `psak 119` (20 tayangan), `corporate tax advisory` (18), `psak 110` (12), `kap shs` (13) — telaah apakah halaman terkait menjawab maksud kueri (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka: label 81,4% di `/artikel/membaca-angka-ihps-2026-bpk/` ID/EN, pemutakhiran `/artikel/psak-219-imbalan-kerja/` ke UU 27/2026, deskripsi panjang /kkp/atlas/ ID/EN & /en/tools/penyusutan-amortisasi/, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter.
+
+## 2026-12-27 21.55 WIB — Claude: artikel PMK 108/2025 (saldo rekening dilaporkan ke DJP) + cek SEO mingguan
+
+- Pelaksana: Claude (tugas website mingguan, dijalankan manual; penerbitan disetujui Aa Hendra lewat chat).
+- Tujuan dan alasan: menjawab topik yang paling banyak ditanyakan penonton TikTok dan belum ada artikelnya di situs.
+- Base main: `3bf1306`.
+- Perubahan dan berkas: `artikel/saldo-rekening-dilaporkan-ke-djp-pmk-108-2025/index.html`, `en/artikel/saldo-rekening-dilaporkan-ke-djp-pmk-108-2025/index.html`, `assets/articles/saldo-rekening-dilaporkan-ke-djp-pmk-108-2025-sampul-{id,en}.jpg`, kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml`, `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan pada halaman lain dikembalikan); `seo-audit.mjs` tanpa error; `security-audit.mjs` tanpa error pada halaman baru dan jumlah error sama dengan main (9 di Windows); smoke test analytics, visits, hero-video, security PASS; pratinjau 1280 px dan 375 px tanpa scroll horizontal.
+- Status publikasi: disiapkan untuk main; verifikasi live dilaporkan kepada Aa Hendra.
+- Temuan SEO (193 halaman sitemap, semua 200, belum diperbaiki): 28 tautan sumber ke pajak.go.id menjawab 404 di sedikitnya 26 halaman (mungkin gangguan sementara, uji ulang dulu); 44 judul > 65 karakter; 25 deskripsi > 165 karakter; satu pasang deskripsi EN kembar (dua artikel AI); dua JPG 850–880 KB di `/artikel/sp2dk-pmk-111-2025/` dan `/artikel/putusan-mk-66-2026-kerugian-keuangan-negara/`.
+- Keterbatasan: permintaan indeks di Search Console belum dilakukan; versi EN artikel SP2DK belum ada sehingga tautannya menuju versi Indonesia.
+- Tindak lanjut untuk pengelola berikutnya: minta pengindeksan kedua URL baru; uji ulang tautan pajak.go.id sebelum mengganti ke JDIH.
+
+## 2026-12-28 06.40 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Base main: `81789b13c4b52db597d06281c4e7e96c03dee061` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 21–28 Des 2026 (sejak run 25 Des 2026; berita 25–28 Des yang layak dan baru sangat sedikit karena libur Natal, sehingga dipakai berita 21–24 Des yang belum dimuat).
+- Berita ditambah (ID+EN, 106 → 113 kartu, urut tanggal terbaru di atas):
+  - IAPI, 24 Des 2026, Audit / Audit — terbit SAKb 5000 (adopsi ISSA 5000), Standar Etika untuk Asurans Keberlanjutan, dan revisi Kode Etik penggunaan pakar eksternal; disetujui DPN IAPI 17 Des 2026: https://iapi.or.id/sakb-standaretika-pakareksternal/ (halaman tanpa tanggal terbit; tanggal 24 Des dari daftar berita beranda IAPI).
+  - Republika, 23 Des 2026, Regulasi & Profesi / Regulation & Profession — OJK targetkan pendaftaran Program Penjaminan Polis Juli 2027; KAP memberi penilaian independen atas RBC minimal 120%: https://ekonomi.republika.co.id/berita/tqh698490/ojk-targetkan-pendaftaran-program-penjaminan-polis-asuransi-dibuka-juli-2027
+  - IAI, 22 Des 2026, Standar Akuntansi / Accounting Standards — Buletin Implementasi Volume 14 (10 isu; dampak UU 27/2026 pada PSAK 219, PSAK 110, PSAK 118): https://web.iaiglobal.or.id/Berita-IAI/detail/buletin_implementasi_volume_14
+  - Kontan, 22 Des 2026, Keuangan Negara / Public Finance — Kemenkeu–BI sepakati skema penerbitan dan pembelian SBN 2027 (pasar sekunder & bilateral debt switch, harga pasar): https://nasional.kontan.co.id/news/kemenkeu-dan-bi-sepakati-skema-pembelian-sbn-2027-tetap-mengacu-harga-pasar
+  - CNN Indonesia, 22 Des 2026, Perkara Korupsi / Corruption Cases — kinerja KPK 2026: 23 OTT, pemulihan aset Rp642 miliar (akumulasi Rp6,77 triliun sejak 2014): https://www.cnnindonesia.com/nasional/20261222165822-12-1441946/kpk-lakukan-23-ott-dan-pulihkan-aset-rp642-m-sepanjang-2026
+  - Ortax, 22 Des 2026, Perpajakan / Taxation — usulan pribadi hakim Pengadilan Pajak agar Pengadilan Pajak dua tingkat (Pasal 33, 77, 89 UU Pengadilan Pajak): https://ortax.org/hakim-ini-usulkan-pengadilan-pajak-dua-tingkat-apa-alasannya
+  - IAPI, 21 Des 2026, Audit / Audit — DE Standar Audit untuk Entitas yang Kurang Kompleks (adopsi ISA for LCE), tanggapan s.d. 26 Feb 2027: https://iapi.or.id/de_sa_ekk/
+- Ditolak: Tirto 24 Des soal Yaqut tanpa uang pengganti (peristiwa sama dengan kartu ANTARA 22 Des); CNBC 25 Des soal KoinWorks (rekap "Big Stories", penahanan Mei 2026, bukan peristiwa baru) dan indikatorbisnis 26 Des (sumber kurang dikenal); Ortax 23 Des soal Perpres Pengadilan Pajak (seminar yang sama dengan kartu DDTCNews 22 Des); DDTCNews pajak ekonomi digital (sudah ada); DDTCNews 27 Des "Maret 2026: ..." (kilas balik, bukan berita baru); akurat.co, koranmanado, demokratis (OJK–KAP; dipilih Republika); monitorindonesia (kredibilitas kurang); BPK 4 Des soal kerugian BUMN IHPS I (di luar jendela); belum ditemukan pengesahan PSAK baru oleh DSAK IAI atau putusan MK baru soal kerugian negara dalam jendela riset.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-28), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 218 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 113 kartu, filter "Audit" 9 dari 113.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Kartu Ortax memuat usulan pribadi seorang hakim, bukan kebijakan resmi. Pengumuman SAKb 5000 tidak memuat tanggal efektif.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbit/tidaknya Perpres Pengadilan Pajak per 31 Des 2026, realisasi akhir APBN & penerimaan pajak 2026 (APBN KiTa Januari 2027), PP Program Penjaminan Polis, tanggal efektif SAKb 5000/ketentuan OJK soal asurans keberlanjutan, banding perkara kuota haji. Usulan judul/intro halaman: tidak ada (judul sudah mencakup audit, pajak, akuntansi, dan keuangan negara). Buletin Implementasi Vol. 14 (isu UU 27/2026 & PSAK 219) relevan untuk pemutakhiran artikel `/artikel/psak-219-imbalan-kerja/` yang sudah diusulkan sebelumnya.
