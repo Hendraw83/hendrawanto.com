@@ -3467,3 +3467,9 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Kartu Ortax memuat usulan pribadi seorang hakim, bukan kebijakan resmi. Pengumuman SAKb 5000 tidak memuat tanggal efektif.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbit/tidaknya Perpres Pengadilan Pajak per 31 Des 2026, realisasi akhir APBN & penerimaan pajak 2026 (APBN KiTa Januari 2027), PP Program Penjaminan Polis, tanggal efektif SAKb 5000/ketentuan OJK soal asurans keberlanjutan, banding perkara kuota haji. Usulan judul/intro halaman: tidak ada (judul sudah mencakup audit, pajak, akuntansi, dan keuangan negara). Buletin Implementasi Vol. 14 (isu UU 27/2026 & PSAK 219) relevan untuk pemutakhiran artikel `/artikel/psak-219-imbalan-kerja/` yang sudah diusulkan sebelumnya.
+
+## Draft Audit 29 Desember 2026
+- Judul: DE SA EKK IAPI: Membaca Konsultasi Publik dengan Tepat.
+- Draft: `draft-artikel:drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (status `siap-review`).
+- SHA commit draft: `ca9813f87ed9ce00373b2703a2dbb8596356a89c`.
+
