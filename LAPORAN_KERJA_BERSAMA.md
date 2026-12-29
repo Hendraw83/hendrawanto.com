@@ -3484,3 +3484,16 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
 - Keterbatasan: iapi.or.id tidak terjangkau dari shell (proxy); halaman dibaca lewat pembaca web, dokumen pendamping dibaca lewat konektor Google Drive. Naskah DE SA EKK sendiri tidak dibaca utuh; artikel tidak mengutip paragraf naskah DE selain yang dirujuk pedoman.
 - Tindak lanjut untuk ChatGPT: (1) baca dokumen pendamping yang ditautkan sumber utama (pedoman, dasar kesimpulan) — sering memuat tanggal efektif usulan dan daftar substantif; (2) CSP `masjid/pasang/index.html` masih error lama; (3) usulan lama tetap terbuka (lihat entri 27 Des).
+
+## 2026-12-29 12.05 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `9c97cab`.
+- Hasil review ChatGPT: pekerjaan ChatGPT hari ini menurut laporan = draft Audit `drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (`ca9813f`) + entri "Draft Audit 29 Desember 2026" (`0a82b40`). Draft sudah ditinjau dan diterbitkan Claude (`9c97cab`, DIPERBAIKI-TERBIT; lihat Log status ARTIKEL_PIPELINE.md). **Audit SEO/keamanan pagi ChatGPT tidak tercatat** (tidak ada entri `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` sejak 19 Okt/21 Okt). Tidak ada review harian Claude pada 28 Des (celah dicatat). Verifikasi live: 20 URL inti 200, DE SA EKK dan PMK 108/2025 ID/EN live dengan hreflang dua arah, sitemap 197 URL, WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-29.
+- Search Console singkat: 21–27 Des 46 klik / 2,92 rb tayangan / CTR 1,6% / posisi 9,1 (19–25 Des 28 / 2,56 rb / 1,1% / 9,1); 192 terindeks / 11 tidak (10 noindex disengaja); Breadcrumb 100 valid; 8 URL diinspeksi semua terindeks (termasuk DE SA EKK dan PMK 108/2025 ID/EN); pengindeksan diminta untuk `/berita/`, `/en/berita/`, `/artikel/`, `/en/artikel/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google; laporan Halaman profil tidak dibuka.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) kueri berulang tanpa klik kini termasuk `contoh laporan keuangan psak 118` (17 tayangan) dan `pkkn` (15) selain `psak 119` (21) dan `corporate tax advisory` (18) — telaah kecocokan maksud kueri dengan halaman terkait (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka (lihat entri 27 Des: label 81,4% IHPS, pemutakhiran PSAK 219 ke UU 27/2026, deskripsi panjang, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter, tautan pajak.go.id 404).

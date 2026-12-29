@@ -584,3 +584,29 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 - Pengindeksan diminta: **`/artikel/` dan `/en/artikel/`** (kartu teratas berubah pagi ini, crawl terakhir sebelum perubahan) — keduanya "Pengindeksan diminta".
 - Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `kantor akuntan publik jasa audit`, `jasa perpajakan konsultasi pajak perusahaan`, `KAP SHS Hendrawanto akuntan publik` — hendrawanto.com tidak tampil di halaman pertama (hasil didominasi regulasi dan repositori kampus). Ukuran utama tetap Search Console, di mana `kap shs` mendapat 13 tayangan.
 - Kunjungan tercatat (`visit-count-data`): **853** sejak 5 Okt (cache 27 Des 09.24 WIB; kemarin 846, +7). Bukan pengguna unik/GA4.
+
+## 2026-12-29 12:05 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian). Base main `9c97cab`.
+- Celah: tidak ada run review harian Claude pada 28 Des 2026 (entri terakhir 27 Des 12:00); pembanding di bawah memakai catatan 27 Des.
+- ChatGPT/Codex hari ini: menurut laporan, draft artikel Audit `drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` di `draft-artikel` (`ca9813f`, 06.31 WIB) dan entri "Draft Audit 29 Desember 2026" di main (`0a82b40`, 06.32 WIB). Draft itu ditinjau dan diterbitkan Claude (`9c97cab`, 09.26 WIB, DIPERBAIKI-TERBIT). **Entri audit SEO/keamanan pagi ChatGPT tetap tidak ada** (terakhir 19 Okt SEO, 21 Okt keamanan).
+- Audit lokal: `seo-audit.mjs` 197 URL sitemap / 220 halaman, 0 error, 48 warning lama; `security-audit.mjs` 220 halaman, 1 error lama `masjid/pasang/index.html` (CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 20 URL 200 — beranda ID/EN, /artikel/ ID/EN, pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan (noindex, sesuai), DE SA EKK ID/EN, PMK 108/2025 ID/EN, /berita/ ID/EN, sitemap (197 URL, memuat DE SA EKK), robots. Halaman indexable `index, follow, max-image-preview:large`; DE SA EKK punya hreflang id/en/x-default dua arah dan tombol bahasa ke pasangan yang benar. WhatsApp 6287790487353 ada di semua HTML yang dicek kecuali demo Pajak Tangguhan (kondisi lama). Tidak ada regresi.
+
+### Google Search Console (properti https://hendrawanto.com/; data 7 hari s.d. 27 Des)
+
+| Metrik | 19–25 Des 2026 (catatan 27 Des) | 21–27 Des 2026 |
+|---|---|---|
+| Klik | 28 | **46** |
+| Tayangan | 2,56 rb | **2,92 rb** |
+| CTR | 1,1% | **1,6%** |
+| Posisi rata-rata | 9,1 | **9,1** |
+
+- Kueri 21–27 Des (196 kueri): `hendrawanto` 3 klik/3, `pkkn adalah` 1/11, `contoh psak 118` 1/3, `psak 118 pdf` 1/3, `apakah ukp menggantikan uskp` 1/1, `psak 119` 0/21, `corporate tax advisory` 0/18, `contoh laporan keuangan psak 118` 0/17, kueri panjang klasifikasi status tindak lanjut rekomendasi 0/15, `pkkn` 0/15.
+- Pengindeksan halaman: **192 terindeks / 11 tidak** (10 noindex disengaja, 1 "Di-crawl – saat ini tidak diindeks"); catatan 27 Des: 187 / 10.
+- Penyempurnaan: Breadcrumb **100** valid / 0 tidak valid (27 Des: 98). Laporan Halaman profil tidak dibuka hari ini.
+- Sitemap `/sitemap.xml`: Sukses, terakhir dibaca 26 Des 2026, 191 halaman (sitemap live 197 URL; akan terbaca pada crawl berikutnya).
+- Inspeksi 8 URL — semua "URL ada di Google / Halaman diindeks": DE SA EKK ID & EN (terbit pagi ini), PMK 108/2025 ID & EN (terbit 27 Des malam), `/berita/` (crawl 25 Des 11.57), `/en/berita/`, `/artikel/` (crawl 27 Des 11.56), `/en/artikel/`.
+- Pengindeksan diminta (4): **`/berita/`, `/en/berita/`** (7 kartu baru 28 Des, sesudah crawl terakhir) dan **`/artikel/`, `/en/artikel/`** (kartu teratas berubah 27 Des malam dan pagi ini) — semua "Pengindeksan diminta".
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa audit laporan keuangan`, `akuntan forensik kerugian keuangan negara audit investigatif`, `jasa akuntansi penyusunan laporan keuangan` — hendrawanto.com tidak tampil di halaman pertama (hasil didominasi blog perangkat lunak akuntansi dan repositori kampus). Ukuran utama tetap Search Console.
+- Kunjungan tercatat (`visit-count-data`): **872** sejak 5 Okt (cache 29 Des 09.17 WIB; 27 Des 853, +19 dalam 2 hari). Bukan pengguna unik/GA4.
