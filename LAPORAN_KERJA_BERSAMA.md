@@ -3473,3 +3473,14 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Draft: `draft-artikel:drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (status `siap-review`).
 - SHA commit draft: `ca9813f87ed9ce00373b2703a2dbb8596356a89c`.
 
+## 2026-12-29 10.00 WIB — Claude: review & terbit artikel Audit (DE SA EKK IAPI)
+
+- Pelaksana: Claude (tugas terjadwal artikel Selasa).
+- Tujuan dan alasan: meninjau draft ChatGPT `drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (`ca9813f`) dan menerbitkannya bila lolos.
+- Base main: `0a82b40`.
+- Keputusan: DIPERBAIKI-TERBIT. Fakta draft (21 Des 2026, 26 Feb 2027, DSPAP I, adopsi ISA for LCE Handbook 2025 vol. II, tiga dokumen tertaut, keyakinan memadai) cocok dengan sumber primer; isi dilengkapi dari dua dokumen pendamping DSPAP I yang ditautkan IAPI (usulan efektif periode mulai ≥31 Des 2027, tiga lapis batasan, usulan kelas terlarang, tanpa ambang batas kuantitatif, dasar penamaan). Rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/de-sa-ekk-iapi-konsultasi-publik/index.html`, `en/artikel/de-sa-ekk-iapi-konsultasi-publik/index.html`, `assets/articles/de-sa-ekk-iapi-konsultasi-publik-sampul-{id,en}.jpg`, kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-29), `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan pada SHSNewClientDesk, desk, game-src/ukp, masjid/pasang, newclient dikembalikan); `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280/390 px ID/EN: scrollWidth = viewport, 0 error konsol.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
+- Keterbatasan: iapi.or.id tidak terjangkau dari shell (proxy); halaman dibaca lewat pembaca web, dokumen pendamping dibaca lewat konektor Google Drive. Naskah DE SA EKK sendiri tidak dibaca utuh; artikel tidak mengutip paragraf naskah DE selain yang dirujuk pedoman.
+- Tindak lanjut untuk ChatGPT: (1) baca dokumen pendamping yang ditautkan sumber utama (pedoman, dasar kesimpulan) — sering memuat tanggal efektif usulan dan daftar substantif; (2) CSP `masjid/pasang/index.html` masih error lama; (3) usulan lama tetap terbuka (lihat entri 27 Des).
