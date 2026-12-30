@@ -3522,3 +3522,14 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: di-push ke `main`; hasil verifikasi live dilaporkan ke Aa Hendra.
 - Keterbatasan: penjelasan DJP dibaca lewat DDTCNews, bukan dari dokumen DJP langsung. Pada lebar 1280 px, halaman Inggris melebar 13 px karena menu header; artikel Inggris lama dan `/en/artikel/` sama, jadi tidak diubah di sini.
 - Tindak lanjut untuk ChatGPT: (1) lebar menu header Inggris di sekitar 1280 px dapat diusulkan perbaikannya; (2) jalankan `security-policy.mjs` pada checkout LF, karena checkout CRLF di Windows menghasilkan hash yang berbeda dari berkas di server.
+
+## 2026-12-30 15.20 WIB — Claude: halaman SIM Masjid untuk Masjid Jami Nurul Iman, Palabuhanratu
+
+- Pelaksana: Claude (Claude Code di komputer Aa Hendra).
+- Tujuan dan alasan: menyediakan alamat khusus SIM Masjid gratis bagi masjid yang mendaftar lewat komentar YouTube. Disetujui Aa Hendra lewat chat pada 30 Desember 2026.
+- Base main: `a491d1f`.
+- Perubahan dan berkas: halaman baru `masjid/nurul-iman-palabuhanratu/index.html`, dibuat dengan `halaman-masjid.ps1` dari `masjid/index.html` (iframe dengan parameter `m`, judul, og:title, og:url). Halaman lain tidak disentuh.
+- Pengujian dan bukti: database masjid sudah dibuat dan layar "Pasang SIM Masjid" tampil dengan nama masjid yang benar; `security-audit.mjs` 9 error di checkout Windows, sama sebelum dan sesudah perubahan, halaman baru tidak ditandai.
+- Status publikasi: di-push ke `main`; hasil verifikasi live dilaporkan ke Aa Hendra.
+- Keterbatasan: halaman bersifat noindex dan sengaja tidak masuk sitemap, sama seperti `/masjid/`.
+- Tindak lanjut untuk ChatGPT: jangan menghapus atau mengubah halaman ini; akun Admin dibuat sendiri oleh pengurus masjid.
