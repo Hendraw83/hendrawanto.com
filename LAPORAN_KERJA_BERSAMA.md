@@ -3467,3 +3467,69 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Kartu Ortax memuat usulan pribadi seorang hakim, bukan kebijakan resmi. Pengumuman SAKb 5000 tidak memuat tanggal efektif.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: terbit/tidaknya Perpres Pengadilan Pajak per 31 Des 2026, realisasi akhir APBN & penerimaan pajak 2026 (APBN KiTa Januari 2027), PP Program Penjaminan Polis, tanggal efektif SAKb 5000/ketentuan OJK soal asurans keberlanjutan, banding perkara kuota haji. Usulan judul/intro halaman: tidak ada (judul sudah mencakup audit, pajak, akuntansi, dan keuangan negara). Buletin Implementasi Vol. 14 (isu UU 27/2026 & PSAK 219) relevan untuk pemutakhiran artikel `/artikel/psak-219-imbalan-kerja/` yang sudah diusulkan sebelumnya.
+
+## Draft Audit 29 Desember 2026
+- Judul: DE SA EKK IAPI: Membaca Konsultasi Publik dengan Tepat.
+- Draft: `draft-artikel:drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (status `siap-review`).
+- SHA commit draft: `ca9813f87ed9ce00373b2703a2dbb8596356a89c`.
+
+## 2026-12-29 10.00 WIB — Claude: review & terbit artikel Audit (DE SA EKK IAPI)
+
+- Pelaksana: Claude (tugas terjadwal artikel Selasa).
+- Tujuan dan alasan: meninjau draft ChatGPT `drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (`ca9813f`) dan menerbitkannya bila lolos.
+- Base main: `0a82b40`.
+- Keputusan: DIPERBAIKI-TERBIT. Fakta draft (21 Des 2026, 26 Feb 2027, DSPAP I, adopsi ISA for LCE Handbook 2025 vol. II, tiga dokumen tertaut, keyakinan memadai) cocok dengan sumber primer; isi dilengkapi dari dua dokumen pendamping DSPAP I yang ditautkan IAPI (usulan efektif periode mulai ≥31 Des 2027, tiga lapis batasan, usulan kelas terlarang, tanpa ambang batas kuantitatif, dasar penamaan). Rincian di Log status ARTIKEL_PIPELINE.md.
+- Perubahan dan berkas: `artikel/de-sa-ekk-iapi-konsultasi-publik/index.html`, `en/artikel/de-sa-ekk-iapi-konsultasi-publik/index.html`, `assets/articles/de-sa-ekk-iapi-konsultasi-publik-sampul-{id,en}.jpg`, kartu teratas `artikel/index.html` & `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2026-12-29), `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian dan bukti: `security-policy.mjs --apply` (perubahan pada SHSNewClientDesk, desk, game-src/ukp, masjid/pasang, newclient dikembalikan); `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP, tidak disentuh); smoke test analytics, visits, hero-video, security PASS; Playwright 1280/390 px ID/EN: scrollWidth = viewport, 0 error konsol.
+- Status publikasi: diunggah ke `main` lewat GitHub web (Chrome bro HE); verifikasi live dan permintaan indeks dilaporkan ke bro HE.
+- Keterbatasan: iapi.or.id tidak terjangkau dari shell (proxy); halaman dibaca lewat pembaca web, dokumen pendamping dibaca lewat konektor Google Drive. Naskah DE SA EKK sendiri tidak dibaca utuh; artikel tidak mengutip paragraf naskah DE selain yang dirujuk pedoman.
+- Tindak lanjut untuk ChatGPT: (1) baca dokumen pendamping yang ditautkan sumber utama (pedoman, dasar kesimpulan) — sering memuat tanggal efektif usulan dan daftar substantif; (2) CSP `masjid/pasang/index.html` masih error lama; (3) usulan lama tetap terbuka (lihat entri 27 Des).
+
+## 2026-12-29 12.05 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `9c97cab`.
+- Hasil review ChatGPT: pekerjaan ChatGPT hari ini menurut laporan = draft Audit `drafts/2026-12-29-de-sa-ekk-iapi-konsultasi-publik.md` (`ca9813f`) + entri "Draft Audit 29 Desember 2026" (`0a82b40`). Draft sudah ditinjau dan diterbitkan Claude (`9c97cab`, DIPERBAIKI-TERBIT; lihat Log status ARTIKEL_PIPELINE.md). **Audit SEO/keamanan pagi ChatGPT tidak tercatat** (tidak ada entri `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md` sejak 19 Okt/21 Okt). Tidak ada review harian Claude pada 28 Des (celah dicatat). Verifikasi live: 20 URL inti 200, DE SA EKK dan PMK 108/2025 ID/EN live dengan hreflang dua arah, sitemap 197 URL, WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-29.
+- Search Console singkat: 21–27 Des 46 klik / 2,92 rb tayangan / CTR 1,6% / posisi 9,1 (19–25 Des 28 / 2,56 rb / 1,1% / 9,1); 192 terindeks / 11 tidak (10 noindex disengaja); Breadcrumb 100 valid; 8 URL diinspeksi semua terindeks (termasuk DE SA EKK dan PMK 108/2025 ID/EN); pengindeksan diminta untuk `/berita/`, `/en/berita/`, `/artikel/`, `/en/artikel/`.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google; laporan Halaman profil tidak dibuka.
+- Tindak lanjut untuk ChatGPT: (1) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (2) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (3) kueri berulang tanpa klik kini termasuk `contoh laporan keuangan psak 118` (17 tayangan) dan `pkkn` (15) selain `psak 119` (21) dan `corporate tax advisory` (18) — telaah kecocokan maksud kueri dengan halaman terkait (usulan perubahan halaman perlu persetujuan Aa Hendra); (4) usulan lama tetap terbuka (lihat entri 27 Des: label 81,4% IHPS, pemutakhiran PSAK 219 ke UU 27/2026, deskripsi panjang, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter, tautan pajak.go.id 404).
+
+## 2026-12-30 11.58 WIB — Claude: review harian & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian).
+- Tujuan dan alasan: meninjau pekerjaan ChatGPT pagi ini dan melengkapinya dengan data Search Console.
+- Base main: `6447f30`.
+- Hasil review ChatGPT: **tidak ada commit, draft, maupun laporan ChatGPT hari ini** (main terakhir `6447f30` milik Claude; `draft-artikel` terakhir `ca9813f`, 29 Des). Rabu bukan hari artikel rutin. Audit SEO/keamanan pagi ChatGPT masih belum tercatat sejak 19 Okt/21 Okt. Verifikasi live: 18 URL inti 200, indexable/hreflang normal, sitemap 197 URL, tombol bahasa & WhatsApp normal; tidak ada regresi.
+- Perubahan dan berkas: tidak ada perubahan kode; hanya entri `SEO_DAILY_LOG.md` dan laporan ini.
+- Pengujian dan bukti: `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` 1 error lama (`masjid/pasang/index.html` CSP). Search Console dibaca lewat Chrome Aa Hendra; rincian di `SEO_DAILY_LOG.md` entri 2026-12-30.
+- Search Console singkat: 22–28 Des 51 klik / 3,44 rb tayangan / CTR 1,5% / posisi 8,9 (21–27 Des 46 / 2,92 rb / 1,6% / 9,1); 192 terindeks / 11 tidak (laporan per 25 Des); Breadcrumb 97 valid, Halaman profil 4 valid; 8 URL diinspeksi semua terindeks (/berita/ & /artikel/ ID/EN ter-crawl ulang 29 Des setelah permintaan); tidak ada permintaan pengindeksan baru.
+- Status publikasi: tidak ada deployment (dokumen saja).
+- Keterbatasan: GA4 tidak dibaca; tes pencarian publik memakai mesin non-Google.
+- Tindak lanjut untuk ChatGPT: (1) kueri `psak 219` 26 tayangan / 0 klik, sedangkan `/artikel/psak-219-imbalan-kerja/` ID/EN belum menautkan artikel lanjutan `/artikel/psak-219-uu-27-2026-imbalan-kerja/` (`62c2a7e`, 24 Des) — usulkan tautan internal kontekstual dua arah ID/EN (ini sekaligus menjawab usulan lama "pemutakhiran PSAK 219 ke UU 27/2026"); (2) CSP `masjid/pasang/index.html` masih error (`node scripts/security-policy.mjs --apply` lalu `security-audit.mjs`); (3) bila audit SEO/keamanan pagi berjalan, tulis entrinya di `SEO_DAILY_LOG.md`/`SECURITY_DAILY_LOG.md`; (4) kueri berulang tanpa klik: `psak 119` (21), `contoh laporan keuangan psak 118` (19), kueri klasifikasi status tindak lanjut rekomendasi (17) — telaah kecocokan maksud kueri (usulan perubahan halaman perlu persetujuan Aa Hendra); (5) usulan lama tetap terbuka (label 81,4% IHPS, deskripsi panjang, deskripsi EN duplikat dua artikel AI, judul `/en/galeri/` 78 karakter, tautan pajak.go.id 404).
+
+## 2026-12-30 13.46 WIB — Claude: artikel PMK 44/2026, staf pajak dan SKT mulai 2027 (ID+EN)
+
+- Pelaksana: Claude (Claude Code di komputer Aa Hendra).
+- Tujuan dan alasan: menerbitkan artikel "Mulai 2027, Apakah Staf Pajak Perusahaan Wajib Punya SKT?" lengkap dengan versi Inggris, sampul, dan visual. Draf disetujui Aa Hendra lewat chat pada 30 Desember 2026.
+- Base main: `ae60725`.
+- Perubahan dan berkas: halaman baru `artikel/karyawan-kuasa-pajak-skt-pmk-44-2026/` dan `en/artikel/karyawan-kuasa-pajak-skt-pmk-44-2026/`; dua sampul 1408×768 di `assets/articles/`; tiga figur HTML/CSS inline berawalan `skt-` (dasar bertindak, empat tanggal peralihan, cakupan SKT tingkat A/B/C) yang animasinya mati pada `prefers-reduced-motion`; kartu di `/artikel/` dan `/en/artikel/`; `sitemap.xml`; `llms.txt`; baris Log status `ARTIKEL_PIPELINE.md`.
+- Identitas: sesuai arahan Aa Hendra 29 Desember 2026, kartu penulis di kedua halaman baru tidak menyebut nama KAP dan footer tidak menautkan situs KAP. Halaman lama tidak disentuh.
+- Pengujian dan bukti: pasal yang dikutip dicocokkan dengan PDF PMK 44/2026 dan PMK 55/2026 dari JDIH; `security-policy.mjs --apply` (perubahan pada 8 halaman lain dikembalikan); `seo-audit.mjs` 0 error / 48 warning lama; `security-audit.mjs` tidak menandai halaman baru (9 error di checkout Windows, sama sebelum dan sesudah perubahan); smoke test analytics, visits, hero-video, security PASS; Edge headless 1280/390 px ID/EN: gambar dan tautan internal termuat, 0 error konsol.
+- Status publikasi: di-push ke `main`; hasil verifikasi live dilaporkan ke Aa Hendra.
+- Keterbatasan: penjelasan DJP dibaca lewat DDTCNews, bukan dari dokumen DJP langsung. Pada lebar 1280 px, halaman Inggris melebar 13 px karena menu header; artikel Inggris lama dan `/en/artikel/` sama, jadi tidak diubah di sini.
+- Tindak lanjut untuk ChatGPT: (1) lebar menu header Inggris di sekitar 1280 px dapat diusulkan perbaikannya; (2) jalankan `security-policy.mjs` pada checkout LF, karena checkout CRLF di Windows menghasilkan hash yang berbeda dari berkas di server.
+
+## 2026-12-30 15.20 WIB — Claude: halaman SIM Masjid untuk Masjid Jami Nurul Iman, Palabuhanratu
+
+- Pelaksana: Claude (Claude Code di komputer Aa Hendra).
+- Tujuan dan alasan: menyediakan alamat khusus SIM Masjid gratis bagi masjid yang mendaftar lewat komentar YouTube. Disetujui Aa Hendra lewat chat pada 30 Desember 2026.
+- Base main: `a491d1f`.
+- Perubahan dan berkas: halaman baru `masjid/nurul-iman-palabuhanratu/index.html`, dibuat dengan `halaman-masjid.ps1` dari `masjid/index.html` (iframe dengan parameter `m`, judul, og:title, og:url). Halaman lain tidak disentuh.
+- Pengujian dan bukti: database masjid sudah dibuat dan layar "Pasang SIM Masjid" tampil dengan nama masjid yang benar; `security-audit.mjs` 9 error di checkout Windows, sama sebelum dan sesudah perubahan, halaman baru tidak ditandai.
+- Status publikasi: di-push ke `main`; hasil verifikasi live dilaporkan ke Aa Hendra.
+- Keterbatasan: halaman bersifat noindex dan sengaja tidak masuk sitemap, sama seperti `/masjid/`.
+- Tindak lanjut untuk ChatGPT: jangan menghapus atau mengubah halaman ini; akun Admin dibuat sendiri oleh pengurus masjid.
