@@ -3533,3 +3533,8 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: di-push ke `main`; hasil verifikasi live dilaporkan ke Aa Hendra.
 - Keterbatasan: halaman bersifat noindex dan sengaja tidak masuk sitemap, sama seperti `/masjid/`.
 - Tindak lanjut untuk ChatGPT: jangan menghapus atau mengubah halaman ini; akun Admin dibuat sendiri oleh pengurus masjid.
+
+## Draft Akuntansi 31 Desember 2026
+- Judul: PSAK 401 dan ISAK 403: Menyiapkan Laporan Keuangan Syariah.
+- Draft: `draft-artikel:drafts/2026-12-31-psak-401-isak-403-laporan-keuangan-syariah.md` (status `siap-review`).
+- SHA commit draft: `2ca0c1f58b87a4431653a5c7ef62b9c2f1bbd510`.
