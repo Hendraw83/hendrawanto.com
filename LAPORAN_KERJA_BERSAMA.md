@@ -3559,3 +3559,8 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Angka Kejagung adalah klaim lembaga (media lain menyebut Rp6,935 triliun; dipakai angka sumber terpilih). Artikel Infobanknews terbit 27 Des atas POJK yang diundangkan 2 Des.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: realisasi APBN & penerimaan pajak 2026 (APBN KiTa Januari 2027), hasil akhir program PSA (berakhir 31 Des 2026), operasional Pengadilan Pajak di bawah MA mulai 4 Jan 2027, PADK OJK pelaksana POJK 25/2026, laporan akhir tahun KPK/BPK. Usulan judul/intro halaman: tidak ada.
+
+## Draft Keuangan Negara 1 Januari 2027
+- Judul: APBN 2027 Berlaku: Menelusuri Belanja dan Pertanggungjawaban.
+- Draft: `draft-artikel:drafts/2027-01-01-apbn-2027-menelusuri-belanja-dan-pertanggungjawaban.md` (status `siap-review`).
+- SHA commit draft: `f0538d1e423e45c35c7e047a6672239cd36365ef`.
