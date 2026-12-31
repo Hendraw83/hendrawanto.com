@@ -3533,3 +3533,29 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Status publikasi: di-push ke `main`; hasil verifikasi live dilaporkan ke Aa Hendra.
 - Keterbatasan: halaman bersifat noindex dan sengaja tidak masuk sitemap, sama seperti `/masjid/`.
 - Tindak lanjut untuk ChatGPT: jangan menghapus atau mengubah halaman ini; akun Admin dibuat sendiri oleh pengurus masjid.
+
+## Draft Akuntansi 31 Desember 2026
+- Judul: PSAK 401 dan ISAK 403: Menyiapkan Laporan Keuangan Syariah.
+- Draft: `draft-artikel:drafts/2026-12-31-psak-401-isak-403-laporan-keuangan-syariah.md` (status `siap-review`).
+- SHA commit draft: `2ca0c1f58b87a4431653a5c7ef62b9c2f1bbd510`.
+
+## 2026-12-31 06.40 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Tujuan dan alasan: menambah berita media terbaru bidang profesi ke menu Berita Media (ID+EN).
+- Base main: `6016aca475c6056af507eca7e2fdbc5ae78c84ce` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 25–31 Des 2026 (sejak run 28 Des 2026).
+- Berita ditambah (ID+EN, 113 → 119 kartu, urut tanggal terbaru di atas):
+  - Ortax, 30 Des 2026, Perpajakan / Taxation — Perpres 134/2026 (berlaku 23 Des 2026) mengalihkan pembinaan organisasi, administrasi, dan keuangan Pengadilan Pajak ke MA paling lambat 31 Des 2026; sengketa tetap mengikuti UU 14/2002; sidang dilanjutkan 4 Jan 2027: https://ortax.org/perpres-134-2026-terbit-pembinaan-pengadilan-pajak-beralih-ke-ma
+  - DDTCNews, 30 Des 2026, Keuangan Negara / Public Finance — PMK 92/2026 Sistem Akuntansi dan Pelaporan Keuangan Badan Lainnya (berlaku 28 Des 2026; 14 badan wajib lapor semesteran/tahunan ke UAP BUN PBL): https://news.ddtc.co.id/berita/nasional/1825283/pmk-922026-terbit-14-lembaga-ini-wajib-lapor-keuangan-ke-bun
+  - Republika, 30 Des 2026, Regulasi & Profesi / Regulation & Profession — OJK: denda pasar modal Rp2,63 triliun kepada 1.110 pihak s.d. 29 Des 2026; 222 pemeriksaan teknis: https://ekonomi.republika.co.id/berita/tquzfw370/ojk-jatuhi-sanksi-denda-rp-263-triliun-pada-2026-terbesar-sepanjang-sejarah
+  - DDTCNews, 29 Des 2026, Perpajakan / Taxation — PMK 98/2026 pelaksana PP 41/2026: fasilitas pajak Danantara/BUMN (PPh final 0%, nilai buku restrukturisasi, PPN tidak dipungut; s.d. 31 Des 2029): https://news.ddtc.co.id/berita/nasional/1825265/pmk-baru-terbit-kemenkeu-perinci-fasilitas-pajak-danantara
+  - Suara.com, 29 Des 2026, Perkara Korupsi / Corruption Cases — capaian akhir tahun Kejagung: penyelamatan keuangan negara ±Rp6,91 triliun, statistik perkara, dua perkara strategis: https://www.suara.com/news/2026/12/29/185346/kejagung-klaim-selamatkan-rp691-triliun-uang-negara-sepanjang-2026
+  - Infobanknews, 27 Des 2026, Standar Akuntansi / Accounting Standards — POJK 25/2026 Ketentuan Akuntansi di Pasar Modal (berlaku 2 Des 2026; mencabut VIII.G.7, IX.L.1, POJK 33/2020, POJK 20/2021; transisi ke SLK): https://infobanknews.com/ojk-terbitkan-aturan-baru-akuntansi-pasar-modal-ini-poin-poinnya
+- Ditolak: liputan Perpres 134/2026 di media lain (IKPI, Wartaekonomi, agregator; dipilih Ortax); salinan PMK 92/2026 di Detik/selaras/koranmanado/demokratis (dipilih DDTCNews yang memuat rincian 14 badan); CNBC PMK 98/2026 (peristiwa sama); Ortax/DDTC program PSA 51.154 WP Rp4,93 triliun (membatasi jumlah kartu pajak; kandidat bila ada angka final); Ortax PMK 95/2026 PNBP tambang (belum diverifikasi penuh); IAI Hari Akuntan Nasional 26 Des (siaran seremonial); BPK "Tingkat Pemanfaatan Hasil Pemeriksaan" dan ANTARA Sumbar soal Putusan MK 66 (di luar jendela, ±21–22 Des); berita LHP BPK daerah dan rilis akhir tahun Polres/Kejari (lokal, kurang signifikan); monitorindonesia (kredibilitas kurang); Kumparan user page (dipilih Suara). Belum ditemukan putusan MK/MA baru soal kerugian negara, pengesahan PSAK baru oleh DSAK IAI, atau rilis realisasi APBN akhir 2026 dalam jendela riset.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2026-12-31), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 223 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 119 kartu, urutan tanggal valid, filter "Standar Akuntansi"/"Accounting Standards" 5 dari 119.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Angka Kejagung adalah klaim lembaga (media lain menyebut Rp6,935 triliun; dipakai angka sumber terpilih). Artikel Infobanknews terbit 27 Des atas POJK yang diundangkan 2 Des.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: realisasi APBN & penerimaan pajak 2026 (APBN KiTa Januari 2027), hasil akhir program PSA (berakhir 31 Des 2026), operasional Pengadilan Pajak di bawah MA mulai 4 Jan 2027, PADK OJK pelaksana POJK 25/2026, laporan akhir tahun KPK/BPK. Usulan judul/intro halaman: tidak ada.
