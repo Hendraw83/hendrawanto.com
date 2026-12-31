@@ -3564,3 +3564,22 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Judul: APBN 2027 Berlaku: Menelusuri Belanja dan Pertanggungjawaban.
 - Draft: `draft-artikel:drafts/2027-01-01-apbn-2027-menelusuri-belanja-dan-pertanggungjawaban.md` (status `siap-review`).
 - SHA commit draft: `f0538d1e423e45c35c7e047a6672239cd36365ef`.
+
+## 2027-01-01 06.50 WIB — Claude: Berita Media (rutin 3 harian)
+
+- Pelaksana: Claude (tugas terjadwal setiap 3 hari; instruksi Aa Hendra 21 & 23 Okt 2026).
+- Tujuan dan alasan: menambah berita media terbaru bidang profesi ke menu Berita Media (ID+EN).
+- Base main: `b8e88ddeba0a8d86fe5a57deb54ac9432e292b5b` (diperiksa ulang tepat sebelum unggah).
+- Jendela riset: 29 Des 2026 – 1 Jan 2027 (sejak run 31 Des 2026).
+- Berita ditambah (ID+EN, 119 → 123 kartu, urut tanggal terbaru di atas):
+  - ANTARA, 31 Des 2026, Perkara Korupsi / Corruption Cases — vonis 8 terdakwa swasta perkara ekspor CPO bermodus POME 2022–2024 (Pasal 603 jo. 20 huruf c KUHP Nasional jo. Pasal 18 UU Tipikor; kerugian keuangan negara Rp7,37 triliun; 5–12 tahun; tanpa uang pengganti): https://www.antaranews.com/berita/5945175/delapan-terdakwa-swasta-kasus-korupsi-pome-divonis-5-12-tahun-penjara
+  - CNBC Indonesia, 31 Des 2026, Perpajakan / Taxation — hari terakhir PSA 100%: Rp7,06 triliun, 67.315 pemohon per 31 Des 08.00 WIB; permohonan via Coretax masih dapat diajukan setelah 31 Des: https://www.cnbcindonesia.com/news/20261231185827-4-798943/hari-terakhir-program-hapus-sanksi-100-negara-terima-rp7-t
+  - DDTCNews, 31 Des 2026, Perpajakan / Taxation — pajak tambahan GMT (IIR/DMTT/UTPR) tahun GloBE 2025 wajib dibayar paling lambat akhir tahun pajak 2026 (PMK 136/2024, PER-6/PJ/2026): https://news.ddtc.co.id/berita/nasional/1825334/catat-pajak-tambahan-gmt-2025-wajib-dibayar-akhir-tahun-pajak-2026
+  - DDTCNews, 30 Des 2026, Keuangan Negara / Public Finance — PMK 96/2026 juknis tarif, pengelolaan, keberatan/keringanan/pengembalian PNBP (berlaku 22 Des 2026; mencabut PMK 113/2021, 155/2021 s.t.d.d. 58/2023, 206/2021): https://news.ddtc.co.id/berita/nasional/1825301/pmk-962026-terbit-kemenkeu-atur-ulang-tarif-hingga-keberatan-pnbp
+- Ditolak: liputan vonis POME di Media Indonesia, Tirto, Beritasatu, VIVA, monitorindonesia, Kabar6 (dipilih ANTARA); Tempo/VIVA/IDN Times capaian Kejagung 2026 (peristiwa sama dengan kartu Suara 29 Des); KPK capaian 2026 (22 Des, di luar jendela); Akurat "aturan berlaku 1 Januari 2027" (rangkuman, materi PP 20/2026 sudah lama); DDTC refleksi akhir tahun Menkeu (seremonial); DDTC PSA masih dapat diajukan setelah 31 Des (tercakup kartu CNBC); DDTC musim lapor SPT/kapasitas Coretax (28–29 Des; membatasi kartu pajak); PMK 99/2026 tarif UTBK & PMK 93/2026 barang rampasan (kurang relevan/sumber kurang kuat); Akurat denda OJK perusahaan efek dan OJK denda tahunan (sudah ada kartu OJK 30 Des); bats-consulting/mitrakonsultindo/thr soal PSAK 118 & PSPK (bukan media; tidak ada berita standar akuntansi baru dalam jendela). Belum ditemukan putusan MK/MA baru soal kerugian negara atau rilis realisasi APBN akhir 2026.
+- Berkas: `berita/index.html`, `en/berita/index.html`, `sitemap.xml` (lastmod /berita/ & /en/berita/ = 2027-01-01), laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar berita dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 223 halaman, 1 error lama `masjid/pasang/index.html` (CSP, tidak disentuh); smoke test security/analytics/visits/hero-video PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, 123 kartu, urutan tanggal valid, filter "Perkara Korupsi"/"Corruption Cases" 17 dari 123.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Artikel ANTARA tidak menyebut lembaga penghitung kerugian negara; ringkasan tidak menyebut nama terdakwa. Angka PSA adalah posisi 31 Des 08.00 WIB, belum angka final.
+- Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
+- Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: angka final PSA dan realisasi APBN/penerimaan pajak 2026 (APBN KiTa Januari 2027), sidang perdana Pengadilan Pajak di bawah MA (4 Jan 2027), awal musim lapor SPT 2026 via Coretax, PADK OJK pelaksana POJK 25/2026, IHPS II BPK. Usulan judul/intro halaman: tidak ada.
