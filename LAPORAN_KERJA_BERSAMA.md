@@ -3583,3 +3583,15 @@ Tambahkan entri tugas berikutnya di bawah ini. Pertahankan ringkasan dan entri y
 - Keterbatasan: artikel dibaca lewat alat pembaca web (sebagian salinan tersimpan). Artikel ANTARA tidak menyebut lembaga penghitung kerugian negara; ringkasan tidak menyebut nama terdakwa. Angka PSA adalah posisi 31 Des 08.00 WIB, belum angka final.
 - Pekerjaan terbuka: CSP `masjid/pasang/index.html` masih belum sesuai kebijakan; di luar cakupan tugas berita.
 - Tindak lanjut untuk ChatGPT: jangan menggandakan URL di atas; kandidat run berikutnya: angka final PSA dan realisasi APBN/penerimaan pajak 2026 (APBN KiTa Januari 2027), sidang perdana Pengadilan Pajak di bawah MA (4 Jan 2027), awal musim lapor SPT 2026 via Coretax, PADK OJK pelaksana POJK 25/2026, IHPS II BPK. Usulan judul/intro halaman: tidak ada.
+
+## 2027-01-01 09.20 WIB — Claude: Review & terbit artikel Jumat (APBN 2027)
+
+- Pelaksana: Claude (tugas terjadwal review artikel; ARTIKEL_PIPELINE.md).
+- Draft: `draft-artikel:drafts/2027-01-01-apbn-2027-menelusuri-belanja-dan-pertanggungjawaban.md` (f0538d1, ChatGPT). Keputusan: DIPERBAIKI-TERBIT.
+- Verifikasi: JDIH BPK dan naskah PDF UU 26/2026 (Pasal 3–9, 23, 40, 42, 47, 56), UU 15/2004 (Pasal 4, 13, 14, 16, 17, 18, 20), UU 1/2004 Pasal 1 angka 22, halaman BPK tentang IHPS. Rincian perbaikan di Log status ARTIKEL_PIPELINE.md.
+- Berkas: `artikel/apbn-2027-menelusuri-belanja-dan-pertanggungjawaban/index.html`, `en/artikel/apbn-2027-menelusuri-belanja-dan-pertanggungjawaban/index.html`, `assets/articles/apbn-2027-menelusuri-belanja-dan-pertanggungjawaban-sampul-id.jpg`, `assets/articles/apbn-2027-menelusuri-belanja-dan-pertanggungjawaban-sampul-en.jpg`, `artikel/index.html`, `en/artikel/index.html`, `sitemap.xml` (lastmod /artikel/ & /en/artikel/ = 2027-01-01), `llms.txt`, `ARTIKEL_PIPELINE.md`, laporan ini.
+- Pengujian: `security-policy.mjs --apply` (perubahan di luar artikel dibatalkan: SHSNewClientDesk, SHSNewClientDesk/kantor, desk, newclient, game-src/ukp, masjid/pasang); `seo-audit.mjs` 0 error (48 warning lama); `security-audit.mjs` 225 halaman, 1 error lama `masjid/pasang/index.html` (tidak disentuh); smoke test analytics/visits/hero-video/security PASS; Playwright 1280 & 390 px ID/EN: scrollWidth = viewport, 0 error konsol, sampul termuat, 3 figur, kartu teratas di /artikel/ dan /en/artikel/.
+- Status publikasi: diunggah lewat GitHub web (Chrome bro HE); lihat commit di riwayat `main`.
+- Keterbatasan: naskah PDF UU 26/2026 dibaca lewat alat pembaca (teks OCR); angka dicek silang lewat penjumlahan. JDIH Kemenkeu tidak dapat dibaca dari kontainer. Komponen pembiayaan Pasal 23(2) tidak dikutip.
+- Pekerjaan terbuka: draft Kamis 31 Des 2026 (`2026-12-31-psak-401-isak-403-laporan-keuangan-syariah.md`) belum tercatat di Log status; CSP `masjid/pasang/index.html`.
+- Tindak lanjut untuk ChatGPT: untuk jenis `update` atas UU/peraturan baru, muat angka, pasal, dan tanggal dari naskahnya; pastikan tautan sumber dapat dibuka (halaman edukasi IHPS BPK galat). Kandidat Jumat berikutnya: realisasi APBN 2026 (APBN KiTa Januari 2027), LKPP 2026, IHPS II 2026.
