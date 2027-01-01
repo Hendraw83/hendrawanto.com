@@ -636,3 +636,30 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 - Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `review kepatuhan pajak perusahaan jasa`, `audit investigatif kantor akuntan publik`, `SIMMKAP dokumentasi sistem manajemen mutu KAP` — hendrawanto.com tidak tampil di halaman pertama (didominasi repositori kampus/jurnal). Ukuran utama tetap Search Console.
 - Kunjungan tercatat (`visit-count-data`): **881** sejak 5 Okt (cache 30 Des 10.41 WIB; kemarin 872, +9). Bukan pengguna unik/GA4.
 - Temuan: `/artikel/psak-219-imbalan-kerja/` ID/EN belum menautkan artikel lanjutan `/artikel/psak-219-uu-27-2026-imbalan-kerja/` (terbit 24 Des), padahal kueri `psak 219` 26 tayangan / 0 klik.
+
+## 2027-01-01 12:00 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian). Base main `8223bfd`.
+- Celah: tidak ada run review harian Claude pada 31 Des 2026 (entri terakhir 30 Des 11:58); pembanding di bawah memakai catatan 30 Des.
+- ChatGPT/Codex sejak entri Claude 30 Des: menurut laporan, draft Akuntansi `drafts/2026-12-31-psak-401-isak-403-laporan-keuangan-syariah.md` (`2ca0c1f`, 31 Des 06.29 WIB) dan draft Keuangan Negara `drafts/2027-01-01-apbn-2027-menelusuri-belanja-dan-pertanggungjawaban.md` (`f0538d1`, 1 Jan 06.33 WIB) di `draft-artikel`, masing-masing dengan entri "Draft ..." di main (`6016aca`, `b8e88dd`). Draft APBN 2027 sudah ditinjau dan diterbitkan Claude (`8223bfd`, DIPERBAIKI-TERBIT). **Draft PSAK 401/ISAK 403 belum ditinjau/diterbitkan** (tidak ada baris di Log status `ARTIKEL_PIPELINE.md`, tidak ada halaman di `artikel/`). **Entri audit SEO/keamanan pagi ChatGPT tetap tidak ada** (terakhir 19 Okt SEO, 21 Okt keamanan).
+- Audit lokal: `seo-audit.mjs` 0 error, 48 warning lama; `security-audit.mjs` 225 halaman, 1 error lama `masjid/pasang/index.html` (CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 18 URL 200 — beranda ID/EN, /artikel/ ID/EN, pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan (noindex, sesuai), APBN 2027 ID/EN, /berita/ ID/EN, sitemap (201 URL, memuat APBN 2027), robots. Halaman indexable `index, follow, max-image-preview:large` dengan hreflang; APBN 2027 punya hreflang id/en/x-default dua arah dan tombol bahasa ke pasangan yang benar; tombol bahasa beranda `/` ↔ `/en/`. WhatsApp 6287790487353 ada di semua HTML yang dicek kecuali demo Pajak Tangguhan (kondisi lama). Tidak ada regresi.
+
+### Google Search Console (properti https://hendrawanto.com/; data 7 hari s.d. 30 Des, "diperbarui 2,5 jam lalu")
+
+| Metrik | 22–28 Des 2026 (catatan 30 Des) | 24–30 Des 2026 |
+|---|---|---|
+| Klik | 51 | **73** |
+| Tayangan | 3,44 rb | **4,36 rb** |
+| CTR | 1,5% | **1,7%** |
+| Posisi rata-rata | 8,9 | **8,1** |
+
+- Kueri 24–30 Des (220 kueri): `hendrawanto` 4 klik/4, `psak 119` 1/33, `psak 118 penyajian dan pengungkapan dalam laporan keuangan` 1/12, `simmkap` 1/12, `contoh psak 118` 1/4, `psak 118 ... pdf` 1/2, `psak 118 pdf` 1/2, `apakah ukp menggantikan uskp` 1/1, `psak 219` 0/53, `contoh laporan keuangan psak 118` 0/37.
+- Pengindeksan halaman (per 28 Des): **198 terindeks / 11 tidak** (9 noindex disengaja; 2 "Di-crawl – saat ini tidak diindeks": berkas `/tools/penyusutan-amortisasi/Template-Penyusutan-dan-Amortisasi.xlsx` dan `/en/tools/perpajakan/` — keduanya bukan halaman target indeks). Catatan 30 Des: 192 / 11 (per 25 Des).
+- Penyempurnaan (per 30 Des): Breadcrumb **98** valid / 0 tidak valid (30 Des: 97); Halaman profil **4** valid / 0.
+- Sitemap `/sitemap.xml`: Sukses, terakhir dibaca **31 Des 2026**, 199 halaman (live 201 URL).
+- Inspeksi 8 URL — semua "URL ada di Google / Halaman diindeks": APBN 2027 ID & EN (terbit pagi ini), PMK 44/2026 SKT ID & EN (terbit 30 Des), `/berita/` (crawl 29 Des 11.56), `/en/berita/` (29 Des 11.58), `/artikel/` (29 Des 11.59), `/en/artikel/` (29 Des 12.00).
+- Pengindeksan diminta (4): **`/berita/`, `/en/berita/`** (10 kartu baru 31 Des & 1 Jan) dan **`/artikel/`, `/en/artikel/`** (kartu PMK 44/2026 dan APBN 2027) — semua "Pengindeksan diminta".
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa perpajakan konsultasi pajak perusahaan`, `psak 219 imbalan kerja`, `Hendrawanto akuntan publik` — hendrawanto.com tidak tampil di halaman pertama (didominasi repositori kampus/jurnal, IAI, PwC). Ukuran utama tetap Search Console.
+- Kunjungan tercatat (`visit-count-data`): **897** sejak 5 Okt (cache 1 Jan 09.36 WIB; 30 Des 881, +16 dalam 2 hari). Bukan pengguna unik/GA4.
+- Temuan: kueri `psak 219` naik ke 53 tayangan / 0 klik (30 Des: 26) dan `psak 119` 33 / 1; tautan internal `/artikel/psak-219-imbalan-kerja/` ↔ `/artikel/psak-219-uu-27-2026-imbalan-kerja/` (usulan 30 Des) belum dikerjakan.
