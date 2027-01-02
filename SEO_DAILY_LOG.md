@@ -663,3 +663,29 @@ Mesin: layanan web internal **system2**. Masing-masing 17 kueri diperiksa tersen
 - Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa perpajakan konsultasi pajak perusahaan`, `psak 219 imbalan kerja`, `Hendrawanto akuntan publik` — hendrawanto.com tidak tampil di halaman pertama (didominasi repositori kampus/jurnal, IAI, PwC). Ukuran utama tetap Search Console.
 - Kunjungan tercatat (`visit-count-data`): **897** sejak 5 Okt (cache 1 Jan 09.36 WIB; 30 Des 881, +16 dalam 2 hari). Bukan pengguna unik/GA4.
 - Temuan: kueri `psak 219` naik ke 53 tayangan / 0 klik (30 Des: 26) dan `psak 119` 33 / 1; tautan internal `/artikel/psak-219-imbalan-kerja/` ↔ `/artikel/psak-219-uu-27-2026-imbalan-kerja/` (usulan 30 Des) belum dikerjakan.
+
+## 2027-01-02 12:05 WIB — Claude — Review & Search Console
+
+- Pelaksana: Claude (tugas terjadwal harian). Base main `dae89aa`.
+- ChatGPT/Codex sejak entri Claude 1 Jan: **tidak ada commit, draft, maupun laporan ChatGPT** (main terakhir `dae89aa` milik Claude; `draft-artikel` terakhir 1 Jan 06.33 WIB). Sabtu bukan hari artikel rutin. **Entri audit SEO/keamanan pagi ChatGPT tetap tidak ada** (terakhir 19 Okt SEO, 21 Okt keamanan).
+- Audit lokal: `seo-audit.mjs` 0 error, 48 warning lama; `security-audit.mjs` 225 halaman, 1 error lama `masjid/pasang/index.html` (CSP).
+- Live (fetch dari Chrome, `cache: no-store`): 18 URL 200 — beranda ID/EN, /artikel/ ID/EN, pajak digital Okt 2026 ID/EN, /layanan/ ID/EN, /tentang/ ID/EN, demo Imbalan Kerja & Pajak Tangguhan (noindex, sesuai), APBN 2027 ID/EN, /berita/ ID/EN, sitemap (201 URL), robots. Halaman indexable `index, follow, max-image-preview:large` dengan hreflang; tombol bahasa beranda `/` ↔ `/en/`. WhatsApp 6287790487353 ada di semua HTML yang dicek kecuali demo Pajak Tangguhan (kondisi lama). Tidak ada regresi.
+
+### Google Search Console (properti https://hendrawanto.com/; data 7 hari s.d. 31 Des, "diperbarui 2,5 jam lalu")
+
+| Metrik | 24–30 Des 2026 (catatan 1 Jan) | 25–31 Des 2026 |
+|---|---|---|
+| Klik | 73 | **72** |
+| Tayangan | 4,36 rb | **4,4 rb** |
+| CTR | 1,7% | **1,6%** |
+| Posisi rata-rata | 8,1 | **8,1** |
+
+- Kueri 25–31 Des (223 kueri): `hendrawanto` 5 klik/6, `psak 119` 1/33, `psak 118 penyajian dan pengungkapan dalam laporan keuangan` 1/12, `simmkap` 1/12, `contoh psak 118` 1/7, `psak 118 ... pdf` 1/2, `apakah ukp menggantikan uskp` 1/1, `psak 219` 0/55, `contoh laporan keuangan psak 118` 0/35, `cash flow` 0/27 (baru di daftar teratas).
+- Pengindeksan halaman (per 28 Des, belum diperbarui): **198 terindeks / 11 tidak** (9 noindex disengaja; 2 "Di-crawl – saat ini tidak diindeks", bukan target indeks). Sama dengan 1 Jan.
+- Penyempurnaan (per 31 Des): Breadcrumb **101** valid / 0 tidak valid (1 Jan: 98); Halaman profil **4** valid / 0.
+- Sitemap `/sitemap.xml`: Sukses, terakhir dibaca 31 Des 2026, 199 halaman (live 201 URL).
+- Inspeksi 8 URL — semua "URL ada di Google / Halaman diindeks": `/berita/` (crawl 1 Jan 11.56), `/en/berita/` (1 Jan 11.57), `/artikel/` (1 Jan 11.57), `/en/artikel/` (1 Jan 11.58) — keempatnya ter-crawl ulang setelah permintaan kemarin; `/artikel/psak-219-imbalan-kerja/` (24 Des), `/en/artikel/psak-219-imbalan-kerja/` (25 Des), `/artikel/psak-119-entitas-anak-pengungkapan-2027/` (21 Des), `/en/` (11 Des; tidak berubah sejak 1 Des).
+- Pengindeksan diminta: **tidak ada** (semua URL yang dicek terindeks dan tidak berubah sejak crawl terakhir; tidak ada halaman baru hari ini).
+- Pencarian publik (WebSearch, mesin non-Google, wilayah AS): `jasa audit laporan keuangan kantor akuntan publik`, `akuntan forensik kerugian keuangan negara`, `KAP SHS Hendrawanto` — hendrawanto.com tidak tampil di halaman pertama (didominasi JDIH/pajak.go.id, Jurnal.id, repositori kampus/jurnal). Ukuran utama tetap Search Console.
+- Kunjungan tercatat (`visit-count-data`): **900** sejak 5 Okt (cache 2 Jan 07.01 WIB; 1 Jan 897, +3). Bukan pengguna unik/GA4.
+- Temuan: `psak 219` 55 tayangan / 0 klik tetap tertinggi tanpa klik; tautan internal `/artikel/psak-219-imbalan-kerja/` ↔ `/artikel/psak-219-uu-27-2026-imbalan-kerja/` (usulan 30 Des) belum dikerjakan. `cash flow` 27 tayangan / 0 klik muncul — kueri generik, pantau saja.
